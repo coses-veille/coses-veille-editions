@@ -1,0 +1,2275 @@
+{
+ "schema": "coses-veille/edition@1",
+ "edition": "2026-12-04",
+ "origine": "radar",
+ "mode": 1,
+ "version_radar": "2026.12.03.1",
+ "genere_le": "2026-12-04T07:29:03.424270+00:00",
+ "periode": {
+  "debut": "2026-12-02T07:29:03.424270+00:00",
+  "fin": "2026-12-04T07:29:03.424270+00:00"
+ },
+ "bilan_hebdomadaire": false,
+ "evenements": [
+  {
+   "id": "EVT-001",
+   "titre": "Budget, coton, santé : les décisions du Conseil des ministres burkinabè",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "D_economie",
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-03T23:04:41+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L-FRII",
+     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTVZKdi1YLWlvRjhfcGJPR3liN0Q1UndKNF84R2VsNmM3U3R2VHd0WFJ6SlhLbWxKblBUTGQzM3I5dWdQOGhnVTJTY0YxejB4cEtsX3JMTVhSdUhxc2IxdkJfUWQ0SlkxQVF0Zk12S0ltb1F0SDUzT2tJWDB6ZHA4Q0stUDRHbEZfdGM2bEFEdzY?oc=5",
+     "date": "2026-12-03T23:04:41+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-d76e2c6c6f16"
+   ]
+  },
+  {
+   "id": "EVT-002",
+   "titre": "Scaling Inclusive Energy Access in Fragile Settings in Niger",
+   "rubrique": "NE",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "NE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-04T05:45:02+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/niger/scaling-inclusive-energy-access-fragile-settings-niger",
+     "date": "2026-12-04T05:45:02+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-d41af795f9e3"
+   ]
+  },
+  {
+   "id": "EVT-003",
+   "titre": "Bulletin Officiel de la Cote de la BRVM du 03 décembre 2026",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-04T07:17:29+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/04/bulletin-officiel-de-la-cote-de-la-brvm-du-03-decembre-2026/",
+     "date": "2026-12-04T07:17:29+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-dfce2399c131"
+   ]
+  },
+  {
+   "id": "EVT-004",
+   "titre": "Cameroon: Cameroun : un partenariat CICR-CNRPH pour redonner autonomie aux victimes du conflit",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-04T05:38:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/cameroon/cameroun-un-partenariat-cicr-cnrph-pour-redonner-autonomie-aux-victimes-du-conflit",
+     "date": "2026-12-04T05:38:00+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-d1c9fdfe8236"
+   ]
+  },
+  {
+   "id": "EVT-005",
+   "titre": "World: How does El Niño put human rights at risk?",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-04T05:35:18+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/world/how-does-el-nino-put-human-rights-risk",
+     "date": "2026-12-04T05:35:18+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-609845e5b45d"
+   ]
+  },
+  {
+   "id": "EVT-006",
+   "titre": "UE-AES: Vers une normalisation des relations",
+   "rubrique": "AES",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "AES",
+    "MONDE"
+   ],
+   "themes": [
+    "A_confederation"
+   ],
+   "date_evenement": "2026-12-04T07:10:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Cameroon-Tribune",
+     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdlNIcTJERWtndEhXS3NTZGpPei0xTWplbGFlWFVYa0lFSEh6X1BMRHUxVjJJQjg3Wkg5Q2JZNEhYZ1pvWFJsUVRGX2dib1ZkMkJGUVZRRnl2eEJfS01PN2tZaFlyUXY4QlJ2MzhZZ3FwMVN2UDBaRkJZWVBQSFY0RUNmMy0tWUsyVGc4djlSZUJDTmpycmk5bkhHQVI5QQ?oc=5",
+     "date": "2026-12-04T07:10:00+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-66f0ef029660"
+   ]
+  },
+  {
+   "id": "EVT-007",
+   "titre": "AES twelve years after Niger, UNESCO recognizes the joking kinship of the three countries",
+   "rubrique": "AES",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "AES",
+    "NE"
+   ],
+   "themes": [
+    "A_confederation"
+   ],
+   "date_evenement": "2026-12-02T15:47:48+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "beninwebtv.com",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMUlfZ1ZwcThOMFZEZ3VJZVFHTW5tTHI1dTd4R2RYVEJlMTRhWHR4RE5WMXdmX3JKdExkUXh1MHR5ckpfSVF3Z1hQRk9hQlZjdHd0aUhmcXZPQVNOanZRTURybGRpbnhLakN0TDdNSHFxZnVkZ1d6WlMtSW9iX3Y2YmxWdmM0ZURNYTYxV1Q0NzF6TkU1SEhQX3BqaHJUZWpXYmxDalpUR05sZTZMUlU4d3lBUU5Edw?oc=5",
+     "date": "2026-12-02T15:47:48+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-bf709f542326"
+   ]
+  },
+  {
+   "id": "EVT-008",
+   "titre": "Burkina/Cyber sécurité : Orange Burkina alerte sur la multiplication des cas d’arnaques et renforce son dispositif de protection",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-03T16:06:15+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "leFaso.net - L'actualité au Burkina Faso",
+     "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DMDVtYTdWZ0EtRERjMWVCR245c2l0Nnd0UmhpWEdhTHZLRVdKLW1kMFcyTkN3cmtEZ244bUJ3d1J5a1pRUC1WczZGMk9YVU5yV1o4?oc=5",
+     "date": "2026-12-03T16:06:15+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-69903565de8b"
+   ]
+  },
+  {
+   "id": "EVT-009",
+   "titre": "AGL BURKINA FASO RÉCOMPENSE LE MEILLEUR ACTEUR DU CINÉMA AFRICAIN AUX SOTIGUI AWARDS 2026",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "BF",
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-03T11:53:21+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Burkina24.com",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSFRWQ3ZZb2QwUjloQlhkYXA4cFBtUkQ1QTNwbDB6bVFtQWxBRHRFbDB6UTNvSTNlT3JPRHI5dFBWMjhxYmVBTlFOZjZRclgxX1k1Vjh5TzFTbHBkaXBVSEczdWlZLXJsU0hEZ014XzBKV0ZmRHg1eHlLZmhUNkQ0dm9zYUpmSFJEMEhTMU5OeDh2WVpEdlRNTjZ1MDlhX0ZONDI2UDlRVGoyNU1lQlc2Z21rWjd2MzJFTExkYzJMVXc?oc=5",
+     "date": "2026-12-03T11:53:21+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-62824e789c4a"
+   ]
+  },
+  {
+   "id": "EVT-010",
+   "titre": "Burkina Faso : la campagne faunique reprend dans le complexe PONASI",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-03T10:27:32+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "24heureinfo",
+     "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdUhhVy12R1ZtWkYtMTFveVpKWVVJUHFyZW1SNjljcno1a0RpdktuLTIyTk5rY3EzdmdCcDNJV2p1WEJtYzdKWEJXRUNWNXZPS2JabkktcWhvSU8yRXJGWHRDRlNxNGFwVGo4bC1Lc3E1a2U5ajVqWGw1N2p1UTk0NW5NWGZIX0VRVTBJWVUxOA?oc=5",
+     "date": "2026-12-03T10:27:32+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-6cdc8f1ef813"
+   ]
+  },
+  {
+   "id": "EVT-011",
+   "titre": "Melbet bonus comment utiliser : guide complet pour les joueurs du Burkina Faso -",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": "2026-12-02T10:11:52+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Gazeta din Vest",
+     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbzdjb2E5NldLQ3BUbnZxd2ZEZ21xcVZzZG03TmJ0d3dwM1NialdULUExS0FUTjFXOV9uM0tuMWhsZGYwdU9kUVk3dkxFS0VLQTFITHJBTjNQNWdsSjRyQklfTWhKbHhZTEY1RGp6b0tmMnZ6T3gwUmt6b1FQazFIOUdBOHF3Sl9PdVdTRVJ0R0Y3MFZtS3lJQWU0WTJ3RURSaWZ1QQ?oc=5",
+     "date": "2026-12-02T10:11:52+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-5b18f3581c82"
+   ]
+  },
+  {
+   "id": "EVT-012",
+   "titre": "'No New Masters': Burkina Faso, Mali, Niger Challenge EU's Sahel Reset | Firstpost Africa",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "BF",
+    "ML",
+    "NE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-03T15:58:18+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Firstpost",
+     "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUUJLZEt3QkpyVkl5Z0NFZS0wM19YMVY5bmNUWUtCalBOaENyUVNUS095WjF6VmdWOW9ocHFWcm1yZnZieVJaaWlRSi1wU3dDd0U1OHJjVUFpTUlUX1V0b3JvWjZSRWFTMVVBZ3lTaTVHUFA2SnhNbDdhOGs0aFdSMk9iTE9ueUhUcHM0OEdKNTdiVzhtMFJQRGMtZk93YzZuXzBlOHUySXdENU5RaHM3NnVzeGtQbTdSWExmMm03WjNYOEt0SDgtcThkQS12Sy1ZSjljdzAzNUZaclNk0gHiAUFVX3lxTE4yQm5ySm01WU93SXdLMVJNZUFBTXYtSEVYZDJiMnVtb2F1ZjlqUFZsSUxNMExhTnNyVXFfaHlDc1Q3ZmlaQ095MVFhRnptZ20zMGJaY3FING9LTzJlWnBKbldydTh5UEprRGpUZDBCczRoQWhFWEpwTV95dWltQTJuOV9wTmlqNTVVMlRQeThScjZmUWNsZ0d1dGhWM2Q1MVhPV05ESTd5czBBMEJLSEFGUUY1dUpGWVdackQzaDdTUmJZVkxYaUxYOWhXSm1Zd1RPOXRHYWxWRnYyNVNyUUNvYVE?oc=5",
+     "date": "2026-12-03T15:58:18+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-dd09a7eea416"
+   ]
+  },
+  {
+   "id": "EVT-013",
+   "titre": "Burkina Faso : une preuve de vaccination exigée pour le transport et la vente du bétail",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-03T23:19:12+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L-FRII",
+     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVVdfWHlyaWtqWWstcDBnMUg4TzI0LTdfNlNZaEJ0VWg3cWRBV3dNcG4wRUNCZnVwRXdPMVRxTFNqbE1EMTlseXlhNXA3RDBXZ0pRSE1nODdRRmR4b3JMY3UzX1ZxU25GZ0pPOWRtMlZTZ3BtaW1POXVwOHFoYlNaYm1uUWxWNHJYT0xYR01aNDN4dkRPWkl6TWNpcjRLb3ZlNGh2aTJkMXg?oc=5",
+     "date": "2026-12-03T23:19:12+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-72a0ffeca9ff"
+   ]
+  },
+  {
+   "id": "EVT-014",
+   "titre": "Burkina Faso : un nouvel organe pour surveiller les revenus miniers",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "BF",
+    "KAMA"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": "2026-12-04T03:09:07+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Bénin Web TV",
+     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yZkVyYTF1WU1TbzNlaDJUaHRxMWJsWFpqUkdvT0ZJcVQ0bjhKM1A2NmxMYk1OSlFLRG5OYnpKSWs0VEo1UURJNXNBLThQTHF3TEdXUzZJcTFlNkp2UHMyWEIwMWhRSkhqbzVHbjZmTGxzQjNvQWw0MEt3?oc=5",
+     "date": "2026-12-04T03:09:07+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-aa632bd0937a"
+   ]
+  },
+  {
+   "id": "EVT-015",
+   "titre": "Qatar 2026 : L’Italie, l’Argentine, le Brésil et l’Espagne filent en quarts de finale, le Mali et le Sénégal en piste pour la suite des huitièmes",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "KAMA",
+    "ML",
+    "MONDE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-04T07:25:51+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/qatar-2026-litalie-largentine-le-bresil-et-lespagne-filent-en-quarts-de-finale-le-mali-et-le-senegal-en-piste-pour-la-suite-des-huitiemes/",
+     "date": "2026-12-04T07:25:51+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-6e7d3ccc2965"
+   ]
+  },
+  {
+   "id": "EVT-016",
+   "titre": "Bénin: décès d’une élève de 14 ans à Za-Kpota après une agression présumée sur le chemin de l’école",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-04T07:22:13+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Benin Web TV",
+     "lien": "https://beninwebtv.bj/benin-deces-dune-eleve-de-14-ans-a-za-kpota-apres-une-agression-presumee-sur-le-chemin-de-lecole/",
+     "date": "2026-12-04T07:22:13+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-47d83cdb8555"
+   ]
+  },
+  {
+   "id": "EVT-017",
+   "titre": "Miami Heat, NBA'de 16 sayı geriden gelerek kazandı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-04T07:25:03+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/spor/miami-heat-nbade-16-sayi-geriden-gelerek-kazandi/4147422",
+     "date": "2026-12-04T07:25:03+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-b1437995a5cc"
+   ]
+  },
+  {
+   "id": "EVT-018",
+   "titre": "Erzurum, Ardahan, Ağrı ve Kars yeniden beyaza büründü",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-04T07:12:01+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/erzurum-ardahan-agri-ve-kars-yeniden-beyaza-burundu/4147409",
+     "date": "2026-12-04T07:12:01+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-0ee32a8c0beb"
+   ]
+  },
+  {
+   "id": "EVT-019",
+   "titre": "Avustralya'da büyük perakende şirketine yönelik siber saldırıda 14 milyondan fazla kişinin verileri sızdırıldı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-04T07:16:58+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/dunya/avustralyada-buyuk-perakende-sirketine-yonelik-siber-saldirida-14-milyondan-fazla-kisinin-verileri-sizdirildi/4147412",
+     "date": "2026-12-04T07:16:58+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-bd2d76612f1b"
+   ]
+  },
+  {
+   "id": "EVT-020",
+   "titre": "KVKK, ücretli araç park yerlerinde kişisel verilerin işlenmesine ilişkin duyuru yayımladı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-04T07:18:50+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/kvkk-ucretli-arac-park-yerlerinde-kisisel-verilerin-islenmesine-iliskin-duyuru-yayimladi/4147416",
+     "date": "2026-12-04T07:18:50+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-0ae94c9c1864"
+   ]
+  },
+  {
+   "id": "EVT-021",
+   "titre": "Cumhurbaşkanı Erdoğan'dan Prof. Dr. Yusuf Ziya Kavakçı için taziye mesajı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-04T07:07:58+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-prof-dr-yusuf-ziya-kavakci-icin-taziye-mesaji/4147402",
+     "date": "2026-12-04T07:07:58+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-f6b22efe54ac"
+   ]
+  },
+  {
+   "id": "EVT-022",
+   "titre": "Gaziantep FK, Süper Lig'de yarın TÜMOSAN Konyaspor'a konuk olacak",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": "2026-12-04T07:09:41+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/spor/gaziantep-fk-super-ligde-yarin-tumosan-konyaspora-konuk-olacak/4147406",
+     "date": "2026-12-04T07:09:41+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-ab9371f63f4a"
+   ]
+  },
+  {
+   "id": "EVT-023",
+   "titre": "Borsa güne düşüşle başladı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-04T07:16:08+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4147411",
+     "date": "2026-12-04T07:16:08+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-de4d2ecc9a6c"
+   ]
+  },
+  {
+   "id": "EVT-024",
+   "titre": "Tesla Yönetim Kurulu Başkanı, SpaceX ile birleşme konusunda henüz anlaşmaya varılmadığını söyledi",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-04T06:17:09+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/bilim-teknoloji/tesla-yonetim-kurulu-baskani-spacex-ile-birlesme-konusunda-henuz-anlasmaya-varilmadigini-soyledi/4147360",
+     "date": "2026-12-04T06:17:09+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-c83c120ac22f"
+   ]
+  },
+  {
+   "id": "EVT-025",
+   "titre": "Derichebourg affiche un EBITDA en hausse de 27,1 % et prévoit de doubler son dividende",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-04T08:13:19+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ABC Bourse (cours de l'or)",
+     "lien": "https://www.abcbourse.com/marches/derichebourg-affiche-un-ebitda-en-hausse-de-27-1-et-prevoit-de-doubler-son-div_707142",
+     "date": "2026-12-04T08:13:19+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-5f61bb7779f4"
+   ]
+  },
+  {
+   "id": "EVT-026",
+   "titre": "Dassault Systèmes relevé à \"accumuler\" par AlphaValue",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-04T08:10:38+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ABC Bourse (cours de l'or)",
+     "lien": "https://www.abcbourse.com/marches/dassault-systemes-releve-a-accumuler-par-alphavalue_707141",
+     "date": "2026-12-04T08:10:38+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-27ca16a914f4"
+   ]
+  },
+  {
+   "id": "EVT-027",
+   "titre": "Séminaire de haut niveau sur la paix et la sécurité en Afrique: M. Attaf souligne l'importance de renforcer l'unité du Groupe A3 et de développer ses mécanismes de travail",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-02T16:19:30+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "الإذاعة الجزائرية |",
+     "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rdE9SSHBBbDlrMmU5MUdLckhTeld1Q05RQTBWOFdnT0lnNkMwbnRjNmtWQXE1YWhFb21WZFpmVXFhQ25wQkVsbGJpOXhobEx1MEJlQzNB?oc=5",
+     "date": "2026-12-02T16:19:30+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-3ab5dbc7a6bc"
+   ]
+  },
+  {
+   "id": "EVT-028",
+   "titre": "Plan d’action CEDEAO sur le handicap : la FOAPH fait le bilan à mi-parcours à Lomé",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "date_evenement": "2026-12-02T08:55:08+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Icilome",
+     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0g5TGNyUDU3ME5QNVk5SWxmZUVpVXRrY2ZibElLY1Z0T2c1NFFGWFFiY0tUb3hVUFlqTnYzUU9Da0ZVUnktaFl5ZElvQ2NBU2RVOWRYMkZpaHpSRDhKOGw3TlYyeC1BbThOcmVjbi1taUVnbkYtTmEwTFlVcTlLeWgydnlaS2pGZ3dBMU0xOXdHRVFzNEVFczhuaUplZEpSTXNkYjByRUNkSW5n?oc=5",
+     "date": "2026-12-02T08:55:08+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-f4f3ae992a74"
+   ]
+  },
+  {
+   "id": "EVT-029",
+   "titre": "L'Exarchat de Moscou en Afrique : Un cheval de Troie politique de la Russie sous couvert de foi orthodoxe",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-03T07:00:29+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "https://corbeaunews-centrafrique.org/",
+     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcmVKQVNvNG1lUXRZX2FSMWJoSjJVdzJXN1FfY0pXWVBKUkpfRHY1bFRuSElLQUQ1aTlXWTBpdlBqQUVHeE5VMjA0T3FpZ285UGFWMFJ6WFU3NklGV09lbjh0VEk0VmRWX2JSM2F5MTUzcGthMXdmYnRnV2hiS09KdGh1ZjJETFFkWlVFdS1Ld0F5TlU2b2FQb0IzU3RHRVltbGdGenJ6Y1FsVEhXMWMtSkhDc3JITWJmam8zQjhiNHkwT0o4QTlTbmxCNHZlTTczdHdobWxJMA?oc=5",
+     "date": "2026-12-03T07:00:29+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-0bff2ae0b16f"
+   ]
+  },
+  {
+   "id": "EVT-030",
+   "titre": "Retour forcé",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-03T15:24:26+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "République Togolaise",
+     "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03QlVmVGd3RGhsbHBwMGduX2ozZXc0a1JqXzBQM0ZiYXhuTWd3dTlvTlAyZXFFU1pMcjNPRFN6UEtnTW5LOTc5ZW1EbUJvdlRCUHUxcUFRaVpjVXU0OEVyMktmMWtQTEFNX004bEhUbHphaDd6UXJ5eDh3VzQ?oc=5",
+     "date": "2026-12-03T15:24:26+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-8a721dafca7e"
+   ]
+  },
+  {
+   "id": "EVT-031",
+   "titre": "فرنسا خارج المبادرة.. 9 دول أوروبية تطالب بإحياء برامج دعم المجتمع المدني في الساحل",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-03T05:46:31+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "متن نيوز",
+     "lien": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5iMGtac2xhTVpqRWVkVlZoTkQ4eEpLTzdUeWR1cXdHY0hndDJlV2tRMkltWl9YMmY1TjdrT1FmejRUU0JObVE?oc=5",
+     "date": "2026-12-03T05:46:31+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-bacdba8766d2"
+   ]
+  }
+ ],
+ "publications": [
+  {
+   "id": "2026-12-04-RADAR-REVUE",
+   "type": "revue_de_presse",
+   "origine": "radar",
+   "canaux": [
+    "telegram_chaine"
+   ],
+   "titre": "Revue de presse du Radar",
+   "texte": "📡 COSES VEILLE — Revue de presse du vendredi 4 décembre 2026\nÉdition automatique du Radar : titres, extraits et liens des sources, sans commentaire.\n\nVoici les titres du jour dans l'espace AES, en Kama (Afrique) et dans le monde.\n\n🟡 CONFÉDÉRATION AES\n• UE-AES: Vers une normalisation des relations\n  Cameroon-Tribune — https://news.google.com/rss/articles/CBMingFBVV95cUxPdlNIcTJERWtndEhXS3NTZGpPei0xTWplbGFlWFVYa0lFSEh6X1BMRHUxVjJJQjg3Wkg5Q2JZNEhYZ1pvWFJsUVRGX2dib1ZkMkJGUVZRRnl2eEJfS01PN2tZaFlyUXY4QlJ2MzhZZ3FwMVN2UDBaRkJZWVBQSFY0RUNmMy0tWUsyVGc4djlSZUJDTmpycmk5bkhHQVI5QQ?oc=5\n• [EN] AES twelve years after Niger, UNESCO recognizes the joking kinship of the three countries\n  beninwebtv.com — https://news.google.com/rss/articles/CBMitgFBVV95cUxOMUlfZ1ZwcThOMFZEZ3VJZVFHTW5tTHI1dTd4R2RYVEJlMTRhWHR4RE5WMXdmX3JKdExkUXh1MHR5ckpfSVF3Z1hQRk9hQlZjdHd0aUhmcXZPQVNOanZRTURybGRpbnhLakN0TDdNSHFxZnVkZ1d6WlMtSW9iX3Y2YmxWdmM0ZURNYTYxV1Q0NzF6TkU1SEhQX3BqaHJUZWpXYmxDalpUR05sZTZMUlU4d3lBUU5Edw?oc=5\n\n🔴 BURKINA FASO\n• Budget, coton, santé : les décisions du Conseil des ministres burkinabè\n  L-FRII — https://news.google.com/rss/articles/CBMikAFBVV95cUxQTVZKdi1YLWlvRjhfcGJPR3liN0Q1UndKNF84R2VsNmM3U3R2VHd0WFJ6SlhLbWxKblBUTGQzM3I5dWdQOGhnVTJTY0YxejB4cEtsX3JMTVhSdUhxc2IxdkJfUWQ0SlkxQVF0Zk12S0ltb1F0SDUzT2tJWDB6ZHA4Q0stUDRHbEZfdGM2bEFEdzY?oc=5\n• Bulletin Officiel de la Cote de la BRVM du 03 décembre 2026\n  Le Bulletin Officiel de la Cote de la BRVM du 03 décembre 2026 et les documents y rattachés sont mis à votre disposition par le lien de téléchargement ci-après : https://bfin.brvm.org/boc/boc_jour.aspx. Documents…\n  L'Économiste du Faso — https://leconomistedufaso.com/2026/12/04/bulletin-officiel-de-la-cote-de-la-brvm-du-03-decembre-2026/\n• Burkina/Cyber sécurité : Orange Burkina alerte sur la multiplication des cas d’arnaques et renforce son dispositif de protection\n  leFaso.net - L'actualité au Burkina Faso — https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DMDVtYTdWZ0EtRERjMWVCR245c2l0Nnd0UmhpWEdhTHZLRVdKLW1kMFcyTkN3cmtEZ244bUJ3d1J5a1pRUC1WczZGMk9YVU5yV1o4?oc=5\n• AGL BURKINA FASO RÉCOMPENSE LE MEILLEUR ACTEUR DU CINÉMA AFRICAIN AUX SOTIGUI AWARDS 2026\n  Burkina24.com — https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSFRWQ3ZZb2QwUjloQlhkYXA4cFBtUkQ1QTNwbDB6bVFtQWxBRHRFbDB6UTNvSTNlT3JPRHI5dFBWMjhxYmVBTlFOZjZRclgxX1k1Vjh5TzFTbHBkaXBVSEczdWlZLXJsU0hEZ014XzBKV0ZmRHg1eHlLZmhUNkQ0dm9zYUpmSFJEMEhTMU5OeDh2WVpEdlRNTjZ1MDlhX0ZONDI2UDlRVGoyNU1lQlc2Z21rWjd2MzJFTExkYzJMVXc?oc=5\n\n🟢 MALI\n• Qatar 2026 : L’Italie, l’Argentine, le Brésil et l’Espagne filent en quarts de finale, le Mali et le Sénégal en piste pour la suite des huitièmes\n  Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Qatar 2026 : L’Italie, l’Argentine, le Brésil et l’Espagne filent en quarts de finale, le Mali et le Sénégal en piste pour la…\n  Mali Actu — https://maliactu.net/qatar-2026-litalie-largentine-le-bresil-et-lespagne-filent-en-quarts-de-finale-le-mali-et-le-senegal-en-piste-pour-la-suite-des-huitiemes/\n\n🟠 NIGER\n• Scaling Inclusive Energy Access in Fragile Settings in Niger\n  Country: Niger Source: Prosper Global Please refer to the attached file. In rural Niger, fewer than one in four people have access to electricity, and for most vulnerable households, buying a solar home system is out…\n  ReliefWeb (OCHA) — https://reliefweb.int/report/niger/scaling-inclusive-energy-access-fragile-settings-niger\n\n🌍 KAMA\n• Cameroon: Cameroun : un partenariat CICR-CNRPH pour redonner autonomie aux victimes du conflit\n  Country: Cameroon Source: International Committee of the Red Cross À l’occasion de la Journée internationale des personnes handicapées, la Délégation régionale du Comité international de la Croix-Rouge pour Kama…\n  ReliefWeb (OCHA) — https://reliefweb.int/report/cameroon/cameroun-un-partenariat-cicr-cnrph-pour-redonner-autonomie-aux-victimes-du-conflit\n• Bénin: décès d’une élève de 14 ans à Za-Kpota après une agression présumée sur le chemin de l’école\n  La commune de Za-Kpota, dans le département du Zou, est sous le choc après le décès de Pamela Adètè, une collégienne âgée de 14 ans scolarisée au CEG de la localité, consécutif à une violente agression sexuelle…\n  Benin Web TV — https://beninwebtv.bj/benin-deces-dune-eleve-de-14-ans-a-za-kpota-apres-une-agression-presumee-sur-le-chemin-de-lecole/\n\n🌐 MONDE\n• World: How does El Niño put human rights at risk?\n  Country: World Source: Amnesty International El Niño can increase the likelihood of extreme heat, drought, floods and storms worldwide. Climate change, inequality, corporate conduct and government action, as well as…\n  ReliefWeb (OCHA) — https://reliefweb.int/report/world/how-does-el-nino-put-human-rights-risk\n• Miami Heat, NBA'de 16 sayı geriden gelerek kazandı\n  Amerikan Basketbol Ligi'nde (NBA) Miami Heat, konuk ettiği Washington Wizards'ı 16 sayı geriden gelerek 125-121 mağlup etti.\n  Anadolu — https://www.aa.com.tr/tr/spor/miami-heat-nbade-16-sayi-geriden-gelerek-kazandi/4147422\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  },
+  {
+   "id": "2026-12-04-RADAR-INVITES",
+   "type": "message_invites",
+   "origine": "radar",
+   "canaux": [
+    "whatsapp",
+    "facebook"
+   ],
+   "titre": "À la une (invités)",
+   "texte": "📡 COSES VEILLE — 4 décembre 2026\n\nÀ la une aujourd'hui dans l'espace AES et en Kama (Afrique) :\n\n🟢 Budget, coton, santé : les décisions du Conseil des ministres burkinabè\n🟢 Scaling Inclusive Energy Access in Fragile Settings in Niger\n🟢 Bulletin Officiel de la Cote de la BRVM du 03 décembre 2026\n\nTous les titres et les liens des sources sur notre chaîne Telegram : lien ci-dessous 👇\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  }
+ ],
+ "signaux": [
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Qatar 2026 : L’Italie, l’Argentine, le Brésil et l’Espagne filent en quarts de finale, le Mali et le Sénégal en piste pour la suite des huitièmes",
+   "lien": "https://maliactu.net/qatar-2026-litalie-largentine-le-bresil-et-lespagne-filent-en-quarts-de-finale-le-mali-et-le-senegal-en-piste-pour-la-suite-des-huitiemes/",
+   "date_publication": "2026-12-04T07:25:51+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Qatar 2026 : L’Italie, l’Argentine, le Brésil et l’Espagne filent en quarts de finale, le Mali et le Sénégal en piste pour la suite des huitièmes Le tableau final de la compétition planétaire cadette prend…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-6e7d3ccc2965",
+   "pays": [
+    "ML",
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Miami Heat, NBA'de 16 sayı geriden gelerek kazandı",
+   "lien": "https://www.aa.com.tr/tr/spor/miami-heat-nbade-16-sayi-geriden-gelerek-kazandi/4147422",
+   "date_publication": "2026-12-04T07:25:03+00:00",
+   "extrait": "Amerikan Basketbol Ligi'nde (NBA) Miami Heat, konuk ettiği Washington Wizards'ı 16 sayı geriden gelerek 125-121 mağlup etti.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-b1437995a5cc",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C11",
+   "source_nom": "Benin Web TV",
+   "titre": "Bénin: décès d’une élève de 14 ans à Za-Kpota après une agression présumée sur le chemin de l’école",
+   "lien": "https://beninwebtv.bj/benin-deces-dune-eleve-de-14-ans-a-za-kpota-apres-une-agression-presumee-sur-le-chemin-de-lecole/",
+   "date_publication": "2026-12-04T07:22:13+00:00",
+   "extrait": "La commune de Za-Kpota, dans le département du Zou, est sous le choc après le décès de Pamela Adètè, une collégienne âgée de 14 ans scolarisée au CEG de la localité, consécutif à une violente agression sexuelle présumée survenue dans le village d’Agondopké, arrondissement de Za-Tanta. Saisi par…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-47d83cdb8555",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R02",
+   "source_nom": "Cameroon-Tribune",
+   "titre": "UE-AES: Vers une normalisation des relations",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdlNIcTJERWtndEhXS3NTZGpPei0xTWplbGFlWFVYa0lFSEh6X1BMRHUxVjJJQjg3Wkg5Q2JZNEhYZ1pvWFJsUVRGX2dib1ZkMkJGUVZRRnl2eEJfS01PN2tZaFlyUXY4QlJ2MzhZZ3FwMVN2UDBaRkJZWVBQSFY0RUNmMy0tWUsyVGc4djlSZUJDTmpycmk5bkhHQVI5QQ?oc=5",
+   "date_publication": "2026-12-04T07:10:00+00:00",
+   "extrait": "UE-AES: Vers une normalisation des relations Cameroon-Tribune",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-66f0ef029660",
+   "pays": [
+    "AES",
+    "MONDE"
+   ],
+   "themes": [
+    "A_confederation"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Gaziantep FK, Süper Lig'de yarın TÜMOSAN Konyaspor'a konuk olacak",
+   "lien": "https://www.aa.com.tr/tr/spor/gaziantep-fk-super-ligde-yarin-tumosan-konyaspora-konuk-olacak/4147406",
+   "date_publication": "2026-12-04T07:09:41+00:00",
+   "extrait": "Gaziantep FK, Trendyol Süper Lig'in 14. haftasında yarın deplasmanda TÜMOSAN Konyaspor ile karşılaşacak.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-ab9371f63f4a",
+   "pays": [],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Scaling Inclusive Energy Access in Fragile Settings in Niger",
+   "lien": "https://reliefweb.int/report/niger/scaling-inclusive-energy-access-fragile-settings-niger",
+   "date_publication": "2026-12-04T05:45:02+00:00",
+   "extrait": "Country: Niger Source: Prosper Global Please refer to the attached file. In rural Niger, fewer than one in four people have access to electricity, and for most vulnerable households, buying a solar home system is out of reach, even with a subsidy. SIFRAS (Scaling Inclusive Energy-as-a-Service in…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-d41af795f9e3",
+   "pays": [
+    "NE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Cameroon: Cameroun : un partenariat CICR-CNRPH pour redonner autonomie aux victimes du conflit",
+   "lien": "https://reliefweb.int/report/cameroon/cameroun-un-partenariat-cicr-cnrph-pour-redonner-autonomie-aux-victimes-du-conflit",
+   "date_publication": "2026-12-04T05:38:00+00:00",
+   "extrait": "Country: Cameroon Source: International Committee of the Red Cross À l’occasion de la Journée internationale des personnes handicapées, la Délégation régionale du Comité international de la Croix-Rouge pour l’Afrique centrale met en lumière les efforts déployés pour améliorer la prise en charge…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-d1c9fdfe8236",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R11",
+   "source_nom": "Bénin Web TV",
+   "titre": "Burkina Faso : un nouvel organe pour surveiller les revenus miniers",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yZkVyYTF1WU1TbzNlaDJUaHRxMWJsWFpqUkdvT0ZJcVQ0bjhKM1A2NmxMYk1OSlFLRG5OYnpKSWs0VEo1UURJNXNBLThQTHF3TEdXUzZJcTFlNkp2UHMyWEIwMWhRSkhqbzVHbjZmTGxzQjNvQWw0MEt3?oc=5",
+   "date_publication": "2026-12-04T03:09:07+00:00",
+   "extrait": "Burkina Faso : un nouvel organe pour surveiller les revenus miniers Bénin Web TV",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "BF",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-aa632bd0937a",
+   "pays": [
+    "BF",
+    "KAMA"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R11",
+   "source_nom": "L-FRII",
+   "titre": "Burkina Faso : une preuve de vaccination exigée pour le transport et la vente du bétail",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVVdfWHlyaWtqWWstcDBnMUg4TzI0LTdfNlNZaEJ0VWg3cWRBV3dNcG4wRUNCZnVwRXdPMVRxTFNqbE1EMTlseXlhNXA3RDBXZ0pRSE1nODdRRmR4b3JMY3UzX1ZxU25GZ0pPOWRtMlZTZ3BtaW1POXVwOHFoYlNaYm1uUWxWNHJYT0xYR01aNDN4dkRPWkl6TWNpcjRLb3ZlNGh2aTJkMXg?oc=5",
+   "date_publication": "2026-12-03T23:19:12+00:00",
+   "extrait": "Burkina Faso : une preuve de vaccination exigée pour le transport et la vente du bétail L-FRII",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "BF",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-72a0ffeca9ff",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R11",
+   "source_nom": "L-FRII",
+   "titre": "Budget, coton, santé : les décisions du Conseil des ministres burkinabè",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTVZKdi1YLWlvRjhfcGJPR3liN0Q1UndKNF84R2VsNmM3U3R2VHd0WFJ6SlhLbWxKblBUTGQzM3I5dWdQOGhnVTJTY0YxejB4cEtsX3JMTVhSdUhxc2IxdkJfUWQ0SlkxQVF0Zk12S0ltb1F0SDUzT2tJWDB6ZHA4Q0stUDRHbEZfdGM2bEFEdzY?oc=5",
+   "date_publication": "2026-12-03T23:04:41+00:00",
+   "extrait": "Budget, coton, santé : les décisions du Conseil des ministres burkinabè L-FRII",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "BF",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-d76e2c6c6f16",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "D_economie",
+    "F_societe"
+   ],
+   "mots_forts": [
+    "conseil des ministres",
+    "budget"
+   ]
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "leFaso.net - L'actualité au Burkina Faso",
+   "titre": "Burkina/Cyber sécurité : Orange Burkina alerte sur la multiplication des cas d’arnaques et renforce son dispositif de protection",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DMDVtYTdWZ0EtRERjMWVCR245c2l0Nnd0UmhpWEdhTHZLRVdKLW1kMFcyTkN3cmtEZ244bUJ3d1J5a1pRUC1WczZGMk9YVU5yV1o4?oc=5",
+   "date_publication": "2026-12-03T16:06:15+00:00",
+   "extrait": "Burkina/Cyber sécurité : Orange Burkina alerte sur la multiplication des cas d’arnaques et renforce son dispositif de protection leFaso.net - L'actualité au Burkina Faso",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-69903565de8b",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R07",
+   "source_nom": "Firstpost",
+   "titre": "'No New Masters': Burkina Faso, Mali, Niger Challenge EU's Sahel Reset | Firstpost Africa",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUUJLZEt3QkpyVkl5Z0NFZS0wM19YMVY5bmNUWUtCalBOaENyUVNUS095WjF6VmdWOW9ocHFWcm1yZnZieVJaaWlRSi1wU3dDd0U1OHJjVUFpTUlUX1V0b3JvWjZSRWFTMVVBZ3lTaTVHUFA2SnhNbDdhOGs0aFdSMk9iTE9ueUhUcHM0OEdKNTdiVzhtMFJQRGMtZk93YzZuXzBlOHUySXdENU5RaHM3NnVzeGtQbTdSWExmMm03WjNYOEt0SDgtcThkQS12Sy1ZSjljdzAzNUZaclNk0gHiAUFVX3lxTE4yQm5ySm01WU93SXdLMVJNZUFBTXYtSEVYZDJiMnVtb2F1ZjlqUFZsSUxNMExhTnNyVXFfaHlDc1Q3ZmlaQ095MVFhRnptZ20zMGJaY3FING9LTzJlWnBKbldydTh5UEprRGpUZDBCczRoQWhFWEpwTV95dWltQTJuOV9wTmlqNTVVMlRQeThScjZmUWNsZ0d1dGhWM2Q1MVhPV05ESTd5czBBMEJLSEFGUUY1dUpGWVdackQzaDdTUmJZVkxYaUxYOWhXSm1Zd1RPOXRHYWxWRnYyNVNyUUNvYVE?oc=5",
+   "date_publication": "2026-12-03T15:58:18+00:00",
+   "extrait": "'No New Masters': Burkina Faso, Mali, Niger Challenge EU's Sahel Reset | Firstpost Africa Firstpost",
+   "langue": "en",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-dd09a7eea416",
+   "pays": [
+    "BF",
+    "ML",
+    "NE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "Burkina24.com",
+   "titre": "AGL BURKINA FASO RÉCOMPENSE LE MEILLEUR ACTEUR DU CINÉMA AFRICAIN AUX SOTIGUI AWARDS 2026",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSFRWQ3ZZb2QwUjloQlhkYXA4cFBtUkQ1QTNwbDB6bVFtQWxBRHRFbDB6UTNvSTNlT3JPRHI5dFBWMjhxYmVBTlFOZjZRclgxX1k1Vjh5TzFTbHBkaXBVSEczdWlZLXJsU0hEZ014XzBKV0ZmRHg1eHlLZmhUNkQ0dm9zYUpmSFJEMEhTMU5OeDh2WVpEdlRNTjZ1MDlhX0ZONDI2UDlRVGoyNU1lQlc2Z21rWjd2MzJFTExkYzJMVXc?oc=5",
+   "date_publication": "2026-12-03T11:53:21+00:00",
+   "extrait": "AGL BURKINA FASO RÉCOMPENSE LE MEILLEUR ACTEUR DU CINÉMA AFRICAIN AUX SOTIGUI AWARDS 2026 Burkina24.com",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-62824e789c4a",
+   "pays": [
+    "BF",
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "24heureinfo",
+   "titre": "Burkina Faso : la campagne faunique reprend dans le complexe PONASI",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdUhhVy12R1ZtWkYtMTFveVpKWVVJUHFyZW1SNjljcno1a0RpdktuLTIyTk5rY3EzdmdCcDNJV2p1WEJtYzdKWEJXRUNWNXZPS2JabkktcWhvSU8yRXJGWHRDRlNxNGFwVGo4bC1Lc3E1a2U5ajVqWGw1N2p1UTk0NW5NWGZIX0VRVTBJWVUxOA?oc=5",
+   "date_publication": "2026-12-03T10:27:32+00:00",
+   "extrait": "Burkina Faso : la campagne faunique reprend dans le complexe PONASI 24heureinfo",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-6cdc8f1ef813",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R15",
+   "source_nom": "https://corbeaunews-centrafrique.org/",
+   "titre": "L'Exarchat de Moscou en Afrique : Un cheval de Troie politique de la Russie sous couvert de foi orthodoxe",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcmVKQVNvNG1lUXRZX2FSMWJoSjJVdzJXN1FfY0pXWVBKUkpfRHY1bFRuSElLQUQ1aTlXWTBpdlBqQUVHeE5VMjA0T3FpZ285UGFWMFJ6WFU3NklGV09lbjh0VEk0VmRWX2JSM2F5MTUzcGthMXdmYnRnV2hiS09KdGh1ZjJETFFkWlVFdS1Ld0F5TlU2b2FQb0IzU3RHRVltbGdGenJ6Y1FsVEhXMWMtSkhDc3JITWJmam8zQjhiNHkwT0o4QTlTbmxCNHZlTTczdHdobWxJMA?oc=5",
+   "date_publication": "2026-12-03T07:00:29+00:00",
+   "extrait": "L'Exarchat de Moscou en Afrique : Un cheval de Troie politique de la Russie sous couvert de foi orthodoxe https://corbeaunews-centrafrique.org/",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-0bff2ae0b16f",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R12",
+   "source_nom": "الإذاعة الجزائرية |",
+   "titre": "Séminaire de haut niveau sur la paix et la sécurité en Afrique: M. Attaf souligne l'importance de renforcer l'unité du Groupe A3 et de développer ses mécanismes de travail",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rdE9SSHBBbDlrMmU5MUdLckhTeld1Q05RQTBWOFdnT0lnNkMwbnRjNmtWQXE1YWhFb21WZFpmVXFhQ25wQkVsbGJpOXhobEx1MEJlQzNB?oc=5",
+   "date_publication": "2026-12-02T16:19:30+00:00",
+   "extrait": "Séminaire de haut niveau sur la paix et la sécurité en Afrique: M. Attaf souligne l'importance de renforcer l'unité du Groupe A3 et de développer ses mécanismes de travail الإذاعة الجزائرية |",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "KAMA",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-3ab5dbc7a6bc",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R07",
+   "source_nom": "beninwebtv.com",
+   "titre": "AES twelve years after Niger, UNESCO recognizes the joking kinship of the three countries",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMUlfZ1ZwcThOMFZEZ3VJZVFHTW5tTHI1dTd4R2RYVEJlMTRhWHR4RE5WMXdmX3JKdExkUXh1MHR5ckpfSVF3Z1hQRk9hQlZjdHd0aUhmcXZPQVNOanZRTURybGRpbnhLakN0TDdNSHFxZnVkZ1d6WlMtSW9iX3Y2YmxWdmM0ZURNYTYxV1Q0NzF6TkU1SEhQX3BqaHJUZWpXYmxDalpUR05sZTZMUlU4d3lBUU5Edw?oc=5",
+   "date_publication": "2026-12-02T15:47:48+00:00",
+   "extrait": "AES twelve years after Niger, UNESCO recognizes the joking kinship of the three countries beninwebtv.com",
+   "langue": "en",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-bf709f542326",
+   "pays": [
+    "AES",
+    "NE"
+   ],
+   "themes": [
+    "A_confederation"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "Gazeta din Vest",
+   "titre": "Melbet bonus comment utiliser : guide complet pour les joueurs du Burkina Faso -",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbzdjb2E5NldLQ3BUbnZxd2ZEZ21xcVZzZG03TmJ0d3dwM1NialdULUExS0FUTjFXOV9uM0tuMWhsZGYwdU9kUVk3dkxFS0VLQTFITHJBTjNQNWdsSjRyQklfTWhKbHhZTEY1RGp6b0tmMnZ6T3gwUmt6b1FQazFIOUdBOHF3Sl9PdVdTRVJ0R0Y3MFZtS3lJQWU0WTJ3RURSaWZ1QQ?oc=5",
+   "date_publication": "2026-12-02T10:11:52+00:00",
+   "extrait": "Melbet bonus comment utiliser : guide complet pour les joueurs du Burkina Faso - Gazeta din Vest",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-5b18f3581c82",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R13",
+   "source_nom": "Icilome",
+   "titre": "Plan d’action CEDEAO sur le handicap : la FOAPH fait le bilan à mi-parcours à Lomé",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0g5TGNyUDU3ME5QNVk5SWxmZUVpVXRrY2ZibElLY1Z0T2c1NFFGWFFiY0tUb3hVUFlqTnYzUU9Da0ZVUnktaFl5ZElvQ2NBU2RVOWRYMkZpaHpSRDhKOGw3TlYyeC1BbThOcmVjbi1taUVnbkYtTmEwTFlVcTlLeWgydnlaS2pGZ3dBMU0xOXdHRVFzNEVFczhuaUplZEpSTXNkYjByRUNkSW5n?oc=5",
+   "date_publication": "2026-12-02T08:55:08+00:00",
+   "extrait": "Plan d’action CEDEAO sur le handicap : la FOAPH fait le bilan à mi-parcours à Lomé Icilome",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "KAMA",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-f4f3ae992a74",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "E06",
+   "source_nom": "ABC Bourse (cours de l'or)",
+   "titre": "Derichebourg affiche un EBITDA en hausse de 27,1 % et prévoit de doubler son dividende",
+   "lien": "https://www.abcbourse.com/marches/derichebourg-affiche-un-ebitda-en-hausse-de-27-1-et-prevoit-de-doubler-son-div_707142",
+   "date_publication": "2026-12-04T08:13:19+00:00",
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-5f61bb7779f4",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "E06",
+   "source_nom": "ABC Bourse (cours de l'or)",
+   "titre": "Dassault Systèmes relevé à \"accumuler\" par AlphaValue",
+   "lien": "https://www.abcbourse.com/marches/dassault-systemes-releve-a-accumuler-par-alphavalue_707141",
+   "date_publication": "2026-12-04T08:10:38+00:00",
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-27ca16a914f4",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "KVKK, ücretli araç park yerlerinde kişisel verilerin işlenmesine ilişkin duyuru yayımladı",
+   "lien": "https://www.aa.com.tr/tr/gundem/kvkk-ucretli-arac-park-yerlerinde-kisisel-verilerin-islenmesine-iliskin-duyuru-yayimladi/4147416",
+   "date_publication": "2026-12-04T07:18:50+00:00",
+   "extrait": "Kişisel Verileri Koruma Kurumu (KVKK), \"Ücretli Yol Kenarı Araç Park Yerlerinde Park Ücretinin Ödenmemesi Halinde Kişisel Verilerin İşlenmesine İlişkin Kamuoyu Duyurusu\"nu yayımladı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-0ae94c9c1864",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "Bulletin Officiel de la Cote de la BRVM du 03 décembre 2026",
+   "lien": "https://leconomistedufaso.com/2026/12/04/bulletin-officiel-de-la-cote-de-la-brvm-du-03-decembre-2026/",
+   "date_publication": "2026-12-04T07:17:29+00:00",
+   "extrait": "Le Bulletin Officiel de la Cote de la BRVM du 03 décembre 2026 et les documents y rattachés sont mis à votre disposition par le lien de téléchargement ci-après : https://bfin.brvm.org/boc/boc_jour.aspx. Documents rattachés : Communiqué – SONOCO METAL PACKAGING SIEM CI ; Calendrier de paiement de…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-dfce2399c131",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Avustralya'da büyük perakende şirketine yönelik siber saldırıda 14 milyondan fazla kişinin verileri sızdırıldı",
+   "lien": "https://www.aa.com.tr/tr/dunya/avustralyada-buyuk-perakende-sirketine-yonelik-siber-saldirida-14-milyondan-fazla-kisinin-verileri-sizdirildi/4147412",
+   "date_publication": "2026-12-04T07:16:58+00:00",
+   "extrait": "Avustralya'da birçok süpermarket ve mağazayı bünyesinde barındıran büyük perakende şirketi Woolworths Grup'a düzenlenen siber saldırıda, 14 milyondan fazla kişinin verilerinin sızdırıldığı bildirildi.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-bd2d76612f1b",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Borsa güne düşüşle başladı",
+   "lien": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4147411",
+   "date_publication": "2026-12-04T07:16:08+00:00",
+   "extrait": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,43 düşüşle 10.840,92 puandan başladı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-de4d2ecc9a6c",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Erzurum, Ardahan, Ağrı ve Kars yeniden beyaza büründü",
+   "lien": "https://www.aa.com.tr/tr/gundem/erzurum-ardahan-agri-ve-kars-yeniden-beyaza-burundu/4147409",
+   "date_publication": "2026-12-04T07:12:01+00:00",
+   "extrait": "Erzurum, Ardahan, Ağrı ve Kars'ta kar etkili olurken, cadde, sokak ve kaldırımlarda buzlanma oluştu.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-0ee32a8c0beb",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Cumhurbaşkanı Erdoğan'dan Prof. Dr. Yusuf Ziya Kavakçı için taziye mesajı",
+   "lien": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-prof-dr-yusuf-ziya-kavakci-icin-taziye-mesaji/4147402",
+   "date_publication": "2026-12-04T07:07:58+00:00",
+   "extrait": "Cumhurbaşkanı Recep Tayyip Erdoğan, Prof. Dr. Yusuf Ziya Kavakçı'nın vefatı nedeniyle taziye mesajı yayımladı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-f6b22efe54ac",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Tesla Yönetim Kurulu Başkanı, SpaceX ile birleşme konusunda henüz anlaşmaya varılmadığını söyledi",
+   "lien": "https://www.aa.com.tr/tr/bilim-teknoloji/tesla-yonetim-kurulu-baskani-spacex-ile-birlesme-konusunda-henuz-anlasmaya-varilmadigini-soyledi/4147360",
+   "date_publication": "2026-12-04T06:17:09+00:00",
+   "extrait": "Tesla Yönetim Kurulu Başkanı Robyn Denholm, SpaceX ile olası bir birleşmeye ilişkin bir dizi karmaşık meseleyi ele aldıklarını ancak henüz bir anlaşmaya varmadıklarını bildirdi.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-c83c120ac22f",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "World: How does El Niño put human rights at risk?",
+   "lien": "https://reliefweb.int/report/world/how-does-el-nino-put-human-rights-risk",
+   "date_publication": "2026-12-04T05:35:18+00:00",
+   "extrait": "Country: World Source: Amnesty International El Niño can increase the likelihood of extreme heat, drought, floods and storms worldwide. Climate change, inequality, corporate conduct and government action, as well as racism and the legacies of colonialism, shape whether these hazards become human…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-609845e5b45d",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "République Togolaise",
+   "titre": "Retour forcé",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03QlVmVGd3RGhsbHBwMGduX2ozZXc0a1JqXzBQM0ZiYXhuTWd3dTlvTlAyZXFFU1pMcjNPRFN6UEtnTW5LOTc5ZW1EbUJvdlRCUHUxcUFRaVpjVXU0OEVyMktmMWtQTEFNX004bEhUbHphaDd6UXJ5eDh3VzQ?oc=5",
+   "date_publication": "2026-12-03T15:24:26+00:00",
+   "extrait": "Retour forcé République Togolaise",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-8a721dafca7e",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R08",
+   "source_nom": "متن نيوز",
+   "titre": "فرنسا خارج المبادرة.. 9 دول أوروبية تطالب بإحياء برامج دعم المجتمع المدني في الساحل",
+   "lien": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5iMGtac2xhTVpqRWVkVlZoTkQ4eEpLTzdUeWR1cXdHY0hndDJlV2tRMkltWl9YMmY1TjdrT1FmejRUU0JObVE?oc=5",
+   "date_publication": "2026-12-03T05:46:31+00:00",
+   "extrait": "فرنسا خارج المبادرة.. 9 دول أوروبية تطالب بإحياء برامج دعم المجتمع المدني في الساحل متن نيوز",
+   "langue": "ar",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-04T07:29:03.424270+00:00",
+   "id": "SIG-bacdba8766d2",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  }
+ ],
+ "sante_sources": [
+  {
+   "source_id": "A01",
+   "nom": "Présidence du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://www.presidencedufaso.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A02",
+   "nom": "Gouvernement du Burkina Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://gouvernement.gov.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A16",
+   "nom": "Journal officiel du Burkina Faso (JOBF)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "A17",
+   "nom": "LégiBurkina",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "A03",
+   "nom": "Présidence de la République du Mali",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://koulouba.ml/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A04",
+   "nom": "Primature du Mali",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "A05",
+   "nom": "Présidence de la République du Niger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "A07",
+   "nom": "Agence d'information du Burkina (AIB)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://www.aib.media/?feed=rss2",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A08",
+   "nom": "Sidwaya",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.sidwaya.info/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A09",
+   "nom": "RTB",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 19,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A10",
+   "nom": "AMAP",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://amap.ml/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A11",
+   "nom": "L'Essor",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "A12",
+   "nom": "ORTM",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "A13",
+   "nom": "Agence nigérienne de presse (ANP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://anp.ne/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A14",
+   "nom": "Le Sahel (ONEP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.lesahel.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A15",
+   "nom": "RTN",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "B01",
+   "nom": "LeFaso.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 82,
+   "message": "https://lefaso.net/spip.php?page=backend",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B02",
+   "nom": "Burkina24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 6,
+   "message": "https://burkina24.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B03",
+   "nom": "L'Observateur Paalga",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 4,
+   "message": "http://www.lobservateur.bf/index.php?format=feed&type=rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B04",
+   "nom": "L'Économiste du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://leconomistedufaso.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B05",
+   "nom": "Aujourd'hui au Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://aujourd8.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B06",
+   "nom": "Le Pays",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://lepays.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B07",
+   "nom": "Wakat Séra",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.wakatsera.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B08",
+   "nom": "Maliweb",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B09",
+   "nom": "Journal du Mali",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.journaldumali.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B10",
+   "nom": "L'Express du Mali",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "B11",
+   "nom": "Studio Tamani",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.studiotamani.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B12",
+   "nom": "Bamada.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://bamada.net/feed",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B13",
+   "nom": "Mali Actu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://maliactu.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B14",
+   "nom": "ActuNiger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "B15",
+   "nom": "Niger Inter",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://nigerinter.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B17",
+   "nom": "Aïr Info (Agadez)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://airinfoagadez.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B16",
+   "nom": "Niamey et les 2 jours",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "C01",
+   "nom": "Union africaine",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://au.int/fr/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C02",
+   "nom": "CEDEAO",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://www.ecowas.int/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C03",
+   "nom": "UEMOA",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "C04",
+   "nom": "BCEAO",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.bceao.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C05",
+   "nom": "Secrétariat de la ZLECAf",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://au-afcfta.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C06",
+   "nom": "APA News",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C07",
+   "nom": "Africanews",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://fr.africanews.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C08",
+   "nom": "Africa24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://africa24tv.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C09",
+   "nom": "Agence Ecofin",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.agenceecofin.com/component/obrss/agence-ecofin-full",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C10",
+   "nom": "Jeune Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.jeuneafrique.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C11",
+   "nom": "Benin Web TV",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://beninwebtv.bj/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C12",
+   "nom": "KOACI",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C13",
+   "nom": "Le360 Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 5,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C14",
+   "nom": "Agence ivoirienne de presse (AIP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.aip.ci/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C15",
+   "nom": "Agence de presse sénégalaise (APS)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://aps.sn/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C16",
+   "nom": "Algérie Presse Service (APS)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "C17",
+   "nom": "AllAfrica",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "D01",
+   "nom": "Reuters Afrique",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "D02",
+   "nom": "Associated Press",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "D03",
+   "nom": "Anadolu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.aa.com.tr/fr/rss/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D04",
+   "nom": "Xinhua (français)",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 18,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D05",
+   "nom": "TASS",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "D06",
+   "nom": "Al Jazeera Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 20,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D07",
+   "nom": "BBC Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 35,
+   "message": "https://www.bbc.com/afrique/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D08",
+   "nom": "RFI Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 26,
+   "message": "https://www.rfi.fr/fr/afrique/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D09",
+   "nom": "Sputnik Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 100,
+   "message": "https://fr.sputniknews.africa/export/rss2/archive/index.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D16",
+   "nom": "InfoBRICS",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D10",
+   "nom": "ONU Info",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 25,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D11",
+   "nom": "ReliefWeb (OCHA)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://reliefweb.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D12",
+   "nom": "HCR",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "D13",
+   "nom": "FMI",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "D14",
+   "nom": "Banque mondiale",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "D15",
+   "nom": "Banque africaine de développement",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "E01",
+   "nom": "International Crisis Group",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "E02",
+   "nom": "ACLED",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 6,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E03",
+   "nom": "ISS Africa",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 10,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E04",
+   "nom": "Africa Center for Strategic Studies",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "E05",
+   "nom": "Sahel.watch",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://sahel.watch/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E06",
+   "nom": "ABC Bourse (cours de l'or)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.abcbourse.com/rss/displaynewsrss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E07",
+   "nom": "World Nuclear News (uranium)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://www.world-nuclear-news.org/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E08",
+   "nom": "OPEP",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 23
+  },
+  {
+   "source_id": "R01",
+   "nom": "Recherche « Confédération des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R02",
+   "nom": "Recherche « Alliance des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R03",
+   "nom": "Recherche « Liptako-Gourma »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R04",
+   "nom": "Recherche « Burkina Faso »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R05",
+   "nom": "Recherche « Mali Bamako »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 86,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R06",
+   "nom": "Recherche « Niger Niamey »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R07",
+   "nom": "Recherche « Alliance of Sahel States »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 67,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R08",
+   "nom": "Recherche « تحالف دول الساحل »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 63,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R09",
+   "nom": "Recherche « \"conseil des ministres\" Mali »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 57,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R10",
+   "nom": "Recherche « \"conseil des ministres\" Niger »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R11",
+   "nom": "Recherche « \"conseil des ministres\" Burkina »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 61,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R12",
+   "nom": "Recherche « Union africaine »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R13",
+   "nom": "Recherche « CEDEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R14",
+   "nom": "Recherche « ZLECAf OR UEMOA OR BCEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R15",
+   "nom": "Recherche « Russie Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 66,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R16",
+   "nom": "Recherche « Chine Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R17",
+   "nom": "Recherche « BRICS »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 54,
+   "message": "",
+   "echecs_consecutifs": 0
+  }
+ ],
+ "alertes": [
+  {
+   "type": "sources_en_panne",
+   "objet": "23 source(s) en échec depuis 3 collectes ou plus",
+   "sources": [
+    "A16",
+    "A17",
+    "A04",
+    "A05",
+    "A11",
+    "A12",
+    "A15",
+    "B10",
+    "B14",
+    "B16",
+    "C03",
+    "C16",
+    "C17",
+    "D01",
+    "D02",
+    "D05",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "E01",
+    "E04",
+    "E08"
+   ]
+  }
+ ]
+}
