@@ -1,0 +1,1166 @@
+{
+ "schema": "coses-veille/edition@1",
+ "edition": "2026-12-12",
+ "origine": "radar",
+ "mode": 1,
+ "version_radar": "2026.12.03.1",
+ "genere_le": "2026-12-12T05:19:34.123170+00:00",
+ "periode": {
+  "debut": "2026-12-10T05:19:34.123170+00:00",
+  "fin": "2026-12-12T05:19:34.123170+00:00"
+ },
+ "bilan_hebdomadaire": false,
+ "evenements": [
+  {
+   "id": "EVT-001",
+   "titre": "Ligue 2 du Bénin : huit joueurs suspendus avant la 11e journée",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-12T05:18:34+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Benin Web TV",
+     "lien": "https://beninwebtv.bj/ligue-2-benin-huit-suspensions-11e-journee-decembre-2026/",
+     "date": "2026-12-12T05:18:34+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-0743ba2a1478"
+   ]
+  },
+  {
+   "id": "EVT-002",
+   "titre": "Burkina Faso : le Ghana promet à Ouagadougou une solidarité sans faille contre le terrorisme",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "BF",
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-11T10:15:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Koaci",
+     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRnp1cVNjUlQwVmh1ZnN3V3d2UW1BX1l6ZVFZNVJ2QUFDUEd3TlByOEtyZFI2RG9Ed19ZTE90WWh3Rzlzd1FLNmJ1TkRxRDNEelBHMjJNcTY3N0x3dk9aRjRGQ3FieXNYV2VGZU5KbFU2YjltcEhOa1g3M2lIX0VDRk1TazFNVG5oUW9IOXRLVUFqX0wzU0FyamxLNk1URnhWblVpclhUZHRtbk1EX2M2MVI4X3E1R0Q4QmN1NlhTR1JoSFp5cmhQbUU5dGdnUG1vRndUd2l0eU5CTzZobEhmdlBkajRCVFpZTUxHSXFSVFlaaE0?oc=5",
+     "date": "2026-12-11T10:15:00+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-dcbfdb5d5882"
+   ]
+  },
+  {
+   "id": "EVT-003",
+   "titre": "MALI: Marabaaw ye dɔ fara mɔgɔ kɛrɛnkɛrɛnnenw ka baaraw kan minnu bɛ mɛriw nɔrɔlabila la",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-11T11:24:35+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "RFI",
+     "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTnlnMnVzbXpHYVJOYTVrcnFWR0FIRC1walc2YmtOUVR4UWRteVdLUHRrTWQ5SEpiNklrX2Qzak9Wam1tczdMQWxlNExaR3VGcFlmME1NdFhqeEFuT3NMSDBwX25WQ1I0eHFIc0hoYmdXYzItN0J0RUljcE15Vmt1YWFibVMtQUlxT0pIWGdYUm1GWjVKSFZkVFJyRHgyR1lCWEdfYkQxUzFCMlh4Rmp0TF8zZ2hqRHpaVXR4c3ZQb2ZOcG5pTnB5NFdSaEJ6Tnl3aGtBXzdRTnZJbkgza0FyLXhXYll4dUlTanNDd3hDLW9BcHRjbGdHdEdvQ2tnRUdLWk8yZVczV0JSaDlvRWVV?oc=5",
+     "date": "2026-12-11T11:24:35+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-ee4cddb5b74f"
+   ]
+  },
+  {
+   "id": "EVT-004",
+   "titre": "Les relations entre la Russie et l'Europe sont au plus bas, selon Medvedev",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Xinhua (français)",
+     "lien": "https://french.xinhuanet.com/20261212/68c0b6e7d4374b14b35783b3464f6688/c.html",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-196e9548690b"
+   ]
+  },
+  {
+   "id": "EVT-005",
+   "titre": "Leeds / Everton",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-12T05:13:05+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "CANAL+",
+     "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOay1Wa2VPMWF1YmYyTGV2ejhSbmJ2NkxsWlY1QUZIMjVPVkN2Qm9uampDNVJLc2lidDNab2xNUnVYY3ZlX2tnazlnU1VhZWxKdDlROHlrS0FZQnZON0dqUHd5SnJ0cTFJM21ZaENvX0lpbUpHVkgtc0xxeThTY2o5Nw?oc=5",
+     "date": "2026-12-12T05:13:05+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-c9c4bed46328"
+   ]
+  },
+  {
+   "id": "EVT-006",
+   "titre": "-",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-11T20:27:34+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "TF1+",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83bFRnemFlcDhtOEVDUm92Zm1zeGRhSlp6cW5xNklmV2xVOWRRTG9wYkE1dXI2dE15VEljczdTQkFRZ3RXNzBCcjlrTkxXNnpDSGc1TFJCbkZ0eU1wdEJ2YklzWGhqT1UyRkJZazdITEQxc1FUMDNr?oc=5",
+     "date": "2026-12-11T20:27:34+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-eca6f6065ef8"
+   ]
+  }
+ ],
+ "publications": [
+  {
+   "id": "2026-12-12-RADAR-REVUE",
+   "type": "revue_de_presse",
+   "origine": "radar",
+   "canaux": [
+    "telegram_chaine"
+   ],
+   "titre": "Revue de presse du Radar",
+   "texte": "📡 COSES VEILLE — Revue de presse du samedi 12 décembre 2026\nÉdition automatique du Radar : titres, extraits et liens des sources, sans commentaire.\n\nVoici les titres du jour dans l'espace AES, en Kama (Afrique) et dans le monde.\n\n🔴 BURKINA FASO\n• Burkina Faso : le Ghana promet à Ouagadougou une solidarité sans faille contre le terrorisme\n  Koaci — https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRnp1cVNjUlQwVmh1ZnN3V3d2UW1BX1l6ZVFZNVJ2QUFDUEd3TlByOEtyZFI2RG9Ed19ZTE90WWh3Rzlzd1FLNmJ1TkRxRDNEelBHMjJNcTY3N0x3dk9aRjRGQ3FieXNYV2VGZU5KbFU2YjltcEhOa1g3M2lIX0VDRk1TazFNVG5oUW9IOXRLVUFqX0wzU0FyamxLNk1URnhWblVpclhUZHRtbk1EX2M2MVI4X3E1R0Q4QmN1NlhTR1JoSFp5cmhQbUU5dGdnUG1vRndUd2l0eU5CTzZobEhmdlBkajRCVFpZTUxHSXFSVFlaaE0?oc=5\n\n🟢 MALI\n• MALI: Marabaaw ye dɔ fara mɔgɔ kɛrɛnkɛrɛnnenw ka baaraw kan minnu bɛ mɛriw nɔrɔlabila la\n  RFI — https://news.google.com/rss/articles/CBMijwJBVV95cUxQTnlnMnVzbXpHYVJOYTVrcnFWR0FIRC1walc2YmtOUVR4UWRteVdLUHRrTWQ5SEpiNklrX2Qzak9Wam1tczdMQWxlNExaR3VGcFlmME1NdFhqeEFuT3NMSDBwX25WQ1I0eHFIc0hoYmdXYzItN0J0RUljcE15Vmt1YWFibVMtQUlxT0pIWGdYUm1GWjVKSFZkVFJyRHgyR1lCWEdfYkQxUzFCMlh4Rmp0TF8zZ2hqRHpaVXR4c3ZQb2ZOcG5pTnB5NFdSaEJ6Tnl3aGtBXzdRTnZJbkgza0FyLXhXYll4dUlTanNDd3hDLW9BcHRjbGdHdEdvQ2tnRUdLWk8yZVczV0JSaDlvRWVV?oc=5\n\n🌍 KAMA\n• Ligue 2 du Bénin : huit joueurs suspendus avant la 11e journée\n  Okuta et Adjidja, comme Sitatunga et les Abeilles, s’affronteront ce samedi sans l’un de leurs joueurs habituels, à la suite de sanctions pour cumul de cartons jaunes.\n  Benin Web TV — https://beninwebtv.bj/ligue-2-benin-huit-suspensions-11e-journee-decembre-2026/\n\n🌐 MONDE\n• Les relations entre la Russie et l'Europe sont au plus bas, selon Medvedev\n  Xinhua (français) — https://french.xinhuanet.com/20261212/68c0b6e7d4374b14b35783b3464f6688/c.html\n• Leeds / Everton\n  CANAL+ — https://news.google.com/rss/articles/CBMigAFBVV95cUxOay1Wa2VPMWF1YmYyTGV2ejhSbmJ2NkxsWlY1QUZIMjVPVkN2Qm9uampDNVJLc2lidDNab2xNUnVYY3ZlX2tnazlnU1VhZWxKdDlROHlrS0FZQnZON0dqUHd5SnJ0cTFJM21ZaENvX0lpbUpHVkgtc0xxeThTY2o5Nw?oc=5\n• -\n  TF1+ — https://news.google.com/rss/articles/CBMid0FVX3lxTE83bFRnemFlcDhtOEVDUm92Zm1zeGRhSlp6cW5xNklmV2xVOWRRTG9wYkE1dXI2dE15VEljczdTQkFRZ3RXNzBCcjlrTkxXNnpDSGc1TFJCbkZ0eU1wdEJ2YklzWGhqT1UyRkJZazdITEQxc1FUMDNr?oc=5\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  },
+  {
+   "id": "2026-12-12-RADAR-INVITES",
+   "type": "message_invites",
+   "origine": "radar",
+   "canaux": [
+    "whatsapp",
+    "facebook"
+   ],
+   "titre": "À la une (invités)",
+   "texte": "📡 COSES VEILLE — 12 décembre 2026\n\nÀ la une aujourd'hui dans l'espace AES et en Kama (Afrique) :\n\n🟢 Ligue 2 du Bénin : huit joueurs suspendus avant la 11e journée\n🟢 Burkina Faso : le Ghana promet à Ouagadougou une solidarité sans faille contre le terrorisme\n🟢 MALI: Marabaaw ye dɔ fara mɔgɔ kɛrɛnkɛrɛnnenw ka baaraw kan minnu bɛ mɛriw nɔrɔlabila la\n\nTous les titres et les liens des sources sur notre chaîne Telegram : lien ci-dessous 👇\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  }
+ ],
+ "signaux": [
+  {
+   "source_id": "C11",
+   "source_nom": "Benin Web TV",
+   "titre": "Ligue 2 du Bénin : huit joueurs suspendus avant la 11e journée",
+   "lien": "https://beninwebtv.bj/ligue-2-benin-huit-suspensions-11e-journee-decembre-2026/",
+   "date_publication": "2026-12-12T05:18:34+00:00",
+   "extrait": "Okuta et Adjidja, comme Sitatunga et les Abeilles, s’affronteront ce samedi sans l’un de leurs joueurs habituels, à la suite de sanctions pour cumul de cartons jaunes.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-12T05:19:34.123170+00:00",
+   "id": "SIG-0743ba2a1478",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": [
+    "sanction"
+   ]
+  },
+  {
+   "source_id": "R05",
+   "source_nom": "RFI",
+   "titre": "MALI: Marabaaw ye dɔ fara mɔgɔ kɛrɛnkɛrɛnnenw ka baaraw kan minnu bɛ mɛriw nɔrɔlabila la",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTnlnMnVzbXpHYVJOYTVrcnFWR0FIRC1walc2YmtOUVR4UWRteVdLUHRrTWQ5SEpiNklrX2Qzak9Wam1tczdMQWxlNExaR3VGcFlmME1NdFhqeEFuT3NMSDBwX25WQ1I0eHFIc0hoYmdXYzItN0J0RUljcE15Vmt1YWFibVMtQUlxT0pIWGdYUm1GWjVKSFZkVFJyRHgyR1lCWEdfYkQxUzFCMlh4Rmp0TF8zZ2hqRHpaVXR4c3ZQb2ZOcG5pTnB5NFdSaEJ6Tnl3aGtBXzdRTnZJbkgza0FyLXhXYll4dUlTanNDd3hDLW9BcHRjbGdHdEdvQ2tnRUdLWk8yZVczV0JSaDlvRWVV?oc=5",
+   "date_publication": "2026-12-11T11:24:35+00:00",
+   "extrait": "MALI: Marabaaw ye dɔ fara mɔgɔ kɛrɛnkɛrɛnnenw ka baaraw kan minnu bɛ mɛriw nɔrɔlabila la RFI",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-12T05:19:34.123170+00:00",
+   "id": "SIG-ee4cddb5b74f",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "Koaci",
+   "titre": "Burkina Faso : le Ghana promet à Ouagadougou une solidarité sans faille contre le terrorisme",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRnp1cVNjUlQwVmh1ZnN3V3d2UW1BX1l6ZVFZNVJ2QUFDUEd3TlByOEtyZFI2RG9Ed19ZTE90WWh3Rzlzd1FLNmJ1TkRxRDNEelBHMjJNcTY3N0x3dk9aRjRGQ3FieXNYV2VGZU5KbFU2YjltcEhOa1g3M2lIX0VDRk1TazFNVG5oUW9IOXRLVUFqX0wzU0FyamxLNk1URnhWblVpclhUZHRtbk1EX2M2MVI4X3E1R0Q4QmN1NlhTR1JoSFp5cmhQbUU5dGdnUG1vRndUd2l0eU5CTzZobEhmdlBkajRCVFpZTUxHSXFSVFlaaE0?oc=5",
+   "date_publication": "2026-12-11T10:15:00+00:00",
+   "extrait": "Burkina Faso : le Ghana promet à Ouagadougou une solidarité sans faille contre le terrorisme Koaci",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-12T05:19:34.123170+00:00",
+   "id": "SIG-dcbfdb5d5882",
+   "pays": [
+    "BF",
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D04",
+   "source_nom": "Xinhua (français)",
+   "titre": "Les relations entre la Russie et l'Europe sont au plus bas, selon Medvedev",
+   "lien": "https://french.xinhuanet.com/20261212/68c0b6e7d4374b14b35783b3464f6688/c.html",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-12T05:19:34.123170+00:00",
+   "id": "SIG-196e9548690b",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "CANAL+",
+   "titre": "Leeds / Everton",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOay1Wa2VPMWF1YmYyTGV2ejhSbmJ2NkxsWlY1QUZIMjVPVkN2Qm9uampDNVJLc2lidDNab2xNUnVYY3ZlX2tnazlnU1VhZWxKdDlROHlrS0FZQnZON0dqUHd5SnJ0cTFJM21ZaENvX0lpbUpHVkgtc0xxeThTY2o5Nw?oc=5",
+   "date_publication": "2026-12-12T05:13:05+00:00",
+   "extrait": "Leeds / Everton CANAL+",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-12T05:19:34.123170+00:00",
+   "id": "SIG-c9c4bed46328",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "TF1+",
+   "titre": "-",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83bFRnemFlcDhtOEVDUm92Zm1zeGRhSlp6cW5xNklmV2xVOWRRTG9wYkE1dXI2dE15VEljczdTQkFRZ3RXNzBCcjlrTkxXNnpDSGc1TFJCbkZ0eU1wdEJ2YklzWGhqT1UyRkJZazdITEQxc1FUMDNr?oc=5",
+   "date_publication": "2026-12-11T20:27:34+00:00",
+   "extrait": "- TF1+",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-12T05:19:34.123170+00:00",
+   "id": "SIG-eca6f6065ef8",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  }
+ ],
+ "sante_sources": [
+  {
+   "source_id": "A01",
+   "nom": "Présidence du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://www.presidencedufaso.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A02",
+   "nom": "Gouvernement du Burkina Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://gouvernement.gov.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A16",
+   "nom": "Journal officiel du Burkina Faso (JOBF)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "A17",
+   "nom": "LégiBurkina",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "A03",
+   "nom": "Présidence de la République du Mali",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ReadTimeout",
+   "echecs_consecutifs": 6
+  },
+  {
+   "source_id": "A04",
+   "nom": "Primature du Mali",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "A05",
+   "nom": "Présidence de la République du Niger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "A07",
+   "nom": "Agence d'information du Burkina (AIB)",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 13
+  },
+  {
+   "source_id": "A08",
+   "nom": "Sidwaya",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.sidwaya.info/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A09",
+   "nom": "RTB",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 17,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A10",
+   "nom": "AMAP",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://amap.ml/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A11",
+   "nom": "L'Essor",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectTimeout",
+   "echecs_consecutifs": 20
+  },
+  {
+   "source_id": "A12",
+   "nom": "ORTM",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "A13",
+   "nom": "Agence nigérienne de presse (ANP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://anp.ne/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A14",
+   "nom": "Le Sahel (ONEP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.lesahel.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A15",
+   "nom": "RTN",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "B01",
+   "nom": "LeFaso.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 76,
+   "message": "https://lefaso.net/spip.php?page=backend",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B02",
+   "nom": "Burkina24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 6,
+   "message": "https://burkina24.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B03",
+   "nom": "L'Observateur Paalga",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 4,
+   "message": "http://www.lobservateur.bf/index.php?format=feed&type=rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B04",
+   "nom": "L'Économiste du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 9,
+   "message": "https://leconomistedufaso.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B05",
+   "nom": "Aujourd'hui au Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://aujourd8.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B06",
+   "nom": "Le Pays",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://lepays.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B07",
+   "nom": "Wakat Séra",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ReadTimeout",
+   "echecs_consecutifs": 1
+  },
+  {
+   "source_id": "B08",
+   "nom": "Maliweb",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B09",
+   "nom": "Journal du Mali",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.journaldumali.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B10",
+   "nom": "L'Express du Mali",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "B11",
+   "nom": "Studio Tamani",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.studiotamani.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B12",
+   "nom": "Bamada.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://bamada.net/feed",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B13",
+   "nom": "Mali Actu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://maliactu.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B14",
+   "nom": "ActuNiger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "B15",
+   "nom": "Niger Inter",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://nigerinter.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B17",
+   "nom": "Aïr Info (Agadez)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://airinfoagadez.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B16",
+   "nom": "Niamey et les 2 jours",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "C01",
+   "nom": "Union africaine",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://au.int/fr/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C02",
+   "nom": "CEDEAO",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://www.ecowas.int/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C03",
+   "nom": "UEMOA",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "C04",
+   "nom": "BCEAO",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.bceao.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C05",
+   "nom": "Secrétariat de la ZLECAf",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://au-afcfta.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C06",
+   "nom": "APA News",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C07",
+   "nom": "Africanews",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://fr.africanews.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C08",
+   "nom": "Africa24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://africa24tv.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C09",
+   "nom": "Agence Ecofin",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.agenceecofin.com/component/obrss/agence-ecofin-full",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C10",
+   "nom": "Jeune Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.jeuneafrique.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C11",
+   "nom": "Benin Web TV",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://beninwebtv.bj/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C12",
+   "nom": "KOACI",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C13",
+   "nom": "Le360 Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 5,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C14",
+   "nom": "Agence ivoirienne de presse (AIP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.aip.ci/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C15",
+   "nom": "Agence de presse sénégalaise (APS)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://aps.sn/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C16",
+   "nom": "Algérie Presse Service (APS)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "C17",
+   "nom": "AllAfrica",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "D01",
+   "nom": "Reuters Afrique",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "D02",
+   "nom": "Associated Press",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "D03",
+   "nom": "Anadolu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.aa.com.tr/fr/rss/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D04",
+   "nom": "Xinhua (français)",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 20,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D05",
+   "nom": "TASS",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "D06",
+   "nom": "Al Jazeera Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 19,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D07",
+   "nom": "BBC Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 35,
+   "message": "https://www.bbc.com/afrique/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D08",
+   "nom": "RFI Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 23,
+   "message": "https://www.rfi.fr/fr/afrique/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D09",
+   "nom": "Sputnik Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 100,
+   "message": "https://fr.sputniknews.africa/export/rss2/archive/index.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D16",
+   "nom": "InfoBRICS",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D10",
+   "nom": "ONU Info",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 25,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D11",
+   "nom": "ReliefWeb (OCHA)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://reliefweb.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D12",
+   "nom": "HCR",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "D13",
+   "nom": "FMI",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "D14",
+   "nom": "Banque mondiale",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "D15",
+   "nom": "Banque africaine de développement",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "E01",
+   "nom": "International Crisis Group",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "E02",
+   "nom": "ACLED",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://acleddata.com/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E03",
+   "nom": "ISS Africa",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 10,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E04",
+   "nom": "Africa Center for Strategic Studies",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "E05",
+   "nom": "Sahel.watch",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://sahel.watch/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E06",
+   "nom": "ABC Bourse (cours de l'or)",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 15,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E07",
+   "nom": "World Nuclear News (uranium)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 52,
+   "message": "https://www.world-nuclear-news.org/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E08",
+   "nom": "OPEP",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 47
+  },
+  {
+   "source_id": "R01",
+   "nom": "Recherche « Confédération des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R02",
+   "nom": "Recherche « Alliance des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R03",
+   "nom": "Recherche « Liptako-Gourma »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R04",
+   "nom": "Recherche « Burkina Faso »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 102,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R05",
+   "nom": "Recherche « Mali Bamako »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R06",
+   "nom": "Recherche « Niger Niamey »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R07",
+   "nom": "Recherche « Alliance of Sahel States »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R08",
+   "nom": "Recherche « تحالف دول الساحل »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R09",
+   "nom": "Recherche « \"conseil des ministres\" Mali »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R10",
+   "nom": "Recherche « \"conseil des ministres\" Niger »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R11",
+   "nom": "Recherche « \"conseil des ministres\" Burkina »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R12",
+   "nom": "Recherche « Union africaine »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R13",
+   "nom": "Recherche « CEDEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R14",
+   "nom": "Recherche « ZLECAf OR UEMOA OR BCEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R15",
+   "nom": "Recherche « Russie Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R16",
+   "nom": "Recherche « Chine Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R17",
+   "nom": "Recherche « BRICS »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  }
+ ],
+ "alertes": [
+  {
+   "type": "sources_en_panne",
+   "objet": "25 source(s) en échec depuis 3 collectes ou plus",
+   "sources": [
+    "A16",
+    "A17",
+    "A03",
+    "A04",
+    "A05",
+    "A07",
+    "A11",
+    "A12",
+    "A15",
+    "B10",
+    "B14",
+    "B16",
+    "C03",
+    "C16",
+    "C17",
+    "D01",
+    "D02",
+    "D05",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "E01",
+    "E04",
+    "E08"
+   ]
+  },
+  {
+   "type": "collecte_faible",
+   "objet": "seulement 6 nouveaux signaux (seuil : 15)"
+  }
+ ]
+}
