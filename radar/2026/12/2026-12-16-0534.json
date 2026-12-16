@@ -1,0 +1,1404 @@
+{
+ "schema": "coses-veille/edition@1",
+ "edition": "2026-12-16",
+ "origine": "radar",
+ "mode": 1,
+ "version_radar": "2026.12.03.1",
+ "genere_le": "2026-12-16T05:34:25.388647+00:00",
+ "periode": {
+  "debut": "2026-12-14T05:34:25.388647+00:00",
+  "fin": "2026-12-16T05:34:25.388647+00:00"
+ },
+ "bilan_hebdomadaire": false,
+ "evenements": [
+  {
+   "id": "EVT-001",
+   "titre": "Communiqué conjoint de la première réunion de consultations diplomatiques entre la Confédération des Etats du Sahel (AES) et la République Islamique d’Iran – Le Sahel",
+   "rubrique": "AES",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "AES",
+    "MONDE"
+   ],
+   "themes": [
+    "A_confederation",
+    "C_diplomatie"
+   ],
+   "date_evenement": "2026-12-15T09:01:51+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Le Sahel.org",
+     "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORlNVbXpLZEUwUnRESkVLVTFlTkhLLXllRENFZXlGd3l0bXlSM1pjVElaazZDdVhjWG5PRVRfS1VTR2Iwa3dndTI1TzdDVmZ6YWU1Y0MtblFvdnpRNFZoVDNSeF9GNkZiQXlSdEJvVVlTX3o1QVRxVTBZcndiQXVqTUVINVNUMFY1R21JXzlRQUNKNDhXOXotX1RZQVBRQTVyWnFwMWdnOXJBRmpXV0tPaEFMTWZaTFNIY1h6cjhKTDZhVTl0MEZSZEsxWXVKc0NmQUN0ZE9HeWNwSjFKWGhPbjN1RUxDVWt0YlhoSVNoNnoyaFM3UktlbktodExlNm9nbnJET1Y5Ukk?oc=5",
+     "date": "2026-12-15T09:01:51+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-cb9a6d6f19b8"
+   ]
+  },
+  {
+   "id": "EVT-002",
+   "titre": "Burkina Faso : les proches Norbert Zongo réclament justice, 28 ans après son assassinat",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-14T13:21:07+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Orange Actualités",
+     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTHRvQk0wckhPWXB0dENWaUtmblhhak1tTzc3T21ZckM2eWVGX2hPaUhmRUVyNmxKekNBSEc0NzlQN1RiX2M5YkdSWUpYek9fS1daaF9vX1B6QW81TGo3S2l6MDRlM2M1MjlrSkNlc1NmZmZDZ010TnJyMlE5MmdfdmJDcGd0VFVXd0s1cFo3ZXQyNHVOaGZHRHBDRFNrdHh1YWNGNWhOdU0zS1VON2lTZm5WM2dyYU8wRThqanoyQ2F1Y1A1NlZ6bDVqdjlHNkdITHN5dG5xcw?oc=5",
+     "date": "2026-12-14T13:21:07+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-d40b73dfd340"
+   ]
+  },
+  {
+   "id": "EVT-003",
+   "titre": "Espaces verts péri-urbains à Pabré (Burkina Faso) : état des lieux et perspectives de préservation",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-15T12:13:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "leFaso.net - L'actualité au Burkina Faso",
+     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxORi0tSUFvY3NhSnNiMHdCMDVCbVFQXzZKLUNGMmdPWDNtaTJJOEEwb0VVT3hEVUtSUXBGUS1xOW45SFRSSk9RSUFOR2xlamxVczJ6SXhiR2tJbG5wRkNWYVZ2RmE3OXVuTlZyWEw5M1RxYVVabnY0VFRzLWEwU3VEbjRXQ2hIeVkwR2xyQ1pNdnczanJxeHV3UGNSazJfZw?oc=5",
+     "date": "2026-12-15T12:13:00+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-acb35b9acd3c"
+   ]
+  },
+  {
+   "id": "EVT-004",
+   "titre": "Bamako : la fourniture d’eau potable interrompue dans huit quartiers ce jeudi",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-15T16:40:46+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2FzcVJ3NG56MVA5bHhYOURpQzZMMkRGSEJya21GUV85ZnNUY1Y1TmFsOTdXTXBwZFBsazBiX3picWpoYkZWR3NFQUU4TzVjbWhyRTJLTFR5SXJIbmhMT2M5UWtVNVRCTDNxNk9WdXJfcmlEZEMxd3J3VS1SRnZIdXhCRHZZMVVoUGVacDB2amtLanVqREgwLVllVTXSAaQBQVVfeXFMTnFGNTl0aHhTMTNpXzRCWlF0OEJTSDBmN2VuV0Y5ak5ZY3lNVVNKTWFjcHBhODZxYm5vRlFnb1FxZmZMaWR2UHBoLWNFd045RTc4M2V6WE9oM1BnZHJYbGhPR0UzLURzeXNBNGczSnF6VTlvanA5RGJWMHNhYVpQZTVNcWJxbThjZXJMdEYxYml1WjUtVWVvbVc1b0RDSUxIRUsxaEg?oc=5",
+     "date": "2026-12-15T16:40:46+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-f1f5cfa3fb60"
+   ]
+  },
+  {
+   "id": "EVT-005",
+   "titre": "Investissements au Mali : Pourquoi le nouveau pacte 2026-2031 avec la Banque mondiale change de méthode",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "ML",
+    "MONDE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-15T13:17:19+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVk8tS0hmU0xYUVFsR2JQaXhnTG9NaEhvaTB1TS0yY1p1RVN0OXc4aV9HSVU4cTZ1ZV9jTWlURnNZY3poal9xbTR2MmtJQzF6S29OMkFHU2pNNGtwQ0NOcmR4TUp6bjFiSC1NTWw2Snh1b2NqVTd3ZVJVenJDZF9iZmFxdEVRX2FqclZTeTNaLUV6al84SFlkc0doSU42eWRCZF9FX3pHbzU0SC1pRmd5TXlWYlpsTnpuLXdEcGdxWkfSAcgBQVVfeXFMTV9mZnk0Q2VteGJsMF9LcnR5NGZNU3RYUVpVTk13cGVzWnRXV25uemZLSzgxTng5WWtnRy1adlZ4bnY0cXAyeTZyeHVoMzZyaGZmR1NRYlBRdGdLS2dIdWF2eWZSTkFZa2FxeG9sMllyWmFxbzNRVVJVU2xVMTI2SkhLdDFISnpNeUlDaUg2ZXJ6NzU5ZkJ4Qm5rcENQa0lvbWFPdDJiYWJiMnl6ZGRBSnBmMHpZQUNINzBOMk5RNmtOU3N4UWV0MHI?oc=5",
+     "date": "2026-12-15T13:17:19+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-e2384f4d21c7"
+   ]
+  },
+  {
+   "id": "EVT-006",
+   "titre": "Bamako : Face aux défis sanitaires et climatiques, la jeunesse féminine malienne en première ligne pour la justice sociale",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-15T12:19:10+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRXZIcEVXOGtnQmlLNG8yN0FwVmltMXlIVkpjeUlpRzdXRGRkbW8wMktsNGVXYTN3dEkwOXFCZ0NETzl6T2pWN2VnNFMwM0lYQzFFT0J2VzFEMnlVY2VVbHlMN1pDWHBTZ25xNEJuLTBSUmZvU3ZvaTdZS1pvVDNMbWktaFNFTFI4Q2swZ0QwMTNNQTVpMWRqYTVqeG1ZemJaNVp5b3M0ZGF3UmR6aHJVOTJpYldieU9BcU9CNFd3ODdudkd5aDNKQWYxaEYxWXdRa3dPdXNkQmPSAeABQVVfeXFMUDVWYzZKaWZOeWxCRFhNaW1fR3p2UHUzdldEd2hHTUQyQVBtVURxYkRUWnM0ZWJOQ214ZWVzU293NGR2aGtjcEZYWjRCNnpnSVdLOGV4ZG9UZ3lPc2g1NzVUMDVUTjM3c1VDdnFmWE1FVmZPYkYxNS1YMGN3LU9rYVh1a1JFTG80NGV5NGNWcWwzVzItell5SHN5dU9WN1F3aGNqSXFkVmgyNGZjalpLMXJCT1NYcVBjaDFGUE52NFVubFNMSk9NT21NellQOEM2c2NNUnZiaEpmYlUtVXlVczE?oc=5",
+     "date": "2026-12-15T12:19:10+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-563f0b004e8a"
+   ]
+  },
+  {
+   "id": "EVT-007",
+   "titre": "Nigeria : Olokola LNG précise ses ambitions, mais doit encore sécuriser son approvisionnement en gaz",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": "2026-12-16T05:28:11+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence Ecofin",
+     "lien": "https://www.agenceecofin.com/actualites/1612-144467-nigeria-olokola-lng-precise-ses-ambitions-mais-doit-encore-securiser-son-approvisionnement-en-gaz",
+     "date": "2026-12-16T05:28:11+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-dfabf23f34a2"
+   ]
+  },
+  {
+   "id": "EVT-008",
+   "titre": "Parlement panafricain : le Bénin prend la tête d’une commission grâce à Gladys Eudoxie Tossou",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-15T13:20:09+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "La Nouvelle Tribune",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUWtodUZJSFJVdDk4ZXNQS081NkhEdEZFdEs2TWRuR0Z5cXd5alFsVXdwMUtuZjJ6aEh6UjZ3UWtMdEJVSDAxenFjY2tkeHhFdDhVU3FRNWxnTU5qdHNYSVdEWmtFYlZQV2VtdDJWeFdHWWpjWm5WRFVmMDRsUzZuZGViSmNpbjlvRlphU0hKUk1naG80d28yUWxoXzZ2NktKUjlOZU41aDd0RjZRdkhhLXo5Z3lKZWxRUEdYdVhjM0hsbjFfamZzMDRB?oc=5",
+     "date": "2026-12-15T13:20:09+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-b01ce71425ba"
+   ]
+  },
+  {
+   "id": "EVT-009",
+   "titre": "Financement de l’éducation en Afrique : l’Ancefa appelle les États à plus d’efforts",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-15T10:30:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Leral.net",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWVhPYlBUZERLMDlFUk0taUl0VmZIdDBuZWZ6QUcxMk5LLUNsaU9tU1BwVjZ1VTJURVZWUGI1bHZmeS1mRnc3TFJ2cTd2S0VGRG9pQ0tpX25oMzdqaHAwTUl3TklqZ1g1TE5hM25QYzdSWVRHSHN0U2tWa0ItNldOYjVZSjAwWGxxWm9BcGVVN1NBZ1p3N3RLRkxCT0pUZlhsQ2E3X2pncDBpSC1ncHJhWEJ5b1Q1Qlk?oc=5",
+     "date": "2026-12-15T10:30:00+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-6dcb49f83573"
+   ]
+  },
+  {
+   "id": "EVT-010",
+   "titre": "Jean Fiacre Botué et l’Inter Turku, c’est terminé !",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-15T17:39:45+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "226foot.com",
+     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxQ19LZnZNdG93X2hWNUQ0a1BwTlROWXhoQkxELVpPY3JsdHNBQ3RyT3FRRnBVaW4tRGtITmRQSl9lNjVKZDJtdVB0cFFEbDZLVUVGbWdveVVqU3VIU2hHOENJYXBxd0dSaktwTlZFa3JHY2lSeFE?oc=5",
+     "date": "2026-12-15T17:39:45+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-f9c2197f7b9b"
+   ]
+  },
+  {
+   "id": "EVT-011",
+   "titre": "جولة عراقجي الأفريقية تبحث عن تحالفات اقتصادية ومنافذ لكسر العزلة",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-15T21:16:36+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "آخر خبر",
+     "lien": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE12ejRFU3BBU25MY0x0TzBvR05aVGMzTFFJaURlSGI3RnZQS0pNVU1IYi1DQ29fWkVRaDdGNHlqSXh3M3dsY1BuQ0lB?oc=5",
+     "date": "2026-12-15T21:16:36+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-e5be06e1ae3f"
+   ]
+  }
+ ],
+ "publications": [
+  {
+   "id": "2026-12-16-RADAR-REVUE",
+   "type": "revue_de_presse",
+   "origine": "radar",
+   "canaux": [
+    "telegram_chaine"
+   ],
+   "titre": "Revue de presse du Radar",
+   "texte": "📡 COSES VEILLE — Revue de presse du mercredi 16 décembre 2026\nÉdition automatique du Radar : titres, extraits et liens des sources, sans commentaire.\n\nVoici les titres du jour dans l'espace AES, en Kama (Afrique) et dans le monde.\n\n🟡 CONFÉDÉRATION AES\n• Communiqué conjoint de la première réunion de consultations diplomatiques entre la Confédération des Etats du Sahel (AES) et la République Islamique d’Iran – Le Sahel\n  Le Sahel.org — https://news.google.com/rss/articles/CBMiiAJBVV95cUxORlNVbXpLZEUwUnRESkVLVTFlTkhLLXllRENFZXlGd3l0bXlSM1pjVElaazZDdVhjWG5PRVRfS1VTR2Iwa3dndTI1TzdDVmZ6YWU1Y0MtblFvdnpRNFZoVDNSeF9GNkZiQXlSdEJvVVlTX3o1QVRxVTBZcndiQXVqTUVINVNUMFY1R21JXzlRQUNKNDhXOXotX1RZQVBRQTVyWnFwMWdnOXJBRmpXV0tPaEFMTWZaTFNIY1h6cjhKTDZhVTl0MEZSZEsxWXVKc0NmQUN0ZE9HeWNwSjFKWGhPbjN1RUxDVWt0YlhoSVNoNnoyaFM3UktlbktodExlNm9nbnJET1Y5Ukk?oc=5\n\n🔴 BURKINA FASO\n• Burkina Faso : les proches Norbert Zongo réclament justice, 28 ans après son assassinat\n  Burkina Faso : les proches Norbert Zongo réclament justice, 28 ans après son assassinat Orange Actualités Burkina Faso: 28 ans après les faits, le procès de l'affaire Norbert Zongo se déroulera au premier trimestre de…\n  Orange Actualités — https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTHRvQk0wckhPWXB0dENWaUtmblhhak1tTzc3T21ZckM2eWVGX2hPaUhmRUVyNmxKekNBSEc0NzlQN1RiX2M5YkdSWUpYek9fS1daaF9vX1B6QW81TGo3S2l6MDRlM2M1MjlrSkNlc1NmZmZDZ010TnJyMlE5MmdfdmJDcGd0VFVXd0s1cFo3ZXQyNHVOaGZHRHBDRFNrdHh1YWNGNWhOdU0zS1VON2lTZm5WM2dyYU8wRThqanoyQ2F1Y1A1NlZ6bDVqdjlHNkdITHN5dG5xcw?oc=5\n• Espaces verts péri-urbains à Pabré (Burkina Faso) : état des lieux et perspectives de préservation\n  leFaso.net - L'actualité au Burkina Faso — https://news.google.com/rss/articles/CBMingFBVV95cUxORi0tSUFvY3NhSnNiMHdCMDVCbVFQXzZKLUNGMmdPWDNtaTJJOEEwb0VVT3hEVUtSUXBGUS1xOW45SFRSSk9RSUFOR2xlamxVczJ6SXhiR2tJbG5wRkNWYVZ2RmE3OXVuTlZyWEw5M1RxYVVabnY0VFRzLWEwU3VEbjRXQ2hIeVkwR2xyQ1pNdnczanJxeHV3UGNSazJfZw?oc=5\n\n🟢 MALI\n• Bamako : la fourniture d’eau potable interrompue dans huit quartiers ce jeudi\n  Mali Actu — https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2FzcVJ3NG56MVA5bHhYOURpQzZMMkRGSEJya21GUV85ZnNUY1Y1TmFsOTdXTXBwZFBsazBiX3picWpoYkZWR3NFQUU4TzVjbWhyRTJLTFR5SXJIbmhMT2M5UWtVNVRCTDNxNk9WdXJfcmlEZEMxd3J3VS1SRnZIdXhCRHZZMVVoUGVacDB2amtLanVqREgwLVllVTXSAaQBQVVfeXFMTnFGNTl0aHhTMTNpXzRCWlF0OEJTSDBmN2VuV0Y5ak5ZY3lNVVNKTWFjcHBhODZxYm5vRlFnb1FxZmZMaWR2UHBoLWNFd045RTc4M2V6WE9oM1BnZHJYbGhPR0UzLURzeXNBNGczSnF6VTlvanA5RGJWMHNhYVpQZTVNcWJxbThjZXJMdEYxYml1WjUtVWVvbVc1b0RDSUxIRUsxaEg?oc=5\n• Investissements au Mali : Pourquoi le nouveau pacte 2026-2031 avec la Banque mondiale change de méthode\n  Mali Actu — https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVk8tS0hmU0xYUVFsR2JQaXhnTG9NaEhvaTB1TS0yY1p1RVN0OXc4aV9HSVU4cTZ1ZV9jTWlURnNZY3poal9xbTR2MmtJQzF6S29OMkFHU2pNNGtwQ0NOcmR4TUp6bjFiSC1NTWw2Snh1b2NqVTd3ZVJVenJDZF9iZmFxdEVRX2FqclZTeTNaLUV6al84SFlkc0doSU42eWRCZF9FX3pHbzU0SC1pRmd5TXlWYlpsTnpuLXdEcGdxWkfSAcgBQVVfeXFMTV9mZnk0Q2VteGJsMF9LcnR5NGZNU3RYUVpVTk13cGVzWnRXV25uemZLSzgxTng5WWtnRy1adlZ4bnY0cXAyeTZyeHVoMzZyaGZmR1NRYlBRdGdLS2dIdWF2eWZSTkFZa2FxeG9sMllyWmFxbzNRVVJVU2xVMTI2SkhLdDFISnpNeUlDaUg2ZXJ6NzU5ZkJ4Qm5rcENQa0lvbWFPdDJiYWJiMnl6ZGRBSnBmMHpZQUNINzBOMk5RNmtOU3N4UWV0MHI?oc=5\n• Bamako : Face aux défis sanitaires et climatiques, la jeunesse féminine malienne en première ligne pour la justice sociale\n  Mali Actu — https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRXZIcEVXOGtnQmlLNG8yN0FwVmltMXlIVkpjeUlpRzdXRGRkbW8wMktsNGVXYTN3dEkwOXFCZ0NETzl6T2pWN2VnNFMwM0lYQzFFT0J2VzFEMnlVY2VVbHlMN1pDWHBTZ25xNEJuLTBSUmZvU3ZvaTdZS1pvVDNMbWktaFNFTFI4Q2swZ0QwMTNNQTVpMWRqYTVqeG1ZemJaNVp5b3M0ZGF3UmR6aHJVOTJpYldieU9BcU9CNFd3ODdudkd5aDNKQWYxaEYxWXdRa3dPdXNkQmPSAeABQVVfeXFMUDVWYzZKaWZOeWxCRFhNaW1fR3p2UHUzdldEd2hHTUQyQVBtVURxYkRUWnM0ZWJOQ214ZWVzU293NGR2aGtjcEZYWjRCNnpnSVdLOGV4ZG9UZ3lPc2g1NzVUMDVUTjM3c1VDdnFmWE1FVmZPYkYxNS1YMGN3LU9rYVh1a1JFTG80NGV5NGNWcWwzVzItell5SHN5dU9WN1F3aGNqSXFkVmgyNGZjalpLMXJCT1NYcVBjaDFGUE52NFVubFNMSk9NT21NellQOEM2c2NNUnZiaEpmYlUtVXlVczE?oc=5\n\n🌍 KAMA\n• Nigeria : Olokola LNG précise ses ambitions, mais doit encore sécuriser son approvisionnement en gaz\n  Le Nigeria veut mieux valoriser ses réserves de gaz, développer sa production et diversifier ses débouchés à l’export. Mais l’essor de ses capacités de liquéfaction reste tributaire de la mobilisation durable de…\n  Agence Ecofin — https://www.agenceecofin.com/actualites/1612-144467-nigeria-olokola-lng-precise-ses-ambitions-mais-doit-encore-securiser-son-approvisionnement-en-gaz\n• Parlement panafricain : le Bénin prend la tête d’une commission grâce à Gladys Eudoxie Tossou\n  La Nouvelle Tribune — https://news.google.com/rss/articles/CBMiygFBVV95cUxQUWtodUZJSFJVdDk4ZXNQS081NkhEdEZFdEs2TWRuR0Z5cXd5alFsVXdwMUtuZjJ6aEh6UjZ3UWtMdEJVSDAxenFjY2tkeHhFdDhVU3FRNWxnTU5qdHNYSVdEWmtFYlZQV2VtdDJWeFdHWWpjWm5WRFVmMDRsUzZuZGViSmNpbjlvRlphU0hKUk1naG80d28yUWxoXzZ2NktKUjlOZU41aDd0RjZRdkhhLXo5Z3lKZWxRUEdYdVhjM0hsbjFfamZzMDRB?oc=5\n• Financement de l’éducation en Kama : l’Ancefa appelle les États à plus d’efforts\n  Leral.net — https://news.google.com/rss/articles/CBMitwFBVV95cUxOWVhPYlBUZERLMDlFUk0taUl0VmZIdDBuZWZ6QUcxMk5LLUNsaU9tU1BwVjZ1VTJURVZWUGI1bHZmeS1mRnc3TFJ2cTd2S0VGRG9pQ0tpX25oMzdqaHAwTUl3TklqZ1g1TE5hM25QYzdSWVRHSHN0U2tWa0ItNldOYjVZSjAwWGxxWm9BcGVVN1NBZ1p3N3RLRkxCT0pUZlhsQ2E3X2pncDBpSC1ncHJhWEJ5b1Q1Qlk?oc=5\n\n🌐 MONDE\n• Jean Fiacre Botué et l’Inter Turku, c’est terminé !\n  226foot.com — https://news.google.com/rss/articles/CBMidkFVX3lxTFBxQ19LZnZNdG93X2hWNUQ0a1BwTlROWXhoQkxELVpPY3JsdHNBQ3RyT3FRRnBVaW4tRGtITmRQSl9lNjVKZDJtdVB0cFFEbDZLVUVGbWdveVVqU3VIU2hHOENJYXBxd0dSaktwTlZFa3JHY2lSeFE?oc=5\n• [AR] جولة عراقجي الأفريقية تبحث عن تحالفات اقتصادية ومنافذ لكسر العزلة\n  آخر خبر — https://news.google.com/rss/articles/CBMiSkFVX3lxTE12ejRFU3BBU25MY0x0TzBvR05aVGMzTFFJaURlSGI3RnZQS0pNVU1IYi1DQ29fWkVRaDdGNHlqSXh3M3dsY1BuQ0lB?oc=5\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  },
+  {
+   "id": "2026-12-16-RADAR-INVITES",
+   "type": "message_invites",
+   "origine": "radar",
+   "canaux": [
+    "whatsapp",
+    "facebook"
+   ],
+   "titre": "À la une (invités)",
+   "texte": "📡 COSES VEILLE — 16 décembre 2026\n\nÀ la une aujourd'hui dans l'espace AES et en Kama (Afrique) :\n\n🟢 Communiqué conjoint de la première réunion de consultations diplomatiques entre la Confédération des Etats du Sahel (AES) et la République Islamique d’Iran – Le Sahel\n🟢 Burkina Faso : les proches Norbert Zongo réclament justice, 28 ans après son assassinat\n🟢 Espaces verts péri-urbains à Pabré (Burkina Faso) : état des lieux et perspectives de préservation\n\nTous les titres et les liens des sources sur notre chaîne Telegram : lien ci-dessous 👇\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  }
+ ],
+ "signaux": [
+  {
+   "source_id": "C09",
+   "source_nom": "Agence Ecofin",
+   "titre": "Nigeria : Olokola LNG précise ses ambitions, mais doit encore sécuriser son approvisionnement en gaz",
+   "lien": "https://www.agenceecofin.com/actualites/1612-144467-nigeria-olokola-lng-precise-ses-ambitions-mais-doit-encore-securiser-son-approvisionnement-en-gaz",
+   "date_publication": "2026-12-16T05:28:11+00:00",
+   "extrait": "Le Nigeria veut mieux valoriser ses réserves de gaz, développer sa production et diversifier ses débouchés à l’export. Mais l’essor de ses capacités de liquéfaction reste tributaire de la mobilisation durable de volumes suffisants. La compagnie publique nigériane du pétrole (NNPC) et Renaissance ...",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-16T05:34:25.388647+00:00",
+   "id": "SIG-dfabf23f34a2",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R05",
+   "source_nom": "Mali Actu",
+   "titre": "Bamako : la fourniture d’eau potable interrompue dans huit quartiers ce jeudi",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2FzcVJ3NG56MVA5bHhYOURpQzZMMkRGSEJya21GUV85ZnNUY1Y1TmFsOTdXTXBwZFBsazBiX3picWpoYkZWR3NFQUU4TzVjbWhyRTJLTFR5SXJIbmhMT2M5UWtVNVRCTDNxNk9WdXJfcmlEZEMxd3J3VS1SRnZIdXhCRHZZMVVoUGVacDB2amtLanVqREgwLVllVTXSAaQBQVVfeXFMTnFGNTl0aHhTMTNpXzRCWlF0OEJTSDBmN2VuV0Y5ak5ZY3lNVVNKTWFjcHBhODZxYm5vRlFnb1FxZmZMaWR2UHBoLWNFd045RTc4M2V6WE9oM1BnZHJYbGhPR0UzLURzeXNBNGczSnF6VTlvanA5RGJWMHNhYVpQZTVNcWJxbThjZXJMdEYxYml1WjUtVWVvbVc1b0RDSUxIRUsxaEg?oc=5",
+   "date_publication": "2026-12-15T16:40:46+00:00",
+   "extrait": "Bamako : la fourniture d’eau potable interrompue dans huit quartiers ce jeudi Mali Actu",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-16T05:34:25.388647+00:00",
+   "id": "SIG-f1f5cfa3fb60",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R12",
+   "source_nom": "La Nouvelle Tribune",
+   "titre": "Parlement panafricain : le Bénin prend la tête d’une commission grâce à Gladys Eudoxie Tossou",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUWtodUZJSFJVdDk4ZXNQS081NkhEdEZFdEs2TWRuR0Z5cXd5alFsVXdwMUtuZjJ6aEh6UjZ3UWtMdEJVSDAxenFjY2tkeHhFdDhVU3FRNWxnTU5qdHNYSVdEWmtFYlZQV2VtdDJWeFdHWWpjWm5WRFVmMDRsUzZuZGViSmNpbjlvRlphU0hKUk1naG80d28yUWxoXzZ2NktKUjlOZU41aDd0RjZRdkhhLXo5Z3lKZWxRUEdYdVhjM0hsbjFfamZzMDRB?oc=5",
+   "date_publication": "2026-12-15T13:20:09+00:00",
+   "extrait": "Parlement panafricain : le Bénin prend la tête d’une commission grâce à Gladys Eudoxie Tossou La Nouvelle Tribune",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "KAMA",
+   "methode": "recherche",
+   "date_collecte": "2026-12-16T05:34:25.388647+00:00",
+   "id": "SIG-b01ce71425ba",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R05",
+   "source_nom": "Mali Actu",
+   "titre": "Investissements au Mali : Pourquoi le nouveau pacte 2026-2031 avec la Banque mondiale change de méthode",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVk8tS0hmU0xYUVFsR2JQaXhnTG9NaEhvaTB1TS0yY1p1RVN0OXc4aV9HSVU4cTZ1ZV9jTWlURnNZY3poal9xbTR2MmtJQzF6S29OMkFHU2pNNGtwQ0NOcmR4TUp6bjFiSC1NTWw2Snh1b2NqVTd3ZVJVenJDZF9iZmFxdEVRX2FqclZTeTNaLUV6al84SFlkc0doSU42eWRCZF9FX3pHbzU0SC1pRmd5TXlWYlpsTnpuLXdEcGdxWkfSAcgBQVVfeXFMTV9mZnk0Q2VteGJsMF9LcnR5NGZNU3RYUVpVTk13cGVzWnRXV25uemZLSzgxTng5WWtnRy1adlZ4bnY0cXAyeTZyeHVoMzZyaGZmR1NRYlBRdGdLS2dIdWF2eWZSTkFZa2FxeG9sMllyWmFxbzNRVVJVU2xVMTI2SkhLdDFISnpNeUlDaUg2ZXJ6NzU5ZkJ4Qm5rcENQa0lvbWFPdDJiYWJiMnl6ZGRBSnBmMHpZQUNINzBOMk5RNmtOU3N4UWV0MHI?oc=5",
+   "date_publication": "2026-12-15T13:17:19+00:00",
+   "extrait": "Investissements au Mali : Pourquoi le nouveau pacte 2026-2031 avec la Banque mondiale change de méthode Mali Actu",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-16T05:34:25.388647+00:00",
+   "id": "SIG-e2384f4d21c7",
+   "pays": [
+    "ML",
+    "MONDE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R05",
+   "source_nom": "Mali Actu",
+   "titre": "Bamako : Face aux défis sanitaires et climatiques, la jeunesse féminine malienne en première ligne pour la justice sociale",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRXZIcEVXOGtnQmlLNG8yN0FwVmltMXlIVkpjeUlpRzdXRGRkbW8wMktsNGVXYTN3dEkwOXFCZ0NETzl6T2pWN2VnNFMwM0lYQzFFT0J2VzFEMnlVY2VVbHlMN1pDWHBTZ25xNEJuLTBSUmZvU3ZvaTdZS1pvVDNMbWktaFNFTFI4Q2swZ0QwMTNNQTVpMWRqYTVqeG1ZemJaNVp5b3M0ZGF3UmR6aHJVOTJpYldieU9BcU9CNFd3ODdudkd5aDNKQWYxaEYxWXdRa3dPdXNkQmPSAeABQVVfeXFMUDVWYzZKaWZOeWxCRFhNaW1fR3p2UHUzdldEd2hHTUQyQVBtVURxYkRUWnM0ZWJOQ214ZWVzU293NGR2aGtjcEZYWjRCNnpnSVdLOGV4ZG9UZ3lPc2g1NzVUMDVUTjM3c1VDdnFmWE1FVmZPYkYxNS1YMGN3LU9rYVh1a1JFTG80NGV5NGNWcWwzVzItell5SHN5dU9WN1F3aGNqSXFkVmgyNGZjalpLMXJCT1NYcVBjaDFGUE52NFVubFNMSk9NT21NellQOEM2c2NNUnZiaEpmYlUtVXlVczE?oc=5",
+   "date_publication": "2026-12-15T12:19:10+00:00",
+   "extrait": "Bamako : Face aux défis sanitaires et climatiques, la jeunesse féminine malienne en première ligne pour la justice sociale Mali Actu",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-16T05:34:25.388647+00:00",
+   "id": "SIG-563f0b004e8a",
+   "pays": [
+    "ML"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "leFaso.net - L'actualité au Burkina Faso",
+   "titre": "Espaces verts péri-urbains à Pabré (Burkina Faso) : état des lieux et perspectives de préservation",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxORi0tSUFvY3NhSnNiMHdCMDVCbVFQXzZKLUNGMmdPWDNtaTJJOEEwb0VVT3hEVUtSUXBGUS1xOW45SFRSSk9RSUFOR2xlamxVczJ6SXhiR2tJbG5wRkNWYVZ2RmE3OXVuTlZyWEw5M1RxYVVabnY0VFRzLWEwU3VEbjRXQ2hIeVkwR2xyQ1pNdnczanJxeHV3UGNSazJfZw?oc=5",
+   "date_publication": "2026-12-15T12:13:00+00:00",
+   "extrait": "Espaces verts péri-urbains à Pabré (Burkina Faso) : état des lieux et perspectives de préservation leFaso.net - L'actualité au Burkina Faso",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-16T05:34:25.388647+00:00",
+   "id": "SIG-acb35b9acd3c",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R12",
+   "source_nom": "Leral.net",
+   "titre": "Financement de l’éducation en Afrique : l’Ancefa appelle les États à plus d’efforts",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWVhPYlBUZERLMDlFUk0taUl0VmZIdDBuZWZ6QUcxMk5LLUNsaU9tU1BwVjZ1VTJURVZWUGI1bHZmeS1mRnc3TFJ2cTd2S0VGRG9pQ0tpX25oMzdqaHAwTUl3TklqZ1g1TE5hM25QYzdSWVRHSHN0U2tWa0ItNldOYjVZSjAwWGxxWm9BcGVVN1NBZ1p3N3RLRkxCT0pUZlhsQ2E3X2pncDBpSC1ncHJhWEJ5b1Q1Qlk?oc=5",
+   "date_publication": "2026-12-15T10:30:00+00:00",
+   "extrait": "Financement de l’éducation en Afrique : l’Ancefa appelle les États à plus d’efforts Leral.net",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "KAMA",
+   "methode": "recherche",
+   "date_collecte": "2026-12-16T05:34:25.388647+00:00",
+   "id": "SIG-6dcb49f83573",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R06",
+   "source_nom": "Le Sahel.org",
+   "titre": "Communiqué conjoint de la première réunion de consultations diplomatiques entre la Confédération des Etats du Sahel (AES) et la République Islamique d’Iran – Le Sahel",
+   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORlNVbXpLZEUwUnRESkVLVTFlTkhLLXllRENFZXlGd3l0bXlSM1pjVElaazZDdVhjWG5PRVRfS1VTR2Iwa3dndTI1TzdDVmZ6YWU1Y0MtblFvdnpRNFZoVDNSeF9GNkZiQXlSdEJvVVlTX3o1QVRxVTBZcndiQXVqTUVINVNUMFY1R21JXzlRQUNKNDhXOXotX1RZQVBRQTVyWnFwMWdnOXJBRmpXV0tPaEFMTWZaTFNIY1h6cjhKTDZhVTl0MEZSZEsxWXVKc0NmQUN0ZE9HeWNwSjFKWGhPbjN1RUxDVWt0YlhoSVNoNnoyaFM3UktlbktodExlNm9nbnJET1Y5Ukk?oc=5",
+   "date_publication": "2026-12-15T09:01:51+00:00",
+   "extrait": "Communiqué conjoint de la première réunion de consultations diplomatiques entre la Confédération des Etats du Sahel (AES) et la République Islamique d’Iran – Le Sahel Le Sahel.org",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-16T05:34:25.388647+00:00",
+   "id": "SIG-cb9a6d6f19b8",
+   "pays": [
+    "AES",
+    "MONDE"
+   ],
+   "themes": [
+    "A_confederation",
+    "C_diplomatie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "Orange Actualités",
+   "titre": "Burkina Faso : les proches Norbert Zongo réclament justice, 28 ans après son assassinat",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTHRvQk0wckhPWXB0dENWaUtmblhhak1tTzc3T21ZckM2eWVGX2hPaUhmRUVyNmxKekNBSEc0NzlQN1RiX2M5YkdSWUpYek9fS1daaF9vX1B6QW81TGo3S2l6MDRlM2M1MjlrSkNlc1NmZmZDZ010TnJyMlE5MmdfdmJDcGd0VFVXd0s1cFo3ZXQyNHVOaGZHRHBDRFNrdHh1YWNGNWhOdU0zS1VON2lTZm5WM2dyYU8wRThqanoyQ2F1Y1A1NlZ6bDVqdjlHNkdITHN5dG5xcw?oc=5",
+   "date_publication": "2026-12-14T13:21:07+00:00",
+   "extrait": "Burkina Faso : les proches Norbert Zongo réclament justice, 28 ans après son assassinat Orange Actualités Burkina Faso: 28 ans après les faits, le procès de l'affaire Norbert Zongo se déroulera au premier trimestre de 2027 Yahoo Actualités BURKINA FASO : San 28 Norbert ZONGO fagali kɔ,…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-16T05:34:25.388647+00:00",
+   "id": "SIG-d40b73dfd340",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R08",
+   "source_nom": "آخر خبر",
+   "titre": "جولة عراقجي الأفريقية تبحث عن تحالفات اقتصادية ومنافذ لكسر العزلة",
+   "lien": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE12ejRFU3BBU25MY0x0TzBvR05aVGMzTFFJaURlSGI3RnZQS0pNVU1IYi1DQ29fWkVRaDdGNHlqSXh3M3dsY1BuQ0lB?oc=5",
+   "date_publication": "2026-12-15T21:16:36+00:00",
+   "extrait": "جولة عراقجي الأفريقية تبحث عن تحالفات اقتصادية ومنافذ لكسر العزلة آخر خبر",
+   "langue": "ar",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-16T05:34:25.388647+00:00",
+   "id": "SIG-e5be06e1ae3f",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "226foot.com",
+   "titre": "Jean Fiacre Botué et l’Inter Turku, c’est terminé !",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxQ19LZnZNdG93X2hWNUQ0a1BwTlROWXhoQkxELVpPY3JsdHNBQ3RyT3FRRnBVaW4tRGtITmRQSl9lNjVKZDJtdVB0cFFEbDZLVUVGbWdveVVqU3VIU2hHOENJYXBxd0dSaktwTlZFa3JHY2lSeFE?oc=5",
+   "date_publication": "2026-12-15T17:39:45+00:00",
+   "extrait": "Jean Fiacre Botué et l’Inter Turku, c’est terminé ! 226foot.com",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-16T05:34:25.388647+00:00",
+   "id": "SIG-f9c2197f7b9b",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  }
+ ],
+ "sante_sources": [
+  {
+   "source_id": "A01",
+   "nom": "Présidence du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://www.presidencedufaso.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A02",
+   "nom": "Gouvernement du Burkina Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://gouvernement.gov.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A16",
+   "nom": "Journal officiel du Burkina Faso (JOBF)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "A17",
+   "nom": "LégiBurkina",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "A03",
+   "nom": "Présidence de la République du Mali",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ReadTimeout",
+   "echecs_consecutifs": 21
+  },
+  {
+   "source_id": "A04",
+   "nom": "Primature du Mali",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "A05",
+   "nom": "Présidence de la République du Niger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "A07",
+   "nom": "Agence d'information du Burkina (AIB)",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 28
+  },
+  {
+   "source_id": "A08",
+   "nom": "Sidwaya",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.sidwaya.info/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A09",
+   "nom": "RTB",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 16,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A10",
+   "nom": "AMAP",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://amap.ml/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A11",
+   "nom": "L'Essor",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 35
+  },
+  {
+   "source_id": "A12",
+   "nom": "ORTM",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "A13",
+   "nom": "Agence nigérienne de presse (ANP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://anp.ne/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A14",
+   "nom": "Le Sahel (ONEP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.lesahel.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A15",
+   "nom": "RTN",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "B01",
+   "nom": "LeFaso.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 66,
+   "message": "https://lefaso.net/spip.php?page=backend",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B02",
+   "nom": "Burkina24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 6,
+   "message": "https://burkina24.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B03",
+   "nom": "L'Observateur Paalga",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 4,
+   "message": "http://www.lobservateur.bf/index.php?format=feed&type=rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B04",
+   "nom": "L'Économiste du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://leconomistedufaso.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B05",
+   "nom": "Aujourd'hui au Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://aujourd8.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B06",
+   "nom": "Le Pays",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://lepays.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B07",
+   "nom": "Wakat Séra",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.wakatsera.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B08",
+   "nom": "Maliweb",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B09",
+   "nom": "Journal du Mali",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.journaldumali.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B10",
+   "nom": "L'Express du Mali",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "B11",
+   "nom": "Studio Tamani",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.studiotamani.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B12",
+   "nom": "Bamada.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://bamada.net/feed",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B13",
+   "nom": "Mali Actu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://maliactu.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B14",
+   "nom": "ActuNiger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "B15",
+   "nom": "Niger Inter",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://nigerinter.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B17",
+   "nom": "Aïr Info (Agadez)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://airinfoagadez.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B16",
+   "nom": "Niamey et les 2 jours",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "C01",
+   "nom": "Union africaine",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://au.int/fr/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C02",
+   "nom": "CEDEAO",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://www.ecowas.int/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C03",
+   "nom": "UEMOA",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "C04",
+   "nom": "BCEAO",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.bceao.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C05",
+   "nom": "Secrétariat de la ZLECAf",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://au-afcfta.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C06",
+   "nom": "APA News",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C07",
+   "nom": "Africanews",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://fr.africanews.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C08",
+   "nom": "Africa24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://africa24tv.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C09",
+   "nom": "Agence Ecofin",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.agenceecofin.com/component/obrss/agence-ecofin-full",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C10",
+   "nom": "Jeune Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.jeuneafrique.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C11",
+   "nom": "Benin Web TV",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://beninwebtv.bj/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C12",
+   "nom": "KOACI",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C13",
+   "nom": "Le360 Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 5,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C14",
+   "nom": "Agence ivoirienne de presse (AIP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.aip.ci/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C15",
+   "nom": "Agence de presse sénégalaise (APS)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://aps.sn/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C16",
+   "nom": "Algérie Presse Service (APS)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "C17",
+   "nom": "AllAfrica",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "D01",
+   "nom": "Reuters Afrique",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "D02",
+   "nom": "Associated Press",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "D03",
+   "nom": "Anadolu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.aa.com.tr/fr/rss/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D04",
+   "nom": "Xinhua (français)",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 18,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D05",
+   "nom": "TASS",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "D06",
+   "nom": "Al Jazeera Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 19,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D07",
+   "nom": "BBC Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 35,
+   "message": "https://www.bbc.com/afrique/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D08",
+   "nom": "RFI Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 25,
+   "message": "https://www.rfi.fr/fr/afrique/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D09",
+   "nom": "Sputnik Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 100,
+   "message": "https://fr.sputniknews.africa/export/rss2/archive/index.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D16",
+   "nom": "InfoBRICS",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D10",
+   "nom": "ONU Info",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 24,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D11",
+   "nom": "ReliefWeb (OCHA)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://reliefweb.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D12",
+   "nom": "HCR",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "D13",
+   "nom": "FMI",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "D14",
+   "nom": "Banque mondiale",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "D15",
+   "nom": "Banque africaine de développement",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "E01",
+   "nom": "International Crisis Group",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "E02",
+   "nom": "ACLED",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://acleddata.com/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E03",
+   "nom": "ISS Africa",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 10,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E04",
+   "nom": "Africa Center for Strategic Studies",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "E05",
+   "nom": "Sahel.watch",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://sahel.watch/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E06",
+   "nom": "ABC Bourse (cours de l'or)",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 15,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E07",
+   "nom": "World Nuclear News (uranium)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 52,
+   "message": "https://www.world-nuclear-news.org/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E08",
+   "nom": "OPEP",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 62
+  },
+  {
+   "source_id": "R01",
+   "nom": "Recherche « Confédération des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R02",
+   "nom": "Recherche « Alliance des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R03",
+   "nom": "Recherche « Liptako-Gourma »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R04",
+   "nom": "Recherche « Burkina Faso »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R05",
+   "nom": "Recherche « Mali Bamako »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R06",
+   "nom": "Recherche « Niger Niamey »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R07",
+   "nom": "Recherche « Alliance of Sahel States »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R08",
+   "nom": "Recherche « تحالف دول الساحل »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R09",
+   "nom": "Recherche « \"conseil des ministres\" Mali »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R10",
+   "nom": "Recherche « \"conseil des ministres\" Niger »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R11",
+   "nom": "Recherche « \"conseil des ministres\" Burkina »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R12",
+   "nom": "Recherche « Union africaine »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R13",
+   "nom": "Recherche « CEDEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 92,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R14",
+   "nom": "Recherche « ZLECAf OR UEMOA OR BCEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R15",
+   "nom": "Recherche « Russie Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R16",
+   "nom": "Recherche « Chine Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R17",
+   "nom": "Recherche « BRICS »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  }
+ ],
+ "alertes": [
+  {
+   "type": "sources_en_panne",
+   "objet": "25 source(s) en échec depuis 3 collectes ou plus",
+   "sources": [
+    "A16",
+    "A17",
+    "A03",
+    "A04",
+    "A05",
+    "A07",
+    "A11",
+    "A12",
+    "A15",
+    "B10",
+    "B14",
+    "B16",
+    "C03",
+    "C16",
+    "C17",
+    "D01",
+    "D02",
+    "D05",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "E01",
+    "E04",
+    "E08"
+   ]
+  },
+  {
+   "type": "collecte_faible",
+   "objet": "seulement 12 nouveaux signaux (seuil : 15)"
+  }
+ ]
+}
