@@ -1,0 +1,2573 @@
+{
+ "schema": "coses-veille/edition@1",
+ "edition": "2026-12-21",
+ "origine": "radar",
+ "mode": 1,
+ "version_radar": "2026.12.03.1",
+ "genere_le": "2026-12-21T07:04:44.272880+00:00",
+ "periode": {
+  "debut": "2026-12-19T07:04:44.272880+00:00",
+  "fin": "2026-12-21T07:04:44.272880+00:00"
+ },
+ "bilan_hebdomadaire": true,
+ "evenements": [
+  {
+   "id": "EVT-001",
+   "titre": "21 décembre 1949 : naissance de Thomas Sankara, figure de la révolution burkinabè",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "BF",
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "APA News",
+     "lien": "https://fr.apanews.net/news/21-decembre-1949-naissance-de-thomas-sankara-figure-de-la-revolution-burkinabe/",
+     "date": null,
+     "fiabilite": 2
+    },
+    {
+     "organisme": "APAnews - Agence de Presse Africaine",
+     "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWk9HS0E4WjE5bjZlcmFPemcwbDdObTZzNDVZZWhRRDV5OGtFUE5pWHZvQ04xSXNoSnVJMGV4MnVJc3dzRjQyLXJsdlZ5SHNiSTRiT21KVlItcEdqYTk1cUdQVDQ1UWswM0xycnEtbDQ3NTVmQ3ptZExDRVd6YnJtUDc3eFg4bmdMbTg3eEVUQXBocG1aR2lYZzZzeEI3SmZfb0g5MWRRT3dST3c?oc=5",
+     "date": "2026-12-21T07:01:38+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-4356ec5b1e90",
+    "SIG-99073f038d5d"
+   ]
+  },
+  {
+   "id": "EVT-002",
+   "titre": "World: Locust Watch: Seasonal precipitation predictions in the Desert Locust winter and spring breeding areas (January – June 2027) (19 December 2026)",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "ML",
+    "MONDE",
+    "NE"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-21T03:50:59+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/world/locust-watch-seasonal-precipitation-predictions-desert-locust-winter-and-spring-breeding-areas-january-june-2027-19-december-2026",
+     "date": "2026-12-21T03:50:59+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-84828b9421fd"
+   ]
+  },
+  {
+   "id": "EVT-003",
+   "titre": "Liban : l’ONU aménage le retrait des Casques bleus sans trancher l’après-FINUL",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ONU Info",
+     "lien": "https://news.un.org/fr/story/2026/12/1160041",
+     "date": null,
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-b1d866fc6b38"
+   ]
+  },
+  {
+   "id": "EVT-004",
+   "titre": "Ce que les petits États peuvent enseigner aux plus grandes économies mondiales",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-21T07:04:19+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/21/ce-que-les-petits-etats-peuvent-enseigner-aux-plus-grandes-economies-mondiales/",
+     "date": "2026-12-21T07:04:19+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-8bc3480ec4a7"
+   ]
+  },
+  {
+   "id": "EVT-005",
+   "titre": "École supérieure des métiers ferroviaires: dix ans déja aux services des rails",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "BF",
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-21T07:02:01+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/21/ecole-superieure-des-metiers-ferroviaires-dix-ans-deja-aux-services-des-rails/",
+     "date": "2026-12-21T07:02:01+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-e1484584614b"
+   ]
+  },
+  {
+   "id": "EVT-006",
+   "titre": "Bulletin Officiel de la Cote de la BRVM du 18 décembre 2026",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T06:53:36+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/21/bulletin-officiel-de-la-cote-de-la-brvm-du-18-decembre-2026/",
+     "date": "2026-12-21T06:53:36+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-0e9f009c8d5b"
+   ]
+  },
+  {
+   "id": "EVT-007",
+   "titre": "Au Burkina Faso, Bassolma Bazié, « général » inamovible",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "BF",
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-21T07:59:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Jeune Afrique",
+     "lien": "https://www.jeuneafrique.com/1872726/politique/au-burkina-faso-bassolma-bazie-general-inamovible/",
+     "date": "2026-12-21T07:59:00+00:00",
+     "fiabilite": 2
+    },
+    {
+     "organisme": "Jeune Afrique",
+     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR0o0VEZOVV9HZTc1TEJPS2FqeURTQ2xaeFZjOC1RbXV6aWd6VGJJcEJxeUJZa0ZURlRpMDMtcGRQdmpCOVU3Q05WLUJGbExHNm94S20zT01ONDliN1FfLUNWNF9OQVRWZ1VXajg1Vjk1TUJKakRvR29SdkR1NXd2YjgyVXFVUmRhOHBLMUxrOEpNNGpRSnJaYUdZdmN4dw?oc=5",
+     "date": "2026-12-21T07:00:40+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-3f96e9f0b1bf",
+    "SIG-b089e95d8d22"
+   ]
+  },
+  {
+   "id": "EVT-008",
+   "titre": "Niger – Éducation : le SYNACEB exige justice pour Mme Rachida",
+   "rubrique": "NE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "NE"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-21T06:55:26+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Aïr Info (Agadez)",
+     "lien": "https://airinfoagadez.com/2026/12/21/niger-education-le-synaceb-exige-justice-pour-mme-rachida/",
+     "date": "2026-12-21T06:55:26+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-d91b8eb3b27c"
+   ]
+  },
+  {
+   "id": "EVT-009",
+   "titre": "Communiqué du Conseil des ministres",
+   "rubrique": "NE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "NE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-20T19:54:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "وكالة الأنباء الجزائرية",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdWxDVjhINTlGVGh5Q2tfc0FSb1h2VTV5bklwUG5IS3hSNlA3MGlXbDlIM1lxNXRhM3A2M2tYSVVXX25KUURSWTdIcTlFNnk3RmV5eGRsXzhobG1sdG9Hc25EWE5iOTFjc3ZsakYtUS12VjJwdXR0NklDNHVHdXlhTm5JQUg4NzlfOHc?oc=5",
+     "date": "2026-12-20T19:54:00+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-29a8e1d11bb8"
+   ]
+  },
+  {
+   "id": "EVT-010",
+   "titre": "World: S2S Knowledge Hub: An Open Platform for Forecast Data, Methods, Tools and Training (October 2026)",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-21T05:22:33+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/world/s2s-knowledge-hub-open-platform-forecast-data-methods-tools-and-training-october-2026",
+     "date": "2026-12-21T05:22:33+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-1e6653a4e2a8"
+   ]
+  },
+  {
+   "id": "EVT-011",
+   "titre": "DR Congo: End-of-year mobility in the health zones affected by Ebola: What the last two end-of-year periods show, as a guide for this year - Based on privacy-secure analysis of mobile operator data from Vodacom Congo (DRC) (December 2026)",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": "2026-12-21T03:00:35+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/democratic-republic-congo/end-year-mobility-health-zones-affected-ebola-what-last-two-end-year-periods-show-guide-year-based-privacy-secure-analysis-mobile-operator-data-vodacom-congo-drc-december-2026",
+     "date": "2026-12-21T03:00:35+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-d727691789c4"
+   ]
+  },
+  {
+   "id": "EVT-012",
+   "titre": "World: ASEAN-UN Joint Strategic Plan of Action on Disaster Management V (2026-2030)",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T06:59:54+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/world/asean-un-joint-strategic-plan-action-disaster-management-v-2026-2030",
+     "date": "2026-12-21T06:59:54+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-3b27190b74f4"
+   ]
+  },
+  {
+   "id": "EVT-013",
+   "titre": "World: The Netherlands renews Multi-Year Core support to UNDP",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T06:40:09+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/world/netherlands-renews-multi-year-core-support-undp",
+     "date": "2026-12-21T06:40:09+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-1ccaed042bd9"
+   ]
+  },
+  {
+   "id": "EVT-014",
+   "titre": "Cuba: Humanitarian Action for Children 2027 - Latin America and Caribbean Region",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T06:26:36+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/cuba/humanitarian-action-children-2027-latin-america-and-caribbean-region",
+     "date": "2026-12-21T06:26:36+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-31d76cc4b884"
+   ]
+  },
+  {
+   "id": "EVT-015",
+   "titre": "UNHCR Bangladesh - Operational Update October 2026",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T06:03:10+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/bangladesh/unhcr-bangladesh-operational-update-october-2026",
+     "date": "2026-12-21T06:03:10+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-92dbd49c231b"
+   ]
+  },
+  {
+   "id": "EVT-016",
+   "titre": "Afghanistan: Humanitarian Update, November 2026",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T05:58:37+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-update-november-2026",
+     "date": "2026-12-21T05:58:37+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-de6bfb6ef2d6"
+   ]
+  },
+  {
+   "id": "EVT-017",
+   "titre": "India: Subseasonal-to-Seasonal (S2S) System for Climate Action: A Technical Review (November 2026)",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T05:28:55+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/india/subseasonal-seasonal-s2s-system-climate-action-technical-review-november-2026",
+     "date": "2026-12-21T05:28:55+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-cd3697c28e87"
+   ]
+  },
+  {
+   "id": "EVT-018",
+   "titre": "WFP Cambodia Country Brief, December 2026",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T05:07:49+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/cambodia/wfp-cambodia-country-brief-december-2026",
+     "date": "2026-12-21T05:07:49+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-38c269410caf"
+   ]
+  },
+  {
+   "id": "EVT-019",
+   "titre": "WFP Yemen Food Security Update, November 2026",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T04:20:31+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/yemen/wfp-yemen-food-security-update-november-2026",
+     "date": "2026-12-21T04:20:31+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-c22dbf453336"
+   ]
+  },
+  {
+   "id": "EVT-020",
+   "titre": "Somalia - Estimated Malnutrition Situation (GAM) Projection: April - June 2025 Projection Update",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T04:04:53+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/map/somalia/somalia-estimated-malnutrition-situation-gam-projection-april-june-2025-projection-update",
+     "date": "2026-12-21T04:04:53+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-5b54ccb63dd8"
+   ]
+  },
+  {
+   "id": "EVT-021",
+   "titre": "Afghanistan: Bi-Weekly Market Report, Issue 319: First Half – December 2026",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T03:58:40+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/afghanistan/afghanistan-bi-weekly-market-report-issue-319-first-half-december-2026",
+     "date": "2026-12-21T03:58:40+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-129650e9478b"
+   ]
+  },
+  {
+   "id": "EVT-022",
+   "titre": "AADSOM adopts Anticipatory Action Policy to act before floods, drought and displacement in Somalia",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T03:43:23+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/somalia/aadsom-adopts-anticipatory-action-policy-act-floods-drought-and-displacement-somalia",
+     "date": "2026-12-21T03:43:23+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-b1d32118b7ef"
+   ]
+  },
+  {
+   "id": "EVT-023",
+   "titre": "Somalia: Statement: USCRI Calls for Compassion for Somali Refugees",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T03:36:06+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/somalia/statement-uscri-calls-compassion-somali-refugees",
+     "date": "2026-12-21T03:36:06+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-6e1f27953d5e"
+   ]
+  },
+  {
+   "id": "EVT-024",
+   "titre": "Integrated Nutrition Survey - Kurigram District, Bangladesh (May, 2026)",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T03:30:45+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/bangladesh/integrated-nutrition-survey-kurigram-district-bangladesh-may-2026",
+     "date": "2026-12-21T03:30:45+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-9535f68ba1b2"
+   ]
+  },
+  {
+   "id": "EVT-025",
+   "titre": "Lebanon: Six months into ceasefire, 115,000 children still displaced as Israeli attacks continue",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T03:20:43+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/lebanon/lebanon-six-months-ceasefire-115000-children-still-displaced-israeli-attacks-continue",
+     "date": "2026-12-21T03:20:43+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-5733e04c4cf4"
+   ]
+  },
+  {
+   "id": "EVT-026",
+   "titre": "NRC Somalia: Monthly Programme Update (November 2026)",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T03:05:57+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/somalia/nrc-somalia-monthly-programme-update-november-2026",
+     "date": "2026-12-21T03:05:57+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-3e9e0bb61420"
+   ]
+  },
+  {
+   "id": "EVT-027",
+   "titre": "Paraguay: inundaciones por la crecida de los ríos Paraná y Paraguay Informe de situación n.º 8 (al 17 de diciembre de 2026)",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T03:02:49+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/paraguay/paraguay-inundaciones-por-la-crecida-de-los-rios-parana-y-paraguay-informe-de-situacion-no-8-al-17-de-diciembre-de-2026",
+     "date": "2026-12-21T03:02:49+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-8504ded95110"
+   ]
+  },
+  {
+   "id": "EVT-028",
+   "titre": "Paraguay: Floods caused by the rising of the Paraná and Paraguay rivers | Situation Report No. 8 (as of 17 December 2026)",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T02:57:38+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/paraguay/paraguay-floods-caused-rising-parana-and-paraguay-rivers-situation-report-no-8-17-december-2026",
+     "date": "2026-12-21T02:57:38+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-7a53d59ed339"
+   ]
+  },
+  {
+   "id": "EVT-029",
+   "titre": "Couvre-feu à Koulikoro : la mesure reconduite jusqu’au 19 janvier 2027, les camions bennes toujours consignés",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T06:52:51+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Bamada.net",
+     "lien": "https://bamada.net/couvre-feu-koulikoro-prolonge-19-janvier-2027-2",
+     "date": "2026-12-21T06:52:51+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-4e3729ecbd4d"
+   ]
+  },
+  {
+   "id": "EVT-030",
+   "titre": "RDC : quel avenir pour les actifs congolais du groupe minier kazakh ERG ?",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": "2026-12-21T08:02:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Jeune Afrique",
+     "lien": "https://www.jeuneafrique.com/1871270/economie-entreprises/rdc-quel-avenir-pour-les-actifs-congolais-du-groupe-minier-kazakh-erg/",
+     "date": "2026-12-21T08:02:00+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-847185132f0a"
+   ]
+  },
+  {
+   "id": "EVT-031",
+   "titre": "Gazeteci Hrant Dink'in öldürülmesine ilişkin yeni soruşturma",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": "2026-12-21T07:03:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/gazeteci-hrant-dinkin-oldurulmesine-iliskin-yeni-sorusturma/4165557",
+     "date": "2026-12-21T07:03:00+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-2c29d80f69c9"
+   ]
+  },
+  {
+   "id": "EVT-032",
+   "titre": "Bahçeşehir Koleji, BKT Avrupa Kupası'nda yarın Bosna BH Telecom ekibini ağırlayacak",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T07:02:04+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/spor/bahcesehir-koleji-bkt-avrupa-kupasinda-yarin-bosna-bh-telecom-ekibini-agirlayacak/4165556",
+     "date": "2026-12-21T07:02:04+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-83fe63bd120e"
+   ]
+  },
+  {
+   "id": "EVT-033",
+   "titre": "Basketbol Avrupa Ligi'nde yarın Türk derbisi oynanacak",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T07:00:40+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-yarin-turk-derbisi-oynanacak/4165554",
+     "date": "2026-12-21T07:00:40+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-91b966afcea2"
+   ]
+  },
+  {
+   "id": "EVT-034",
+   "titre": "Fenerbahçe, kupada yarın Erzincan Futbol Yatırımları'nı konuk edecek",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-21T06:56:20+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/spor/fenerbahce-kupada-yarin-erzincan-futbol-yatirimlarini-konuk-edecek/4165549",
+     "date": "2026-12-21T06:56:20+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-de2a5c34b8ad"
+   ]
+  },
+  {
+   "id": "EVT-035",
+   "titre": "Borsa haftaya yükselişle başladı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-21T06:59:23+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/ekonomi/borsa-haftaya-yukselisle-basladi/4165553",
+     "date": "2026-12-21T06:59:23+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-cba351b8a998"
+   ]
+  },
+  {
+   "id": "EVT-036",
+   "titre": "Ziraat Türkiye Kupası'nda 5. eleme turu heyecanı yarın başlıyor",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-21T06:46:51+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-5-eleme-turu-heyecani-yarin-basliyor/4165543",
+     "date": "2026-12-21T06:46:51+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-8f4b576cc3e4"
+   ]
+  },
+  {
+   "id": "EVT-037",
+   "titre": "L'Europe attendue en ordre dispersé",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ABC Bourse (cours de l'or)",
+     "lien": "https://www.abcbourse.com/marches/l-europe-attendue-en-ordre-disperse_707936",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-5b60a601d835"
+   ]
+  },
+  {
+   "id": "EVT-038",
+   "titre": "L'Inde transmet à la Chine la présidence du groupe « BRICS » pour l'année 2027",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-21T07:03:05+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "وكالة سبأ",
+     "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lNTFJMEQ4S3RVYzBMWEl2MmE1SFQ1ZGU1LS1qTy1WaUZ4Z1B2b0ZpcXp4enhwaFpJN0Q1VEJnZ2RVSEpGMEhvUjVhSjdvd1E?oc=5",
+     "date": "2026-12-21T07:03:05+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-00798244010a"
+   ]
+  }
+ ],
+ "publications": [
+  {
+   "id": "2026-12-21-RADAR-REVUE",
+   "type": "revue_de_presse",
+   "origine": "radar",
+   "canaux": [
+    "telegram_chaine"
+   ],
+   "titre": "Revue de presse du Radar",
+   "texte": "📡 COSES VEILLE — Revue de presse du lundi 21 décembre 2026\nÉdition automatique du Radar : titres, extraits et liens des sources, sans commentaire.\n\nVoici les titres du jour dans l'espace AES, en Kama (Afrique) et dans le monde.\n\n🔴 BURKINA FASO\n• 21 décembre 1949 : naissance de Thomas Sankara, figure de la révolution burkinabè\n  21 décembre 1949 : naissance de Thomas Sankara, figure de la révolution burkinabè APAnews - Agence de Presse Kamite\n  APA News — https://fr.apanews.net/news/21-decembre-1949-naissance-de-thomas-sankara-figure-de-la-revolution-burkinabe/\n• Ce que les petits États peuvent enseigner aux plus grandes économies mondiales\n  BRIDGETOWN — Lorsque la Barbade a lancé l’Initiative de Bridgetown en 2022, elle a contribué à relancer un débat crucial qui semblait au point mort depuis longtemps. Une poignée de propositions émanant d’un pays…\n  L'Économiste du Faso — https://leconomistedufaso.com/2026/12/21/ce-que-les-petits-etats-peuvent-enseigner-aux-plus-grandes-economies-mondiales/\n• École supérieure des métiers ferroviaires: dix ans déja aux services des rails\n  • Créé en février 2016 par SITARAIL, à Bobo-Dioulasso • Près de 300 techniciens supérieurs ont été injectés dans le secteur ferroviaire • Dont environ 60 % absorbés par la Société L’esplanade de la gare ferroviaire de…\n  L'Économiste du Faso — https://leconomistedufaso.com/2026/12/21/ecole-superieure-des-metiers-ferroviaires-dix-ans-deja-aux-services-des-rails/\n• Bulletin Officiel de la Cote de la BRVM du 18 décembre 2026\n  Le Bulletin Officiel de la Cote de la BRVM du 18 décembre 2026 et les documents y rattachés sont mis à votre disposition par le lien de téléchargement ci-après : https://bfin.brvm.org/boc/boc_jour.aspx. Documents…\n  L'Économiste du Faso — https://leconomistedufaso.com/2026/12/21/bulletin-officiel-de-la-cote-de-la-brvm-du-18-decembre-2026/\n\n🟢 MALI\n• World: Locust Watch: Seasonal precipitation predictions in the Desert Locust winter and spring breeding areas (January – June 2027) (19 December 2026)\n  Countries: World, Algeria, Chad, Djibouti, Egypt, Eritrea, Ethiopia, India, Iran (Islamic Republic of), Libya, Mali, Mauritania, Morocco, Niger, Oman, Pakistan, Saudi Arabia, Somalia, Sudan, Tunisia, Yemen Source: Food…\n  ReliefWeb (OCHA) — https://reliefweb.int/report/world/locust-watch-seasonal-precipitation-predictions-desert-locust-winter-and-spring-breeding-areas-january-june-2027-19-december-2026\n\n🟠 NIGER\n• Niger – Éducation : le SYNACEB exige justice pour Mme Rachida\n  Le Syndicat national des agents contractuels et fonctionnaires de l’éducation de base (SYNACEB) a constitué un collectif d’avocats pour défendre Mme Rachida, enseignante à l’école [...]\n  Aïr Info (Agadez) — https://airinfoagadez.com/2026/12/21/niger-education-le-synaceb-exige-justice-pour-mme-rachida/\n• Communiqué du Conseil des ministres\n  وكالة الأنباء الجزائرية — https://news.google.com/rss/articles/CBMiigFBVV95cUxOdWxDVjhINTlGVGh5Q2tfc0FSb1h2VTV5bklwUG5IS3hSNlA3MGlXbDlIM1lxNXRhM3A2M2tYSVVXX25KUURSWTdIcTlFNnk3RmV5eGRsXzhobG1sdG9Hc25EWE5iOTFjc3ZsakYtUS12VjJwdXR0NklDNHVHdXlhTm5JQUg4NzlfOHc?oc=5\n\n🌍 KAMA\n• World: S2S Knowledge Hub: An Open Platform for Forecast Data, Methods, Tools and Training (October 2026)\n  Countries: World, Ethiopia, Ghana, India, Philippines, Sri Lanka, Zambia Sources: CGIAR, International Water Management Institute Please refer to the attached file. Authors Dhyey Bhatpuria , Researcher – Environmental…\n  ReliefWeb (OCHA) — https://reliefweb.int/report/world/s2s-knowledge-hub-open-platform-forecast-data-methods-tools-and-training-october-2026\n• DR Congo: End-of-year mobility in the health zones affected by Ebola: What the last two end-of-year periods show, as a guide for this year - Based on privacy-secure analysis of mobile operator data from Vodacom Congo (DRC) (December 2026)\n  Country: Democratic Republic of the Congo Source: Flowminder Foundation Please refer to the attached file. Key messages This brief shows how the mobility of mobile phone subscribers changed over the last two end-ofyear…\n  ReliefWeb (OCHA) — https://reliefweb.int/report/democratic-republic-congo/end-year-mobility-health-zones-affected-ebola-what-last-two-end-year-periods-show-guide-year-based-privacy-secure-analysis-mobile-operator-data-vodacom-congo-drc-december-2026\n\n🌐 MONDE\n• Liban : l’ONU aménage le retrait des Casques bleus sans trancher l’après-FINUL\n  ONU Info — https://news.un.org/fr/story/2026/12/1160041\n• World: ASEAN-UN Joint Strategic Plan of Action on Disaster Management V (2026-2030)\n  Country: World Sources: Association of Southeast Asian Nations, UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. The ASEAN-UN Joint Strategic Plan of Action on Disaster…\n  ReliefWeb (OCHA) — https://reliefweb.int/report/world/asean-un-joint-strategic-plan-action-disaster-management-v-2026-2030\n• World: The Netherlands renews Multi-Year Core support to UNDP\n  Countries: World, Netherlands Source: UN Development Programme New York – The Government of the Netherlands has reaffirmed its longstanding partnership with the United Nations Development Programme (UNDP) and is…\n  ReliefWeb (OCHA) — https://reliefweb.int/report/world/netherlands-renews-multi-year-core-support-undp\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  },
+  {
+   "id": "2026-12-21-RADAR-INVITES",
+   "type": "message_invites",
+   "origine": "radar",
+   "canaux": [
+    "whatsapp",
+    "facebook"
+   ],
+   "titre": "À la une (invités)",
+   "texte": "📡 COSES VEILLE — 21 décembre 2026\n\nÀ la une aujourd'hui dans l'espace AES et en Kama (Afrique) :\n\n🟢 21 décembre 1949 : naissance de Thomas Sankara, figure de la révolution burkinabè\n🟢 World: Locust Watch: Seasonal precipitation predictions in the Desert Locust winter and spring breeding areas (January – June 2027) (19 December 2026)\n🟢 Liban : l’ONU aménage le retrait des Casques bleus sans trancher l’après-FINUL\n\nTous les titres et les liens des sources sur notre chaîne Telegram : lien ci-dessous 👇\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  }
+ ],
+ "signaux": [
+  {
+   "source_id": "C10",
+   "source_nom": "Jeune Afrique",
+   "titre": "RDC : quel avenir pour les actifs congolais du groupe minier kazakh ERG ?",
+   "lien": "https://www.jeuneafrique.com/1871270/economie-entreprises/rdc-quel-avenir-pour-les-actifs-congolais-du-groupe-minier-kazakh-erg/",
+   "date_publication": "2026-12-21T08:02:00+00:00",
+   "extrait": "Confronté à des incursions clandestines sur ses sites en RDC, ERG estimerait son manque à gagner annuel à 2 milliards de dollars. Ce revers opérationnel intervient alors que le groupe kazakh scinde ses activités internationales.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-847185132f0a",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C10",
+   "source_nom": "Jeune Afrique",
+   "titre": "Au Burkina Faso, Bassolma Bazié, « général » inamovible",
+   "lien": "https://www.jeuneafrique.com/1872726/politique/au-burkina-faso-bassolma-bazie-general-inamovible/",
+   "date_publication": "2026-12-21T07:59:00+00:00",
+   "extrait": "De la contestation syndicale aux arcanes du pouvoir, Bassolma Bazié est devenu l’un des principaux visages civils du régime burkinabè. Évincé du gouvernement, mais toujours investi de la confiance d’Ibrahim Traoré, son itinéraire divise ses anciens camarades de lutte.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-3f96e9f0b1bf",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "Ce que les petits États peuvent enseigner aux plus grandes économies mondiales",
+   "lien": "https://leconomistedufaso.com/2026/12/21/ce-que-les-petits-etats-peuvent-enseigner-aux-plus-grandes-economies-mondiales/",
+   "date_publication": "2026-12-21T07:04:19+00:00",
+   "extrait": "BRIDGETOWN — Lorsque la Barbade a lancé l’Initiative de Bridgetown en 2022, elle a contribué à relancer un débat crucial qui semblait au point mort depuis longtemps. Une poignée de propositions émanant d’un pays comptant moins de 300 000 habitants a remis la dette, le financement du développement,…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-8bc3480ec4a7",
+   "pays": [],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R17",
+   "source_nom": "وكالة سبأ",
+   "titre": "L'Inde transmet à la Chine la présidence du groupe « BRICS » pour l'année 2027",
+   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lNTFJMEQ4S3RVYzBMWEl2MmE1SFQ1ZGU1LS1qTy1WaUZ4Z1B2b0ZpcXp4enhwaFpJN0Q1VEJnZ2RVSEpGMEhvUjVhSjdvd1E?oc=5",
+   "date_publication": "2026-12-21T07:03:05+00:00",
+   "extrait": "L'Inde transmet à la Chine la présidence du groupe « BRICS » pour l'année 2027 وكالة سبأ",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-00798244010a",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Gazeteci Hrant Dink'in öldürülmesine ilişkin yeni soruşturma",
+   "lien": "https://www.aa.com.tr/tr/gundem/gazeteci-hrant-dinkin-oldurulmesine-iliskin-yeni-sorusturma/4165557",
+   "date_publication": "2026-12-21T07:03:00+00:00",
+   "extrait": "İstanbul Cumhuriyet Başsavcılığı, Agos Gazetesi Genel Yayın Yönetmeni Hrant Dink'in öldürülmesine ilişkin, ailesinin şikayet dilekçesi vermesi üzerine yeni soruşturma başlattı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-2c29d80f69c9",
+   "pays": [],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "École supérieure des métiers ferroviaires: dix ans déja aux services des rails",
+   "lien": "https://leconomistedufaso.com/2026/12/21/ecole-superieure-des-metiers-ferroviaires-dix-ans-deja-aux-services-des-rails/",
+   "date_publication": "2026-12-21T07:02:01+00:00",
+   "extrait": "• Créé en février 2016 par SITARAIL, à Bobo-Dioulasso • Près de 300 techniciens supérieurs ont été injectés dans le secteur ferroviaire • Dont environ 60 % absorbés par la Société L’esplanade de la gare ferroviaire de la Société internationale de transport africain par rail (SITARAIL), à…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-e1484584614b",
+   "pays": [
+    "BF",
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "APAnews - Agence de Presse Africaine",
+   "titre": "21 décembre 1949 : naissance de Thomas Sankara, figure de la révolution burkinabè",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWk9HS0E4WjE5bjZlcmFPemcwbDdObTZzNDVZZWhRRDV5OGtFUE5pWHZvQ04xSXNoSnVJMGV4MnVJc3dzRjQyLXJsdlZ5SHNiSTRiT21KVlItcEdqYTk1cUdQVDQ1UWswM0xycnEtbDQ3NTVmQ3ptZExDRVd6YnJtUDc3eFg4bmdMbTg3eEVUQXBocG1aR2lYZzZzeEI3SmZfb0g5MWRRT3dST3c?oc=5",
+   "date_publication": "2026-12-21T07:01:38+00:00",
+   "extrait": "21 décembre 1949 : naissance de Thomas Sankara, figure de la révolution burkinabè APAnews - Agence de Presse Africaine",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-99073f038d5d",
+   "pays": [
+    "BF",
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "Jeune Afrique",
+   "titre": "Au Burkina Faso, Bassolma Bazié, « général » inamovible",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR0o0VEZOVV9HZTc1TEJPS2FqeURTQ2xaeFZjOC1RbXV6aWd6VGJJcEJxeUJZa0ZURlRpMDMtcGRQdmpCOVU3Q05WLUJGbExHNm94S20zT01ONDliN1FfLUNWNF9OQVRWZ1VXajg1Vjk1TUJKakRvR29SdkR1NXd2YjgyVXFVUmRhOHBLMUxrOEpNNGpRSnJaYUdZdmN4dw?oc=5",
+   "date_publication": "2026-12-21T07:00:40+00:00",
+   "extrait": "Au Burkina Faso, Bassolma Bazié, « général » inamovible Jeune Afrique",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-b089e95d8d22",
+   "pays": [
+    "BF",
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Fenerbahçe, kupada yarın Erzincan Futbol Yatırımları'nı konuk edecek",
+   "lien": "https://www.aa.com.tr/tr/spor/fenerbahce-kupada-yarin-erzincan-futbol-yatirimlarini-konuk-edecek/4165549",
+   "date_publication": "2026-12-21T06:56:20+00:00",
+   "extrait": "Fenerbahçe, Ziraat Türkiye Kupası 5. eleme turunda yarın Nesine 2. Lig Kırmızı Grup ekiplerinden Erzincan Futbol Yatırımları'nı ağırlayacak.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-de2a5c34b8ad",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B17",
+   "source_nom": "Aïr Info (Agadez)",
+   "titre": "Niger – Éducation : le SYNACEB exige justice pour Mme Rachida",
+   "lien": "https://airinfoagadez.com/2026/12/21/niger-education-le-synaceb-exige-justice-pour-mme-rachida/",
+   "date_publication": "2026-12-21T06:55:26+00:00",
+   "extrait": "Le Syndicat national des agents contractuels et fonctionnaires de l’éducation de base (SYNACEB) a constitué un collectif d’avocats pour défendre Mme Rachida, enseignante à l’école [...]",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "NE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-d91b8eb3b27c",
+   "pays": [
+    "NE"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Ziraat Türkiye Kupası'nda 5. eleme turu heyecanı yarın başlıyor",
+   "lien": "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-5-eleme-turu-heyecani-yarin-basliyor/4165543",
+   "date_publication": "2026-12-21T06:46:51+00:00",
+   "extrait": "Ziraat Türkiye Kupası'nda 5. eleme turu heyecanı yarın oynanacak 5 karşılaşmayla başlayacak.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-8f4b576cc3e4",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "World: S2S Knowledge Hub: An Open Platform for Forecast Data, Methods, Tools and Training (October 2026)",
+   "lien": "https://reliefweb.int/report/world/s2s-knowledge-hub-open-platform-forecast-data-methods-tools-and-training-october-2026",
+   "date_publication": "2026-12-21T05:22:33+00:00",
+   "extrait": "Countries: World, Ethiopia, Ghana, India, Philippines, Sri Lanka, Zambia Sources: CGIAR, International Water Management Institute Please refer to the attached file. Authors Dhyey Bhatpuria , Researcher – Environmental Data Analyst, International Water Management Institute (IWMI), New Delhi, India…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-1e6653a4e2a8",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "World: Locust Watch: Seasonal precipitation predictions in the Desert Locust winter and spring breeding areas (January – June 2027) (19 December 2026)",
+   "lien": "https://reliefweb.int/report/world/locust-watch-seasonal-precipitation-predictions-desert-locust-winter-and-spring-breeding-areas-january-june-2027-19-december-2026",
+   "date_publication": "2026-12-21T03:50:59+00:00",
+   "extrait": "Countries: World, Algeria, Chad, Djibouti, Egypt, Eritrea, Ethiopia, India, Iran (Islamic Republic of), Libya, Mali, Mauritania, Morocco, Niger, Oman, Pakistan, Saudi Arabia, Somalia, Sudan, Tunisia, Yemen Source: Food and Agriculture Organization of the United Nations Please refer to the attached…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-84828b9421fd",
+   "pays": [
+    "ML",
+    "NE",
+    "MONDE"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "DR Congo: End-of-year mobility in the health zones affected by Ebola: What the last two end-of-year periods show, as a guide for this year - Based on privacy-secure analysis of mobile operator data from Vodacom Congo (DRC) (December 2026)",
+   "lien": "https://reliefweb.int/report/democratic-republic-congo/end-year-mobility-health-zones-affected-ebola-what-last-two-end-year-periods-show-guide-year-based-privacy-secure-analysis-mobile-operator-data-vodacom-congo-drc-december-2026",
+   "date_publication": "2026-12-21T03:00:35+00:00",
+   "extrait": "Country: Democratic Republic of the Congo Source: Flowminder Foundation Please refer to the attached file. Key messages This brief shows how the mobility of mobile phone subscribers changed over the last two end-ofyear periods (2024-25 and 2025-26) in the 71 health zones with confirmed or…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-d727691789c4",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R10",
+   "source_nom": "وكالة الأنباء الجزائرية",
+   "titre": "Communiqué du Conseil des ministres",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdWxDVjhINTlGVGh5Q2tfc0FSb1h2VTV5bklwUG5IS3hSNlA3MGlXbDlIM1lxNXRhM3A2M2tYSVVXX25KUURSWTdIcTlFNnk3RmV5eGRsXzhobG1sdG9Hc25EWE5iOTFjc3ZsakYtUS12VjJwdXR0NklDNHVHdXlhTm5JQUg4NzlfOHc?oc=5",
+   "date_publication": "2026-12-20T19:54:00+00:00",
+   "extrait": "Communiqué du Conseil des ministres وكالة الأنباء الجزائرية",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "NE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-29a8e1d11bb8",
+   "pays": [
+    "NE"
+   ],
+   "themes": [],
+   "mots_forts": [
+    "conseil des ministres"
+   ]
+  },
+  {
+   "source_id": "C06",
+   "source_nom": "APA News",
+   "titre": "21 décembre 1949 : naissance de Thomas Sankara, figure de la révolution burkinabè",
+   "lien": "https://fr.apanews.net/news/21-decembre-1949-naissance-de-thomas-sankara-figure-de-la-revolution-burkinabe/",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "page",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-4356ec5b1e90",
+   "pays": [
+    "BF",
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D10",
+   "source_nom": "ONU Info",
+   "titre": "Liban : l’ONU aménage le retrait des Casques bleus sans trancher l’après-FINUL",
+   "lien": "https://news.un.org/fr/story/2026/12/1160041",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-b1d866fc6b38",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "mots_forts": [
+    "retrait"
+   ]
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Bahçeşehir Koleji, BKT Avrupa Kupası'nda yarın Bosna BH Telecom ekibini ağırlayacak",
+   "lien": "https://www.aa.com.tr/tr/spor/bahcesehir-koleji-bkt-avrupa-kupasinda-yarin-bosna-bh-telecom-ekibini-agirlayacak/4165556",
+   "date_publication": "2026-12-21T07:02:04+00:00",
+   "extrait": "Bahçeşehir Koleji Erkek Basketbol Takımı, BKT Avrupa Kupası D Grubu'nun 11. haftasında yarın Bosna Hersek'in Bosna BH Telecom ekibini konuk edecek.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-83fe63bd120e",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Basketbol Avrupa Ligi'nde yarın Türk derbisi oynanacak",
+   "lien": "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-yarin-turk-derbisi-oynanacak/4165554",
+   "date_publication": "2026-12-21T07:00:40+00:00",
+   "extrait": "Basketbol Avrupa Ligi'nin (EuroLeague) 19. haftasında yarın derbide Beşiktaş Fuzul ile Fenerbahçe Tarfin karşı karşıya gelecek.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-91b966afcea2",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "World: ASEAN-UN Joint Strategic Plan of Action on Disaster Management V (2026-2030)",
+   "lien": "https://reliefweb.int/report/world/asean-un-joint-strategic-plan-action-disaster-management-v-2026-2030",
+   "date_publication": "2026-12-21T06:59:54+00:00",
+   "extrait": "Country: World Sources: Association of Southeast Asian Nations, UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. The ASEAN-UN Joint Strategic Plan of Action on Disaster Management V (JSPADM V) 2026–2030 provides a strategic framework for strengthening…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-3b27190b74f4",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Borsa haftaya yükselişle başladı",
+   "lien": "https://www.aa.com.tr/tr/ekonomi/borsa-haftaya-yukselisle-basladi/4165553",
+   "date_publication": "2026-12-21T06:59:23+00:00",
+   "extrait": "Borsa İstanbul'da BIST 100 endeksi, haftaya yüzde 0,54 yükselişle 11.068,99 puandan başladı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-cba351b8a998",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "Bulletin Officiel de la Cote de la BRVM du 18 décembre 2026",
+   "lien": "https://leconomistedufaso.com/2026/12/21/bulletin-officiel-de-la-cote-de-la-brvm-du-18-decembre-2026/",
+   "date_publication": "2026-12-21T06:53:36+00:00",
+   "extrait": "Le Bulletin Officiel de la Cote de la BRVM du 18 décembre 2026 et les documents y rattachés sont mis à votre disposition par le lien de téléchargement ci-après : https://bfin.brvm.org/boc/boc_jour.aspx. Documents rattachés : Calendrier de paiement de dividendes ; Valeurs Liquidatives des OPCVM au…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-0e9f009c8d5b",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B12",
+   "source_nom": "Bamada.net",
+   "titre": "Couvre-feu à Koulikoro : la mesure reconduite jusqu’au 19 janvier 2027, les camions bennes toujours consignés",
+   "lien": "https://bamada.net/couvre-feu-koulikoro-prolonge-19-janvier-2027-2",
+   "date_publication": "2026-12-21T06:52:51+00:00",
+   "extrait": "Les autorités régionales de Koulikoro ont officialisé, ce 20 décembre 2026, la prolongation du couvre-feu nocturne pour un mois supplémentaire, tout en maintenant l’interdiction visant les camions bennes. Signée par le gouverneur de région, le colonel-major Lamine Kapory Sanogo, la décision…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-4e3729ecbd4d",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "World: The Netherlands renews Multi-Year Core support to UNDP",
+   "lien": "https://reliefweb.int/report/world/netherlands-renews-multi-year-core-support-undp",
+   "date_publication": "2026-12-21T06:40:09+00:00",
+   "extrait": "Countries: World, Netherlands Source: UN Development Programme New York – The Government of the Netherlands has reaffirmed its longstanding partnership with the United Nations Development Programme (UNDP) and is committing EUR 47 million in regular (core) resources for 2026-2029. The multi-year…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-1ccaed042bd9",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Cuba: Humanitarian Action for Children 2027 - Latin America and Caribbean Region",
+   "lien": "https://reliefweb.int/report/cuba/humanitarian-action-children-2027-latin-america-and-caribbean-region",
+   "date_publication": "2026-12-21T06:26:36+00:00",
+   "extrait": "Countries: Cuba, Antigua and Barbuda, Argentina, Barbados, Belize, Bolivia (Plurinational State of), Brazil, Chile, Costa Rica, Dominica, Dominican Republic, Ecuador, El Salvador, Grenada, Guatemala, Guyana, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Saint Kitts and Nevis, Saint…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-31d76cc4b884",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "UNHCR Bangladesh - Operational Update October 2026",
+   "lien": "https://reliefweb.int/report/bangladesh/unhcr-bangladesh-operational-update-october-2026",
+   "date_publication": "2026-12-21T06:03:10+00:00",
+   "extrait": "Countries: Bangladesh, Myanmar Source: UN High Commissioner for Refugees Please refer to the attached file. REGISTRATION & BIOMETRIC IDENTIFICATION EXERCISE: The Biometric Identification Exercise (BIE) remained paused in all camps (since 15 September) though some Camp-in-Charge offices approved…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-92dbd49c231b",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Afghanistan: Humanitarian Update, November 2026",
+   "lien": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-update-november-2026",
+   "date_publication": "2026-12-21T05:58:37+00:00",
+   "extrait": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Afghanistan Humanitarian Fund helps to restore homes for flood-affected families in Ghor : Two years after devastating floods in Ghor Province, families are still struggling to…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-de6bfb6ef2d6",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "India: Subseasonal-to-Seasonal (S2S) System for Climate Action: A Technical Review (November 2026)",
+   "lien": "https://reliefweb.int/report/india/subseasonal-seasonal-s2s-system-climate-action-technical-review-november-2026",
+   "date_publication": "2026-12-21T05:28:55+00:00",
+   "extrait": "Country: India Sources: CGIAR, International Water Management Institute Please refer to the attached file. Authors Surya Kiran Guniganti, National Researcher, International Water Management Institute (IWMI), Delhi, India Giriraj Amarnath, Research Group Leader - Water Data for Climate Resilience…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-cd3697c28e87",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "WFP Cambodia Country Brief, December 2026",
+   "lien": "https://reliefweb.int/report/cambodia/wfp-cambodia-country-brief-december-2026",
+   "date_publication": "2026-12-21T05:07:49+00:00",
+   "extrait": "Country: Cambodia Source: World Food Programme Please refer to the attached file.",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-38c269410caf",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "WFP Yemen Food Security Update, November 2026",
+   "lien": "https://reliefweb.int/report/yemen/wfp-yemen-food-security-update-november-2026",
+   "date_publication": "2026-12-21T04:20:31+00:00",
+   "extrait": "Country: Yemen Source: World Food Programme Please refer to the attached Infographic. Highlights: ▪ Household food consumption continued to deteriorate in GoY-controlled areas for the seventh consecutive month amid depleting coping capacity, reaching its worst level on record in October 2026. ▪…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-c22dbf453336",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Somalia - Estimated Malnutrition Situation (GAM) Projection: April - June 2025 Projection Update",
+   "lien": "https://reliefweb.int/map/somalia/somalia-estimated-malnutrition-situation-gam-projection-april-june-2025-projection-update",
+   "date_publication": "2026-12-21T04:04:53+00:00",
+   "extrait": "Country: Somalia Source: Food Security and Nutrition Analysis Unit - Somalia Please refer to the attached Map.",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-5b54ccb63dd8",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Afghanistan: Bi-Weekly Market Report, Issue 319: First Half – December 2026",
+   "lien": "https://reliefweb.int/report/afghanistan/afghanistan-bi-weekly-market-report-issue-319-first-half-december-2026",
+   "date_publication": "2026-12-21T03:58:40+00:00",
+   "extrait": "Country: Afghanistan Source: World Food Programme Please refer to the attached file. Key Highlights Market Overview Afghanistan's markets entered the winter season with mixed price movements during the first half of December. While prices of most staple food commodities changed only slightly,…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-129650e9478b",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "AADSOM adopts Anticipatory Action Policy to act before floods, drought and displacement in Somalia",
+   "lien": "https://reliefweb.int/report/somalia/aadsom-adopts-anticipatory-action-policy-act-floods-drought-and-displacement-somalia",
+   "date_publication": "2026-12-21T03:43:23+00:00",
+   "extrait": "Country: Somalia Source: Action Against Disasters Somalia Please refer to the attached file. The Somali national NGO commits to decide within 24 hours of a confirmed earlywarning trigger, with funds, suppliers and community plans agreed before each rainy season. Mogadishu, 20 December 2026 –…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-b1d32118b7ef",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Somalia: Statement: USCRI Calls for Compassion for Somali Refugees",
+   "lien": "https://reliefweb.int/report/somalia/statement-uscri-calls-compassion-somali-refugees",
+   "date_publication": "2026-12-21T03:36:06+00:00",
+   "extrait": "Countries: Somalia, United States of America Source: US Committee for Refugees and Immigrants On December 18, 2026, the State Department announced a decision that would clear the path to stripping Somali refugees of humanitarian protections. In the press release , the agency stated that the…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-6e1f27953d5e",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Integrated Nutrition Survey - Kurigram District, Bangladesh (May, 2026)",
+   "lien": "https://reliefweb.int/report/bangladesh/integrated-nutrition-survey-kurigram-district-bangladesh-may-2026",
+   "date_publication": "2026-12-21T03:30:45+00:00",
+   "extrait": "Country: Bangladesh Sources: Action Against Hunger, Government of Bangladesh Please refer to the attached file. EXECUTIVE SUMMARY The SMART Nutrition Survey was conducted across all nine upazilas of Kurigram District to assess the nutritional situation of children aged 6-59 months and pregnant and…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-9535f68ba1b2",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Lebanon: Six months into ceasefire, 115,000 children still displaced as Israeli attacks continue",
+   "lien": "https://reliefweb.int/report/lebanon/lebanon-six-months-ceasefire-115000-children-still-displaced-israeli-attacks-continue",
+   "date_publication": "2026-12-21T03:20:43+00:00",
+   "extrait": "Country: Lebanon Source: Save the Children BEIRUT, 21 December 2026 - Six months after a renewed ceasefire was announced in Lebanon on 19 June, thousands of children are still unable to return home, with continued Israeli forces' attacks, destroyed villages and unexploded ordnance leaving them…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-5733e04c4cf4",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "NRC Somalia: Monthly Programme Update (November 2026)",
+   "lien": "https://reliefweb.int/report/somalia/nrc-somalia-monthly-programme-update-november-2026",
+   "date_publication": "2026-12-21T03:05:57+00:00",
+   "extrait": "Country: Somalia Source: Norwegian Refugee Council Please refer to the attached file. HIGHLIGHTS Food insecurity and malnutrition – Despite the reduced risk of Famine in southern Somalia, 5.3 million people face acute food insecurity (IPC 3+), with most major IDP settlements projected to remain in…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-3e9e0bb61420",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Paraguay: inundaciones por la crecida de los ríos Paraná y Paraguay Informe de situación n.º 8 (al 17 de diciembre de 2026)",
+   "lien": "https://reliefweb.int/report/paraguay/paraguay-inundaciones-por-la-crecida-de-los-rios-parana-y-paraguay-informe-de-situacion-no-8-al-17-de-diciembre-de-2026",
+   "date_publication": "2026-12-21T03:02:49+00:00",
+   "extrait": "Country: Paraguay Sources: Adventist Development and Relief Agency International, Caritas, Habitat for Humanity, Plan International, UN Country Team in Paraguay Please refer to the attached file. Este informe fue elaborado por el sistema de Naciones Unidas en Paraguay con los socios de la Mesa…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-8504ded95110",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Paraguay: Floods caused by the rising of the Paraná and Paraguay rivers | Situation Report No. 8 (as of 17 December 2026)",
+   "lien": "https://reliefweb.int/report/paraguay/paraguay-floods-caused-rising-parana-and-paraguay-rivers-situation-report-no-8-17-december-2026",
+   "date_publication": "2026-12-21T02:57:38+00:00",
+   "extrait": "Country: Paraguay Sources: Adventist Development and Relief Agency International, Caritas, Habitat for Humanity, Plan International, UN Country Team in Paraguay Please refer to the attached file. This report was prepared by the United Nations system in Paraguay in collaboration with the partners…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-7a53d59ed339",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "E06",
+   "source_nom": "ABC Bourse (cours de l'or)",
+   "titre": "L'Europe attendue en ordre dispersé",
+   "lien": "https://www.abcbourse.com/marches/l-europe-attendue-en-ordre-disperse_707936",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-21T07:04:44.272880+00:00",
+   "id": "SIG-5b60a601d835",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  }
+ ],
+ "sante_sources": [
+  {
+   "source_id": "A01",
+   "nom": "Présidence du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://www.presidencedufaso.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A02",
+   "nom": "Gouvernement du Burkina Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://gouvernement.gov.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A16",
+   "nom": "Journal officiel du Burkina Faso (JOBF)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "A17",
+   "nom": "LégiBurkina",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "A03",
+   "nom": "Présidence de la République du Mali",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://koulouba.ml/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A04",
+   "nom": "Primature du Mali",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "A05",
+   "nom": "Présidence de la République du Niger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "A07",
+   "nom": "Agence d'information du Burkina (AIB)",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 42
+  },
+  {
+   "source_id": "A08",
+   "nom": "Sidwaya",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.sidwaya.info/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A09",
+   "nom": "RTB",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 18,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A10",
+   "nom": "AMAP",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://amap.ml/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A11",
+   "nom": "L'Essor",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectTimeout",
+   "echecs_consecutifs": 6
+  },
+  {
+   "source_id": "A12",
+   "nom": "ORTM",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "A13",
+   "nom": "Agence nigérienne de presse (ANP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://anp.ne/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A14",
+   "nom": "Le Sahel (ONEP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.lesahel.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A15",
+   "nom": "RTN",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "B01",
+   "nom": "LeFaso.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 51,
+   "message": "https://lefaso.net/spip.php?page=backend",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B02",
+   "nom": "Burkina24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 6,
+   "message": "https://burkina24.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B03",
+   "nom": "L'Observateur Paalga",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 4,
+   "message": "http://www.lobservateur.bf/index.php?format=feed&type=rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B04",
+   "nom": "L'Économiste du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://leconomistedufaso.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B05",
+   "nom": "Aujourd'hui au Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://aujourd8.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B06",
+   "nom": "Le Pays",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://lepays.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B07",
+   "nom": "Wakat Séra",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.wakatsera.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B08",
+   "nom": "Maliweb",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B09",
+   "nom": "Journal du Mali",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.journaldumali.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B10",
+   "nom": "L'Express du Mali",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "B11",
+   "nom": "Studio Tamani",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.studiotamani.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B12",
+   "nom": "Bamada.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://bamada.net/feed",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B13",
+   "nom": "Mali Actu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://maliactu.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B14",
+   "nom": "ActuNiger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "B15",
+   "nom": "Niger Inter",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://nigerinter.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B17",
+   "nom": "Aïr Info (Agadez)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://airinfoagadez.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B16",
+   "nom": "Niamey et les 2 jours",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "C01",
+   "nom": "Union africaine",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://au.int/fr/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C02",
+   "nom": "CEDEAO",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://www.ecowas.int/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C03",
+   "nom": "UEMOA",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "C04",
+   "nom": "BCEAO",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.bceao.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C05",
+   "nom": "Secrétariat de la ZLECAf",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://au-afcfta.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C06",
+   "nom": "APA News",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C07",
+   "nom": "Africanews",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://fr.africanews.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C08",
+   "nom": "Africa24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://africa24tv.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C09",
+   "nom": "Agence Ecofin",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.agenceecofin.com/component/obrss/agence-ecofin-full",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C10",
+   "nom": "Jeune Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.jeuneafrique.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C11",
+   "nom": "Benin Web TV",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://beninwebtv.bj/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C12",
+   "nom": "KOACI",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C13",
+   "nom": "Le360 Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 5,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C14",
+   "nom": "Agence ivoirienne de presse (AIP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.aip.ci/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C15",
+   "nom": "Agence de presse sénégalaise (APS)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://aps.sn/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C16",
+   "nom": "Algérie Presse Service (APS)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "C17",
+   "nom": "AllAfrica",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "D01",
+   "nom": "Reuters Afrique",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "D02",
+   "nom": "Associated Press",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "D03",
+   "nom": "Anadolu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.aa.com.tr/fr/rss/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D04",
+   "nom": "Xinhua (français)",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 11
+  },
+  {
+   "source_id": "D05",
+   "nom": "TASS",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "D06",
+   "nom": "Al Jazeera Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 19,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D07",
+   "nom": "BBC Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 35,
+   "message": "https://www.bbc.com/afrique/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D08",
+   "nom": "RFI Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 23,
+   "message": "https://www.rfi.fr/fr/afrique/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D09",
+   "nom": "Sputnik Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 100,
+   "message": "https://fr.sputniknews.africa/export/rss2/archive/index.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D16",
+   "nom": "InfoBRICS",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D10",
+   "nom": "ONU Info",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 25,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D11",
+   "nom": "ReliefWeb (OCHA)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://reliefweb.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D12",
+   "nom": "HCR",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "D13",
+   "nom": "FMI",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "D14",
+   "nom": "Banque mondiale",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "D15",
+   "nom": "Banque africaine de développement",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "E01",
+   "nom": "International Crisis Group",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "E02",
+   "nom": "ACLED",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://acleddata.com/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E03",
+   "nom": "ISS Africa",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 10,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E04",
+   "nom": "Africa Center for Strategic Studies",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "E05",
+   "nom": "Sahel.watch",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://sahel.watch/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E06",
+   "nom": "ABC Bourse (cours de l'or)",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 15,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E07",
+   "nom": "World Nuclear News (uranium)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 51,
+   "message": "https://www.world-nuclear-news.org/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E08",
+   "nom": "OPEP",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 76
+  },
+  {
+   "source_id": "R01",
+   "nom": "Recherche « Confédération des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R02",
+   "nom": "Recherche « Alliance des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R03",
+   "nom": "Recherche « Liptako-Gourma »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R04",
+   "nom": "Recherche « Burkina Faso »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R05",
+   "nom": "Recherche « Mali Bamako »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R06",
+   "nom": "Recherche « Niger Niamey »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R07",
+   "nom": "Recherche « Alliance of Sahel States »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R08",
+   "nom": "Recherche « تحالف دول الساحل »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R09",
+   "nom": "Recherche « \"conseil des ministres\" Mali »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R10",
+   "nom": "Recherche « \"conseil des ministres\" Niger »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R11",
+   "nom": "Recherche « \"conseil des ministres\" Burkina »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R12",
+   "nom": "Recherche « Union africaine »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R13",
+   "nom": "Recherche « CEDEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R14",
+   "nom": "Recherche « ZLECAf OR UEMOA OR BCEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R15",
+   "nom": "Recherche « Russie Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R16",
+   "nom": "Recherche « Chine Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R17",
+   "nom": "Recherche « BRICS »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  }
+ ],
+ "alertes": [
+  {
+   "type": "sources_en_panne",
+   "objet": "25 source(s) en échec depuis 3 collectes ou plus",
+   "sources": [
+    "A16",
+    "A17",
+    "A04",
+    "A05",
+    "A07",
+    "A11",
+    "A12",
+    "A15",
+    "B10",
+    "B14",
+    "B16",
+    "C03",
+    "C16",
+    "C17",
+    "D01",
+    "D02",
+    "D04",
+    "D05",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "E01",
+    "E04",
+    "E08"
+   ]
+  }
+ ]
+}
