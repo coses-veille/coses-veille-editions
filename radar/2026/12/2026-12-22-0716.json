@@ -1,0 +1,3766 @@
+{
+ "schema": "coses-veille/edition@1",
+ "edition": "2026-12-22",
+ "origine": "radar",
+ "mode": 1,
+ "version_radar": "2026.12.03.1",
+ "genere_le": "2026-12-22T07:16:49.783346+00:00",
+ "periode": {
+  "debut": "2026-12-20T07:16:49.783346+00:00",
+  "fin": "2026-12-22T07:16:49.783346+00:00"
+ },
+ "bilan_hebdomadaire": false,
+ "evenements": [
+  {
+   "id": "EVT-001",
+   "titre": "Lutte contre la prostitution : des maisons closes démantelées à Zongo",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-22T07:03:41+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Sidwaya",
+     "lien": "https://www.sidwaya.info/2026/12/22/lutte-contre-la-prostitution-des-maisons-closes-demantelees-a-zongo/",
+     "date": "2026-12-22T07:03:41+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-91599b6a9f0a"
+   ]
+  },
+  {
+   "id": "EVT-002",
+   "titre": "UNICEF Niger Humanitarian Situation Report No. 3, 30 September 2026",
+   "rubrique": "NE",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "NE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T07:04:53+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/niger/unicef-niger-humanitarian-situation-report-no-3-30-september-2026",
+     "date": "2026-12-22T07:04:53+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-c521d3c1f7eb"
+   ]
+  },
+  {
+   "id": "EVT-003",
+   "titre": "Bulletin Officiel de la Cote de la BRVM du 21 décembre 2026",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T07:10:12+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/22/bulletin-officiel-de-la-cote-de-la-brvm-du-21-decembre-2026/",
+     "date": "2026-12-22T07:10:12+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-21d5d8559479"
+   ]
+  },
+  {
+   "id": "EVT-004",
+   "titre": "Droits humains : le Forum Tabalen examine l’application des réformes",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T05:45:46+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Journal du Mali",
+     "lien": "https://journaldumali.com/droits-humains-le-forum-tabalen-examine-lapplication-des-reformes/",
+     "date": "2026-12-22T05:45:46+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-f6fa22d80776"
+   ]
+  },
+  {
+   "id": "EVT-005",
+   "titre": "Mali-Mètre Genre : des priorités communes mais des perceptions différentes",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T05:44:40+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Journal du Mali",
+     "lien": "https://journaldumali.com/mali-metre-genre-des-priorites-communes-mais-des-perceptions-differentes/",
+     "date": "2026-12-22T05:44:40+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-fcc21b3f7a7d"
+   ]
+  },
+  {
+   "id": "EVT-006",
+   "titre": "Grande Muraille Verte : le 5e sommet des chefs d’État fixé à Bamako d’ici décembre 2027",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [
+    "A_confederation"
+   ],
+   "date_evenement": "2026-12-21T16:22:51+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUURGUE5uVHpmRDZvb0xRbDl1eTB2MWJQeHR4Z2dJUVNTdmlOOXdZYUJ1VDZkdjM5Q0hiaHhDcWlOWnFpVWdGci1vdzJRTEwxak5SMXVMYnI1eUFpaUpPYm1lM3Vjc2tjaF95cGNONmxmSXFUM0RiRkpoQ184dy1IRS1HM29XaXlrOVR6dVBXNjNaMnJhYWxKQmVBNEplaU1naHJ1cHdtX0vSAbABQVVfeXFMTUpKVzBJNnhlM05McTYtbV9MSFFaYkxFNmtuV3FwS1FLOTZnQ1BfRTEyM05IV3owRjh4eXp5SzN6bG9sUmYzNDk4NWZWc0RsalZkay15YU1yN1RGby1TVzFWY2dncmNzdnZaUTdIRVd5eWMtbktTRmFjUE8zV3hBbXpPN2I2UU01VFhuaEVMZS14Q2lIc1BiQVNtU192NW5MdkZiaV9oVm1VcmNfUHJlZUM?oc=5",
+     "date": "2026-12-21T16:22:51+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-5e7d17045043"
+   ]
+  },
+  {
+   "id": "EVT-007",
+   "titre": "22 décembre 1987 : accord entre la ZANU et la ZAPU au Zimbabwe",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "APA News",
+     "lien": "https://fr.apanews.net/news/22-decembre-1987-accord-entre-la-zanu-et-la-zapu-au-zimbabwe/",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-46663643810d"
+   ]
+  },
+  {
+   "id": "EVT-008",
+   "titre": "Bénin et Togo : les Cours constitutionnelles veulent relancer leur coopération",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "date_evenement": "2026-12-22T06:42:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Benin Web TV",
+     "lien": "https://beninwebtv.bj/benin-togo-cours-constitutionnelles-relance-cooperation-2009/",
+     "date": "2026-12-22T06:42:00+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-22617a00b0f3"
+   ]
+  },
+  {
+   "id": "EVT-009",
+   "titre": "Côte d’Ivoire-AIP / Jeux de hasard : l’autorité de régulation propose une collaboration renforcée avec les magistrats dans la lutte contre les activités illicites",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:10:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence ivoirienne de presse (AIP)",
+     "lien": "https://www.aip.ci/cote-divoire-aip-jeux-de-hasard-lautorite-de-regulation-propose-une-collaboration-renforcee-avec-les-magistrats-dans-la-lutte-contre-les-activites-illicites/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-jeux-de-hasard-lautorite-de-regulation-propose-une-collaboration-renforcee-avec-les-magistrats-dans-la-lutte-contre-les-activites-illicites",
+     "date": "2026-12-22T06:10:00+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-03953dfbe1b5"
+   ]
+  },
+  {
+   "id": "EVT-010",
+   "titre": "Côte d’Ivoire-AIP / Aka Aouélé mobilise plus 10 000 personnes autour du vivre-ensemble dans le Sud-Comoé",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:07:42+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence ivoirienne de presse (AIP)",
+     "lien": "https://www.aip.ci/cote-divoire-aip-aka-aouele-mobilise-plus-10-000-personnes-autour-du-vivre-ensemble-dans-le-sud-comoe/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-aka-aouele-mobilise-plus-10-000-personnes-autour-du-vivre-ensemble-dans-le-sud-comoe",
+     "date": "2026-12-22T06:07:42+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-a9fe133fd39f"
+   ]
+  },
+  {
+   "id": "EVT-011",
+   "titre": "Côte d'Ivoire: avec l'annulation de l'élection de Tidjane Thiam, le PDCI «traverse une zone de turbulences»",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:19:50+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "RFI Afrique",
+     "lien": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261222-c%C3%B4te-d-ivoire-avec-l-annulation-de-l-%C3%A9lection-de-tidjane-thiam-le-pdci-traverse-une-zone-de-turbulences",
+     "date": "2026-12-22T06:19:50+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-fceb47d3a656"
+   ]
+  },
+  {
+   "id": "EVT-012",
+   "titre": "DR Congo: Ebola in DRC: Health promotion efforts hampered by shortcomings in the international response",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T05:34:58+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/democratic-republic-congo/ebola-drc-health-promotion-efforts-hampered-shortcomings-international-response",
+     "date": "2026-12-22T05:34:58+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-f2a7cfc5e929"
+   ]
+  },
+  {
+   "id": "EVT-013",
+   "titre": "Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T07:06:38+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026",
+     "date": "2026-12-22T07:06:38+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-032718ccbcc3"
+   ]
+  },
+  {
+   "id": "EVT-014",
+   "titre": "Yemen: NGOs call for urgent action to protect civilians as casualties reach highest levels in 9 years [EN/AR]",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:18:10+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/yemen/yemen-ngos-call-urgent-action-protect-civilians-casualties-reach-highest-levels-9-years-enar",
+     "date": "2026-12-22T06:18:10+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-80df029f2251"
+   ]
+  },
+  {
+   "id": "EVT-015",
+   "titre": "oPt: On the Sidelines of Doha Forum 2026: Qatar Charity and International Medical Corps Sign Agreements to Strengthen Healthcare and Humanitarian Cooperation [EN/AR]",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": "2026-12-22T06:16:36+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/occupied-palestinian-territory/sidelines-doha-forum-2026-qatar-charity-and-international-medical-corps-sign-agreements-strengthen-healthcare-and-humanitarian-cooperation-enar",
+     "date": "2026-12-22T06:16:36+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-5a38c0d75435"
+   ]
+  },
+  {
+   "id": "EVT-016",
+   "titre": "Bangladesh: People in Need Calculation and Targeting Guidance",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T05:53:41+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/bangladesh/bangladesh-people-need-calculation-and-targeting-guidance",
+     "date": "2026-12-22T05:53:41+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-fca0d9b35597"
+   ]
+  },
+  {
+   "id": "EVT-017",
+   "titre": "World: From risk to resilience – shaping the future of dual-use research in One Health. Four scenarios for 2040",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T05:39:27+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/world/risk-resilience-shaping-future-dual-use-research-one-health-four-scenarios-2040",
+     "date": "2026-12-22T05:39:27+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-235ea786083b"
+   ]
+  },
+  {
+   "id": "EVT-018",
+   "titre": "oPt: Humanitarian Action for Children 2027 - State of Palestine: Gaza Strip and West Bank",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": "2026-12-22T05:26:50+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/occupied-palestinian-territory/humanitarian-action-children-2027-state-palestine-gaza-strip-and-west-bank",
+     "date": "2026-12-22T05:26:50+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-c6def93ccaa9"
+   ]
+  },
+  {
+   "id": "EVT-019",
+   "titre": "Humanitarian Action for Children 2027 - Ukraine",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T05:24:54+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/ukraine/humanitarian-action-children-2027-ukraine",
+     "date": "2026-12-22T05:24:54+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-d62620c16fed"
+   ]
+  },
+  {
+   "id": "EVT-020",
+   "titre": "AES : Les ministres préparent l’An III à Ouagadougou",
+   "rubrique": "AES",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "AES",
+    "BF",
+    "ML"
+   ],
+   "themes": [
+    "A_confederation"
+   ],
+   "date_evenement": "2026-12-22T06:49:58+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/aes-les-ministres-preparent-lan-iii-a-ouagadougou/",
+     "date": "2026-12-22T06:49:58+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-d213ef79f0ca"
+   ]
+  },
+  {
+   "id": "EVT-021",
+   "titre": "AES ministers set third-year plan for Wednesday's Ouagadougou summit",
+   "rubrique": "AES",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "AES",
+    "BF"
+   ],
+   "themes": [
+    "A_confederation"
+   ],
+   "date_evenement": "2026-12-22T06:51:27+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "3News",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Rdm1xYkdjNGhPc0xMbDJoT2xtV1VSV0VWZHR3NGIwR3c5WXdYNHNyVFN0cmQwWXhtb0M4cUp6Ri00UkxDbnNIX1pSWjlOTXB4dHJ5VzlnRjc5Rm80djIyanFQdFdycm9DWnUtaVFkYUhDNDB0NGVn?oc=5",
+     "date": "2026-12-22T06:51:27+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-8a7ba55c3c4a"
+   ]
+  },
+  {
+   "id": "EVT-022",
+   "titre": "Burkina Faso: la Coopération italienne finance un projet lancé pour valoriser les cultures locales",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "date_evenement": "2026-12-21T13:40:02+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "AGI",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNEMwTDRDalA3dVNsWFE3R3lQeDlSVXFHUm9Vc0VMcDZuSzNEWnpPazB4dTlCeXVYV3FPZGtNSkRDRFMzWVdNbVJEaS02S2JUME91c0tMR3c5cTRkZUtXU1dCQklybktzTGZMSFZYUFF1Yl9WTXlXSGdITktSLTRWRnMxN2pSUjRNVFlwbFBn?oc=5",
+     "date": "2026-12-21T13:40:02+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-590ba4f586a2"
+   ]
+  },
+  {
+   "id": "EVT-023",
+   "titre": "La BAD approuve 107,2 M$ pour sécuriser les engrais des producteurs burkinabè en 2027",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "BF",
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-21T22:01:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Capmad",
+     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcC1USjgxMG1ZZktCeUgtdlN6dlR3RFQwNExwUXY1bW9pOHNvaGlERmFvaG5EbkFWcEotZVR2TWZHVTN2T1puNTFzWEpCTFZROWlkV0owUGt0M25qZGdSUHBoZXVoV2lKUFVaM3BkX081X0d3ejJkZDJMc0hqU1hKVW1odFc4cV9mZ2JUZGlKQmIwY3ozS01jZTNfWTNMR0ZIQjdIOFhobGV3QllLeXVlNkl1UDY?oc=5",
+     "date": "2026-12-21T22:01:00+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-b83efa520e5d"
+   ]
+  },
+  {
+   "id": "EVT-024",
+   "titre": "ONU : le Conseil de sécurité propose Catherine Pollard comme secrétaire générale par intérim",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite",
+    "C_diplomatie"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Maliweb",
+     "lien": "https://www.maliweb.net/nations-unies/onu-le-conseil-de-securite-propose-catherine-pollard-comme-secretaire-3123017.html",
+     "date": null,
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-f6a74245c5ea"
+   ]
+  },
+  {
+   "id": "EVT-025",
+   "titre": "Kayes : une infrastructure de 920 millions de FCFA pour rapprocher la justice des citoyens",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T07:10:09+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/kayes-une-infrastructure-de-920-millions-de-fcfa-pour-rapprocher-la-justice-des-citoyens/",
+     "date": "2026-12-22T07:10:09+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-05d4f78921f4"
+   ]
+  },
+  {
+   "id": "EVT-026",
+   "titre": "Mali : le trafic de faux médicaments, une menace silencieuse pour la santé publique",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-22T07:02:08+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/mali-le-trafic-de-faux-medicaments-une-menace-silencieuse-pour-la-sante-publique/",
+     "date": "2026-12-22T07:02:08+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-037692f75013"
+   ]
+  },
+  {
+   "id": "EVT-027",
+   "titre": "Mali / OMVS : Abdoulaye Maïga à Conakry",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "KAMA",
+    "ML"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "date_evenement": "2026-12-22T06:43:21+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/mali-omvs-abdoulaye-maiga-a-conakry/",
+     "date": "2026-12-22T06:43:21+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-33ce0a6ed92c"
+   ]
+  },
+  {
+   "id": "EVT-028",
+   "titre": "États-Unis / Afrique du Sud : Les défis de l’accueil des Afrikaners",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "KAMA",
+    "ML",
+    "MONDE"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-22T06:34:57+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/etats-unis-afrique-du-sud-les-defis-de-laccueil-des-afrikaners/",
+     "date": "2026-12-22T06:34:57+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-79079148a110"
+   ]
+  },
+  {
+   "id": "EVT-029",
+   "titre": "Soudan : 35 mineurs tués dans l’effondrement d’un puits à Kassala",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "KAMA",
+    "ML"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": "2026-12-22T06:23:50+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/soudan-35-mineurs-tues-dans-leffondrement-dun-puits-a-kassala/",
+     "date": "2026-12-22T06:23:50+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-d165e0bc7495"
+   ]
+  },
+  {
+   "id": "EVT-030",
+   "titre": "L'Événement Algérie, Niger La brouille entre Niamey et le géant chinois CNPC embarrasse Alger",
+   "rubrique": "NE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "KAMA",
+    "MONDE",
+    "NE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T04:40:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Africa Intelligence",
+     "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZkdlWHppOXk1V253LVc4M0x3aW1vRXNGQ1VZWjc4RXYzZWRKdkZ6U05jM2RXTVVoUy15cEpna0U5clNOSXluR2UwbkY0VW9wcWlEeTNncENVVi1yVTZiOE9FcHVoVFBNVjJFa0JVMG5FVU85T0sxOUV1MzltdUN2Y2VCTHhmQXUwRWhJaEtDcEhXc3l0Nms4aV9vVVJtNjhVaFd1RVZyZ0NkeHJwWDUxT2xocmViQnJtcXFvdUpTWGREdmU1TEdLaXc2RHpnN1VvTDZQMHhB?oc=5",
+     "date": "2026-12-22T04:40:00+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-578872411abc"
+   ]
+  },
+  {
+   "id": "EVT-031",
+   "titre": "Coris, Dangote, Managem… De Casablanca à Abidjan, quelles valeurs ont marqué les Bourses africaines en 2026 ?",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T08:00:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Jeune Afrique",
+     "lien": "https://www.jeuneafrique.com/1871680/economie-entreprises/coris-dangote-managem-de-casablanca-a-abidjan-quelles-valeurs-ont-marque-les-bourses-africaines-en-2026/",
+     "date": "2026-12-22T08:00:00+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-f26b59a51591"
+   ]
+  },
+  {
+   "id": "EVT-032",
+   "titre": "Au Cameroun, l’itinéraire de Françoise Puene, de la prison de New Bell au Sénat",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T07:05:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Jeune Afrique",
+     "lien": "https://www.jeuneafrique.com/1848178/politique/au-cameroun-litineraire-de-francoise-puene-de-la-prison-de-new-bell-au-senat/",
+     "date": "2026-12-22T07:05:00+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-78b02fddc77c"
+   ]
+  },
+  {
+   "id": "EVT-033",
+   "titre": "Bénin : quatre axes pour lutter contre les châtiments corporels à l’école",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-22T07:01:57+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Benin Web TV",
+     "lien": "https://beninwebtv.bj/benin-quatre-axes-lutte-chatiments-corporels-ecole-decembre-2026/",
+     "date": "2026-12-22T07:01:57+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-d08eea31b27a"
+   ]
+  },
+  {
+   "id": "EVT-034",
+   "titre": "Ghana : Bisa Kdei réunit Efya et Obrafour autour du highlife",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:53:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Benin Web TV",
+     "lien": "https://beninwebtv.bj/ghana-bisa-kdei-efya-obrafour-highlife-the-convention/",
+     "date": "2026-12-22T06:53:00+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-eda4b119a4c7"
+   ]
+  },
+  {
+   "id": "EVT-035",
+   "titre": "Bénin : le CES examine quatre dossiers de développement avant 2027",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-22T06:26:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Benin Web TV",
+     "lien": "https://beninwebtv.bj/benin-ces-quatre-dossiers-developpement-decembre-2026/",
+     "date": "2026-12-22T06:26:00+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-65490e631342"
+   ]
+  },
+  {
+   "id": "EVT-036",
+   "titre": "Ebola en RDC : l’essai vaccinal Tumaini s’étend à Beni",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:12:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Benin Web TV",
+     "lien": "https://beninwebtv.bj/ebola-en-rdc-lessai-vaccinal-tumaini-setend-a-beni/",
+     "date": "2026-12-22T06:12:00+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-b1b7abae7d05"
+   ]
+  },
+  {
+   "id": "EVT-037",
+   "titre": "Horoscope du mardi 22 décembre 2026 : douze petites attentions pour son voisinage",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T05:38:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Benin Web TV",
+     "lien": "https://beninwebtv.bj/horoscope-22-decembre-2026-petites-attentions-voisinage/",
+     "date": "2026-12-22T05:38:00+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-e5f1f038176f"
+   ]
+  },
+  {
+   "id": "EVT-038",
+   "titre": "Côte d’Ivoire : un cadre de financement de 1,42 milliard de dollars avec la BADEA",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T05:30:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Benin Web TV",
+     "lien": "https://beninwebtv.bj/cote-divoire-un-cadre-de-financement-de-142-milliard-de-dollars-avec-la-badea/",
+     "date": "2026-12-22T05:30:00+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-9d2b134bd774"
+   ]
+  },
+  {
+   "id": "EVT-039",
+   "titre": "Fears mount for Uvira as DR Congo rebels reportedly take Sange",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Al Jazeera Afrique",
+     "lien": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-63747c7fb7a4"
+   ]
+  },
+  {
+   "id": "EVT-040",
+   "titre": "Sommet Russie-Afrique à Moscou : le Premier ministre visite les stands de l'exposition économique aux côtés des chefs des délégations participantes",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [
+    "A_confederation",
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-20T17:51:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "الإذاعة الجزائرية |",
+     "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mblo3V0Y2d0QtNGx3dU4ybndjSFBNenBlU3hCU1hUZ2hjMXJJTW1SNFkzWkx4TW5MUzB5UlFDcEszNTFXWk9TQXRKZFl5bzhLUFBDNA?oc=5",
+     "date": "2026-12-20T17:51:00+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-82efb095d14f"
+   ]
+  },
+  {
+   "id": "EVT-041",
+   "titre": "Tarımsal girdi fiyat endeksi ekimde yıllık bazda yüzde 34,43, aylık yüzde 3,64 arttı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T07:12:48+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/ekonomi/tarimsal-girdi-fiyat-endeksi-ekimde-yillik-bazda-yuzde-34-43-aylik-yuzde-3-64-artti/4166785",
+     "date": "2026-12-22T07:12:48+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-56f552df4885"
+   ]
+  },
+  {
+   "id": "EVT-042",
+   "titre": "İsrail basını: Genelkurmay Başkanı, Netanyahu'nun İran'a saldırı hazırlığı talimatına karşı çıktı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T07:04:40+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/dunya/israil-basini-genelkurmay-baskani-netanyahunun-irana-saldiri-hazirligi-talimatina-karsi-cikti-/4166777",
+     "date": "2026-12-22T07:04:40+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-8cdfd68e641f"
+   ]
+  },
+  {
+   "id": "EVT-043",
+   "titre": "Doğu Anadolu'da soğuk hava buzlanma ve kırağıya neden oldu",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T07:10:11+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/dogu-anadoluda-soguk-hava-buzlanma-ve-kiragiya-neden-oldu/4166780",
+     "date": "2026-12-22T07:10:11+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-b4dc50d32e60"
+   ]
+  },
+  {
+   "id": "EVT-044",
+   "titre": "ABD, İngiltere vatandaşı 4 \"Palestine Action\" üyesine vize kısıtlaması getirdi",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:49:19+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/dunya/abd-ingiltere-vatandasi-4-palestine-action-uyesine-vize-kisitlamasi-getirdi/4166759",
+     "date": "2026-12-22T06:49:19+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-1d20013bf25b"
+   ]
+  },
+  {
+   "id": "EVT-045",
+   "titre": "Eisenkot, görev tesliminde Netanyahu'nun kendisini İran'a saldırı planına ilişkin bilgilendirmediğini söyledi",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:49:28+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/dunya/eisenkot-gorev-tesliminde-netanyahunun-kendisini-irana-saldiri-planina-iliskin-bilgilendirmedigini-soyledi/4166760",
+     "date": "2026-12-22T06:49:28+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-3a3c99bceaf0"
+   ]
+  },
+  {
+   "id": "EVT-046",
+   "titre": "İsrail Başbakanı Eisenkot, ABD Başkanı Trump ile görüşmek üzere Florida'ya gitti",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:49:39+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-abd-baskani-trump-ile-gorusmek-uzere-floridaya-gitti/4166761",
+     "date": "2026-12-22T06:49:39+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-af13d03f4d60"
+   ]
+  },
+  {
+   "id": "EVT-047",
+   "titre": "Borsa güne düşüşle başladı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:58:56+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4166770",
+     "date": "2026-12-22T06:58:56+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-19b473afd209"
+   ]
+  },
+  {
+   "id": "EVT-048",
+   "titre": "ABD'den ulusal güvenlik gerekçesiyle antrasit kömürü ithalatına yüzde 100 gümrük vergisi",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:39:21+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/ekonomi/abdden-ulusal-guvenlik-gerekcesiyle-antrasit-komuru-ithalatina-yuzde-100-gumruk-vergisi/4166746",
+     "date": "2026-12-22T06:39:21+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-06c0f5d29a21"
+   ]
+  },
+  {
+   "id": "EVT-049",
+   "titre": "1. Uluslararası Filistin Filmleri Festivali başladı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-21T10:02:35+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/kultur/1-uluslararasi-filistin-filmleri-festivali-basladi/4165804",
+     "date": "2026-12-21T10:02:35+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-683cb03c98c0"
+   ]
+  },
+  {
+   "id": "EVT-050",
+   "titre": "UKMTO: Irak'ın güneyindeki El-Fav kenti açıklarında bir petrol tankeri vuruldu",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:37:47+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/dunya/ukmto-irakin-guneyindeki-el-fav-kenti-aciklarinda-bir-petrol-tankeri-vuruldu-/4166744",
+     "date": "2026-12-22T06:37:47+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-f69e14c8d6da"
+   ]
+  },
+  {
+   "id": "EVT-051",
+   "titre": "İsrail'in ateşkese rağmen Gazze'ye saldırılarında 1 Filistinli hayatını kaybetti",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": "2026-12-22T06:34:47+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-saldirilarinda-1-filistinli-hayatini-kaybetti/4166741",
+     "date": "2026-12-22T06:34:47+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-360e1be048d1"
+   ]
+  },
+  {
+   "id": "EVT-052",
+   "titre": "Gençlerbirliği, Ziraat Türkiye Kupası'nda yarın Bandırmaspor'a konuk olacak",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:19:24+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/spor/genclerbirligi-ziraat-turkiye-kupasinda-yarin-bandirmaspora-konuk-olacak/4166729",
+     "date": "2026-12-22T06:19:24+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-aad321ccb502"
+   ]
+  },
+  {
+   "id": "EVT-053",
+   "titre": "Hollanda, ABD'nin MATCH Yasası'nın uygulanmasına AB ortaklarıyla karşı çıkacak",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:17:47+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/dunya/hollanda-abdnin-match-yasasinin-uygulanmasina-ab-ortaklariyla-karsi-cikacak/4166728",
+     "date": "2026-12-22T06:17:47+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-adb9560a18b4"
+   ]
+  },
+  {
+   "id": "EVT-054",
+   "titre": "AK Parti Genel Başkan Yardımcısı Yalçın: Terörü gündemden kaldırdığımızda güçlü Türkiye'yi inşa etmek mümkün olacak",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-21T10:31:58+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-yalcin-teroru-gundemden-kaldirdigimizda-guclu-turkiyeyi-insa-etmek-mumkun-olacak/4165834",
+     "date": "2026-12-21T10:31:58+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-75c993b91131"
+   ]
+  },
+  {
+   "id": "EVT-055",
+   "titre": "ABD'den Suudi Arabistan'a yaklaşık 12 milyar dolarlık uydu sistemi satışına onay",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:14:56+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/dunya/abdden-suudi-arabistana-yaklasik-12-milyar-dolarlik-uydu-sistemi-satisina-onay/4166725",
+     "date": "2026-12-22T06:14:56+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-c21a924b98cd"
+   ]
+  },
+  {
+   "id": "EVT-056",
+   "titre": "Galatasaray, Türkiye Kupası'nda yarın Muşspor'u ağırlayacak",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:14:19+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/spor/galatasaray-turkiye-kupasinda-yarin-mussporu-agirlayacak/4166724",
+     "date": "2026-12-22T06:14:19+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-1cc7cbd84005"
+   ]
+  },
+  {
+   "id": "EVT-057",
+   "titre": "\"İmamoğlu çıkar amaçlı suç örgütü\" davası mütalaasında \"örgüt yöneticileri\"ne ilişkin değerlendirmeler yer aldı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:16:53+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-yoneticilerine-iliskin-degerlendirmeler-yer-aldi/4166727",
+     "date": "2026-12-22T06:16:53+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-d0449f1dc972"
+   ]
+  },
+  {
+   "id": "EVT-058",
+   "titre": "Kişisel verileri \"panel\" sistemiyle hukuka aykırı ele geçirdiği belirlenen 20 zanlı yakalandı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:01:21+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/kisisel-verileri-panel-sistemiyle-hukuka-aykiri-ele-gecirdigi-belirlenen-20-zanli-yakalandi/4166712",
+     "date": "2026-12-22T06:01:21+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-7eb6925a9f09"
+   ]
+  },
+  {
+   "id": "EVT-059",
+   "titre": "Ankara'da \"yeni nesil suç örgütü\" soruşturmasında 24 gözaltı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:10:44+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/ankarada-yeni-nesil-suc-orgutu-sorusturmasinda-24-gozalti/4166722",
+     "date": "2026-12-22T06:10:44+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-559738b40311"
+   ]
+  },
+  {
+   "id": "EVT-060",
+   "titre": "\"İmamoğlu çıkar amaçlı suç örgütü\" soruşturmasında 26 şüpheli gözaltına alındı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:09:15+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-26-supheli-gozaltina-alindi/4166721",
+     "date": "2026-12-22T06:09:15+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-d33ebd53a01e"
+   ]
+  },
+  {
+   "id": "EVT-061",
+   "titre": "Küresel piyasalarda çip kısıtlamaları risk iştahını törpülüyor",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T06:06:22+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-cip-kisitlamalari-risk-istahini-torpuluyor/4166717",
+     "date": "2026-12-22T06:06:22+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-decec0d5dc7b"
+   ]
+  },
+  {
+   "id": "EVT-062",
+   "titre": "GÖKSUR gece dikey atış testini başarıyla tamamladı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-22T05:46:30+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/bilim-teknoloji/goksur-gece-dikey-atis-testini-basariyla-tamamladi/4166706",
+     "date": "2026-12-22T05:46:30+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-1de63d4b3abd"
+   ]
+  },
+  {
+   "id": "EVT-063",
+   "titre": "\"Alihan Kuriş çıkar amaçlı suç örgütü\" soruşturmasında 38 şüpheli hakkında gözaltı kararı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-22T05:36:58+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasinda-38-supheli-hakkinda-gozalti-karari/4166699",
+     "date": "2026-12-22T05:36:58+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-b4d38a4b7d74"
+   ]
+  },
+  {
+   "id": "EVT-064",
+   "titre": "L'Europe attendue en hausse dans le sillage de Wall Street",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ABC Bourse (cours de l'or)",
+     "lien": "https://www.abcbourse.com/marches/l-europe-attendue-en-hausse-dans-le-sillage-de-wall-street_708006",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-c2219cac24f5"
+   ]
+  },
+  {
+   "id": "EVT-065",
+   "titre": "India's NaBFID to raise $300 million from BRICS-backed bank as foreign funding touches new high",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-21T08:52:33+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "TradingView",
+     "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbGVRTnYzX3VhR05oVWVZMDVMZDI5Nmswb3BralpwT2VibGxmZWpxNmN1WUQ1SUdyZHowdEU2LWp1clhxRGRQV2lPcUZaYmN3WkNFWkxHcjNHbnN1ZmdVNDZsWE5KRXc1UkZHZ2M5dlc2R1BQenJtbVZhSnBMdEhXLU9hRnpPemV1TTR2cnpxVTlaUGtSRkR2bk51MHFUcFRaRUd2VzcyQzdqQTUtby1FWHE2cmVrd0lwQXNpalhnR1NReEo0MHZ5cllhYTNjOWlGSjF6NGxfTFR3VU5CZ1k2WjFBNlhtWUs0RGVKcjh1WTVSQXFRRXc?oc=5",
+     "date": "2026-12-21T08:52:33+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-c881b8d82ce4"
+   ]
+  }
+ ],
+ "publications": [
+  {
+   "id": "2026-12-22-RADAR-REVUE",
+   "type": "revue_de_presse",
+   "origine": "radar",
+   "canaux": [
+    "telegram_chaine"
+   ],
+   "titre": "Revue de presse du Radar",
+   "texte": "📡 COSES VEILLE — Revue de presse du mardi 22 décembre 2026\nÉdition automatique du Radar : titres, extraits et liens des sources, sans commentaire.\n\nVoici les titres du jour dans l'espace AES, en Kama (Afrique) et dans le monde.\n\n🔴 BURKINA FASO\n• Lutte contre la prostitution : des maisons closes démantelées à Zongo\n  Le ministère de la Sécurité a conduit une opération de démantèlement de maisons closes dans le quartier Zongo, à Ouagadougou. Plus d’une centaine de maisonnettes servant à une prostitution organisée ont été détruites,…\n  Sidwaya — https://www.sidwaya.info/2026/12/22/lutte-contre-la-prostitution-des-maisons-closes-demantelees-a-zongo/\n• Bulletin Officiel de la Cote de la BRVM du 21 décembre 2026\n  Le Bulletin Officiel de la Cote de la BRVM du 21 décembre 2026 et les documents y rattachés sont mis à votre disposition par le lien de téléchargement ci-après : https://bfin.brvm.org/boc/boc_jour.aspx. Documents…\n  L'Économiste du Faso — https://leconomistedufaso.com/2026/12/22/bulletin-officiel-de-la-cote-de-la-brvm-du-21-decembre-2026/\n\n🟢 MALI\n• Droits humains : le Forum Tabalen examine l’application des réformes\n  © Internet La Constitution de 2023 et les nouveaux Code pénal et Code de procédure pénale promulgués en 2024 ont renforcé la protection juridique des droits humains au Mali. Réunis les 21 et 22 décembre à Bamako, les…\n  Journal du Mali — https://journaldumali.com/droits-humains-le-forum-tabalen-examine-lapplication-des-reformes/\n• Mali-Mètre Genre : des priorités communes mais des perceptions différentes\n  © Internet Dans une édition spéciale de Mali-Mètre publiée en août 2026, la Friedrich-Ebert-Stiftung (FES) analyse les perceptions des Maliennes et des Maliens sur la situation du pays. L’enquête fait ressortir de…\n  Journal du Mali — https://journaldumali.com/mali-metre-genre-des-priorites-communes-mais-des-perceptions-differentes/\n• Grande Muraille Verte : le 5e sommet des chefs d’État fixé à Bamako d’ici décembre 2027\n  Mali Actu — https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUURGUE5uVHpmRDZvb0xRbDl1eTB2MWJQeHR4Z2dJUVNTdmlOOXdZYUJ1VDZkdjM5Q0hiaHhDcWlOWnFpVWdGci1vdzJRTEwxak5SMXVMYnI1eUFpaUpPYm1lM3Vjc2tjaF95cGNONmxmSXFUM0RiRkpoQ184dy1IRS1HM29XaXlrOVR6dVBXNjNaMnJhYWxKQmVBNEplaU1naHJ1cHdtX0vSAbABQVVfeXFMTUpKVzBJNnhlM05McTYtbV9MSFFaYkxFNmtuV3FwS1FLOTZnQ1BfRTEyM05IV3owRjh4eXp5SzN6bG9sUmYzNDk4NWZWc0RsalZkay15YU1yN1RGby1TVzFWY2dncmNzdnZaUTdIRVd5eWMtbktTRmFjUE8zV3hBbXpPN2I2UU01VFhuaEVMZS14Q2lIc1BiQVNtU192NW5MdkZiaV9oVm1VcmNfUHJlZUM?oc=5\n\n🟠 NIGER\n• UNICEF Niger Humanitarian Situation Report No. 3, 30 September 2026\n  Country: Niger Source: UN Children's Fund Please refer to the attached file. Highlights In July and August 2026, 87,822 children under five were admitted for severe acute malnutrition treatment, including 14,079 (16…\n  ReliefWeb (OCHA) — https://reliefweb.int/report/niger/unicef-niger-humanitarian-situation-report-no-3-30-september-2026\n\n🌍 KAMA\n• 22 décembre 1987 : accord entre la ZANU et la ZAPU au Zimbabwe\n  APA News — https://fr.apanews.net/news/22-decembre-1987-accord-entre-la-zanu-et-la-zapu-au-zimbabwe/\n• Bénin et Togo : les Cours constitutionnelles veulent relancer leur coopération\n  Les présidents des deux juridictions ont échangé lundi à Cotonou sur les modalités d’un rapprochement prévu par un accord conclu en 2009.\n  Benin Web TV — https://beninwebtv.bj/benin-togo-cours-constitutionnelles-relance-cooperation-2009/\n• Côte d’Ivoire-AIP / Jeux de hasard : l’autorité de régulation propose une collaboration renforcée avec les magistrats dans la lutte contre les activités illicites\n  Abidjan, 22 déc 2026 (AIP)- L’Autorité de régulation des jeux de hasard (ARJH) a proposé, lundi 21 décembre 2026, à Grand-Bassam, le renforcement de la collaboration avec l’institution judiciaire dans la lutte contre…\n  Agence ivoirienne de presse (AIP) — https://www.aip.ci/cote-divoire-aip-jeux-de-hasard-lautorite-de-regulation-propose-une-collaboration-renforcee-avec-les-magistrats-dans-la-lutte-contre-les-activites-illicites/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-jeux-de-hasard-lautorite-de-regulation-propose-une-collaboration-renforcee-avec-les-magistrats-dans-la-lutte-contre-les-activites-illicites\n• Côte d’Ivoire-AIP / Aka Aouélé mobilise plus 10 000 personnes autour du vivre-ensemble dans le Sud-Comoé\n  Abidjan, 22 déc 2026 (AIP)- Plus de 10 000 personnes ont répondu samedi 19 décembre 2026, à Aboisso, à l’appel du président du conseil régional du Sud-Comoé, Dr Eugène Aka Aouélé ; lors de la journée de la cohésion…\n  Agence ivoirienne de presse (AIP) — https://www.aip.ci/cote-divoire-aip-aka-aouele-mobilise-plus-10-000-personnes-autour-du-vivre-ensemble-dans-le-sud-comoe/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-aka-aouele-mobilise-plus-10-000-personnes-autour-du-vivre-ensemble-dans-le-sud-comoe\n\n🌐 MONDE\n• Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026\n  Country: Syrian Arab Republic Sources: Government of the Syrian Arab Republic, UN Children's Fund, World Health Organization Please refer to the attached file. SITUATION OVERVIEW Since Situation Report No. 4 for the…\n  ReliefWeb (OCHA) — https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026\n• Yemen: NGOs call for urgent action to protect civilians as casualties reach highest levels in 9 years [EN/AR]\n  Country: Yemen Sources: Action for Humanity, Adventist Development and Relief Agency International, CARE, Danish Refugee Council, Dorcas, Geneva Call, Helpcode Italia Onlus, Humanity & Inclusion, International Rescue…\n  ReliefWeb (OCHA) — https://reliefweb.int/report/yemen/yemen-ngos-call-urgent-action-protect-civilians-casualties-reach-highest-levels-9-years-enar\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  },
+  {
+   "id": "2026-12-22-RADAR-INVITES",
+   "type": "message_invites",
+   "origine": "radar",
+   "canaux": [
+    "whatsapp",
+    "facebook"
+   ],
+   "titre": "À la une (invités)",
+   "texte": "📡 COSES VEILLE — 22 décembre 2026\n\nÀ la une aujourd'hui dans l'espace AES et en Kama (Afrique) :\n\n🟢 Lutte contre la prostitution : des maisons closes démantelées à Zongo\n🟢 UNICEF Niger Humanitarian Situation Report No. 3, 30 September 2026\n🟢 Bulletin Officiel de la Cote de la BRVM du 21 décembre 2026\n\nTous les titres et les liens des sources sur notre chaîne Telegram : lien ci-dessous 👇\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  }
+ ],
+ "signaux": [
+  {
+   "source_id": "C10",
+   "source_nom": "Jeune Afrique",
+   "titre": "Coris, Dangote, Managem… De Casablanca à Abidjan, quelles valeurs ont marqué les Bourses africaines en 2026 ?",
+   "lien": "https://www.jeuneafrique.com/1871680/economie-entreprises/coris-dangote-managem-de-casablanca-a-abidjan-quelles-valeurs-ont-marque-les-bourses-africaines-en-2026/",
+   "date_publication": "2026-12-22T08:00:00+00:00",
+   "extrait": "L’année boursière africaine s’achève sur des performances très disparates. Abidjan et Lagos surperforment quand Casablanca et Johannesburg s’essoufflent : décryptage des dynamiques à l’œuvre sur cinq places clés.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-f26b59a51591",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Kayes : une infrastructure de 920 millions de FCFA pour rapprocher la justice des citoyens",
+   "lien": "https://maliactu.net/kayes-une-infrastructure-de-920-millions-de-fcfa-pour-rapprocher-la-justice-des-citoyens/",
+   "date_publication": "2026-12-22T07:10:09+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Kayes : une infrastructure de 920 millions de FCFA pour rapprocher la justice des citoyens L’amélioration de l’accès à la justice franchit une nouvelle étape dans l’ouest du Mali. La construction de la…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-05d4f78921f4",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C10",
+   "source_nom": "Jeune Afrique",
+   "titre": "Au Cameroun, l’itinéraire de Françoise Puene, de la prison de New Bell au Sénat",
+   "lien": "https://www.jeuneafrique.com/1848178/politique/au-cameroun-litineraire-de-francoise-puene-de-la-prison-de-new-bell-au-senat/",
+   "date_publication": "2026-12-22T07:05:00+00:00",
+   "extrait": "Sénatrice de l’Ouest depuis 2023, Françoise Puene doit son siège à un coup de force. Cette ancienne infirmière devenue femme d’affaires revendique un rôle de rassembleuse au service du pouvoir. Rencontre.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-78b02fddc77c",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "UNICEF Niger Humanitarian Situation Report No. 3, 30 September 2026",
+   "lien": "https://reliefweb.int/report/niger/unicef-niger-humanitarian-situation-report-no-3-30-september-2026",
+   "date_publication": "2026-12-22T07:04:53+00:00",
+   "extrait": "Country: Niger Source: UN Children's Fund Please refer to the attached file. Highlights In July and August 2026, 87,822 children under five were admitted for severe acute malnutrition treatment, including 14,079 (16 per cent) with medical complications. Inpatient admissions were 9.7 per cent…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-c521d3c1f7eb",
+   "pays": [
+    "NE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A08",
+   "source_nom": "Sidwaya",
+   "titre": "Lutte contre la prostitution : des maisons closes démantelées à Zongo",
+   "lien": "https://www.sidwaya.info/2026/12/22/lutte-contre-la-prostitution-des-maisons-closes-demantelees-a-zongo/",
+   "date_publication": "2026-12-22T07:03:41+00:00",
+   "extrait": "Le ministère de la Sécurité a conduit une opération de démantèlement de maisons closes dans le quartier Zongo, à Ouagadougou. Plus d’une centaine de maisonnettes servant à une prostitution organisée ont été détruites, mettant ainsi fin à une activité qui suscitait de vives préoccupations au sein…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-91599b6a9f0a",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Mali : le trafic de faux médicaments, une menace silencieuse pour la santé publique",
+   "lien": "https://maliactu.net/mali-le-trafic-de-faux-medicaments-une-menace-silencieuse-pour-la-sante-publique/",
+   "date_publication": "2026-12-22T07:02:08+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Mali : le trafic de faux médicaments, une menace silencieuse pour la santé publique Derrière les médicaments vendus dans les circuits informels se cache un véritable risque sanitaire. À Bamako, la saisie de…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-037692f75013",
+   "pays": [
+    "ML"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C11",
+   "source_nom": "Benin Web TV",
+   "titre": "Bénin : quatre axes pour lutter contre les châtiments corporels à l’école",
+   "lien": "https://beninwebtv.bj/benin-quatre-axes-lutte-chatiments-corporels-ecole-decembre-2026/",
+   "date_publication": "2026-12-22T07:01:57+00:00",
+   "extrait": "À l’occasion de la Journée de l’enfant béninois, le ministère de l’Enseignement primaire a présenté un dispositif associant formation des éducateurs et accompagnement des personnels.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-d08eea31b27a",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C11",
+   "source_nom": "Benin Web TV",
+   "titre": "Ghana : Bisa Kdei réunit Efya et Obrafour autour du highlife",
+   "lien": "https://beninwebtv.bj/ghana-bisa-kdei-efya-obrafour-highlife-the-convention/",
+   "date_publication": "2026-12-22T06:53:00+00:00",
+   "extrait": "La première édition de The Convention a donné lieu à des appels à préserver l’identité musicale ghanéenne et à renouer avec le public pour le duo Gallaxy.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-eda4b119a4c7",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R07",
+   "source_nom": "3News",
+   "titre": "AES ministers set third-year plan for Wednesday's Ouagadougou summit",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Rdm1xYkdjNGhPc0xMbDJoT2xtV1VSV0VWZHR3NGIwR3c5WXdYNHNyVFN0cmQwWXhtb0M4cUp6Ri00UkxDbnNIX1pSWjlOTXB4dHJ5VzlnRjc5Rm80djIyanFQdFdycm9DWnUtaVFkYUhDNDB0NGVn?oc=5",
+   "date_publication": "2026-12-22T06:51:27+00:00",
+   "extrait": "AES ministers set third-year plan for Wednesday's Ouagadougou summit 3News",
+   "langue": "en",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-8a7ba55c3c4a",
+   "pays": [
+    "AES",
+    "BF"
+   ],
+   "themes": [
+    "A_confederation"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "AES : Les ministres préparent l’An III à Ouagadougou",
+   "lien": "https://maliactu.net/aes-les-ministres-preparent-lan-iii-a-ouagadougou/",
+   "date_publication": "2026-12-22T06:49:58+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu AES : Les ministres préparent l’An III à Ouagadougou Les trois pays de l’Alliance du Sahel poursuivent la consolidation de leur architecture institutionnelle commune avant le prochain rendez-vous…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-d213ef79f0ca",
+   "pays": [
+    "AES",
+    "BF",
+    "ML"
+   ],
+   "themes": [
+    "A_confederation"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Mali / OMVS : Abdoulaye Maïga à Conakry",
+   "lien": "https://maliactu.net/mali-omvs-abdoulaye-maiga-a-conakry/",
+   "date_publication": "2026-12-22T06:43:21+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Mali / OMVS : Abdoulaye Maïga à Conakry La coopération sous-régionale autour des ressources hydriques partagées réunit les dirigeants du bassin du fleuve Sénégal en Guinée. Le Premier ministre malien, le…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-33ce0a6ed92c",
+   "pays": [
+    "ML",
+    "KAMA"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C11",
+   "source_nom": "Benin Web TV",
+   "titre": "Bénin et Togo : les Cours constitutionnelles veulent relancer leur coopération",
+   "lien": "https://beninwebtv.bj/benin-togo-cours-constitutionnelles-relance-cooperation-2009/",
+   "date_publication": "2026-12-22T06:42:00+00:00",
+   "extrait": "Les présidents des deux juridictions ont échangé lundi à Cotonou sur les modalités d’un rapprochement prévu par un accord conclu en 2009.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-22617a00b0f3",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "mots_forts": [
+    "accord"
+   ]
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "États-Unis / Afrique du Sud : Les défis de l’accueil des Afrikaners",
+   "lien": "https://maliactu.net/etats-unis-afrique-du-sud-les-defis-de-laccueil-des-afrikaners/",
+   "date_publication": "2026-12-22T06:34:57+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu États-Unis / Afrique du Sud : Les défis de l’accueil des Afrikaners La réorientation du programme américain de réinstallation des réfugiés suscite des réalités contrastées sur le terrain et de vives…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-79079148a110",
+   "pays": [
+    "ML",
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "İsrail'in ateşkese rağmen Gazze'ye saldırılarında 1 Filistinli hayatını kaybetti",
+   "lien": "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-saldirilarinda-1-filistinli-hayatini-kaybetti/4166741",
+   "date_publication": "2026-12-22T06:34:47+00:00",
+   "extrait": "İsrail ordusunun ateşkese rağmen Gazze Şeridi'nin çeşitli bölgelerine düzenlediği saldırılarda 1 kişi yaşamını yitirdi, çok sayıda kişi yaralandı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-360e1be048d1",
+   "pays": [],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C11",
+   "source_nom": "Benin Web TV",
+   "titre": "Bénin : le CES examine quatre dossiers de développement avant 2027",
+   "lien": "https://beninwebtv.bj/benin-ces-quatre-dossiers-developpement-decembre-2026/",
+   "date_publication": "2026-12-22T06:26:00+00:00",
+   "extrait": "Les travaux ouverts lundi portent aussi sur le choix des futurs sujets d’étude du Conseil économique et social et sur le suivi de ses activités dans les départements.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-65490e631342",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Soudan : 35 mineurs tués dans l’effondrement d’un puits à Kassala",
+   "lien": "https://maliactu.net/soudan-35-mineurs-tues-dans-leffondrement-dun-puits-a-kassala/",
+   "date_publication": "2026-12-22T06:23:50+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Soudan : 35 mineurs tués dans l’effondrement d’un puits à Kassala Un nouvel accident minier meurtrier met en lumière la précarité persistante de l’orpaillage artisanal dans l’est du Soudan. Au moins 35…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-d165e0bc7495",
+   "pays": [
+    "ML",
+    "KAMA"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D08",
+   "source_nom": "RFI Afrique",
+   "titre": "Côte d'Ivoire: avec l'annulation de l'élection de Tidjane Thiam, le PDCI «traverse une zone de turbulences»",
+   "lien": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261222-c%C3%B4te-d-ivoire-avec-l-annulation-de-l-%C3%A9lection-de-tidjane-thiam-le-pdci-traverse-une-zone-de-turbulences",
+   "date_publication": "2026-12-22T06:19:50+00:00",
+   "extrait": "En Côte d’Ivoire, le PDCI apporte son soutien total à Tidjane Thiam. Le 17 décembre, la justice ivoirienne, qui a pointé un problème de nationalité et un défaut d'ancienneté d'au moins 10 ans au sein du bureau politique, a annulé son élection à la tête du parti. La justice a demandé la nomination…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-fceb47d3a656",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": [
+    "nomination"
+   ]
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Gençlerbirliği, Ziraat Türkiye Kupası'nda yarın Bandırmaspor'a konuk olacak",
+   "lien": "https://www.aa.com.tr/tr/spor/genclerbirligi-ziraat-turkiye-kupasinda-yarin-bandirmaspora-konuk-olacak/4166729",
+   "date_publication": "2026-12-22T06:19:24+00:00",
+   "extrait": "Gençlerbirliği, Ziraat Türkiye Kupası 5. eleme turunda yarın deplasmanda Bandırmaspor ile karşılaşacak.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-aad321ccb502",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "oPt: On the Sidelines of Doha Forum 2026: Qatar Charity and International Medical Corps Sign Agreements to Strengthen Healthcare and Humanitarian Cooperation [EN/AR]",
+   "lien": "https://reliefweb.int/report/occupied-palestinian-territory/sidelines-doha-forum-2026-qatar-charity-and-international-medical-corps-sign-agreements-strengthen-healthcare-and-humanitarian-cooperation-enar",
+   "date_publication": "2026-12-22T06:16:36+00:00",
+   "extrait": "Country: occupied Palestinian territory Source: Qatar Charity Please refer to the attached files. Qatar Charity (QC) signed several agreements with International Medical Corps (IMC) on the sidelines of Doha Forum to help sustain access to healthcare in the Gaza Strip and broaden humanitarian…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-5a38c0d75435",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Galatasaray, Türkiye Kupası'nda yarın Muşspor'u ağırlayacak",
+   "lien": "https://www.aa.com.tr/tr/spor/galatasaray-turkiye-kupasinda-yarin-mussporu-agirlayacak/4166724",
+   "date_publication": "2026-12-22T06:14:19+00:00",
+   "extrait": "Galatasaray, Ziraat Türkiye Kupası'nın 5. eleme turunda yarın Nesine 2. Lig ekibi Muşspor'u konuk edecek.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-1cc7cbd84005",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C11",
+   "source_nom": "Benin Web TV",
+   "titre": "Ebola en RDC : l’essai vaccinal Tumaini s’étend à Beni",
+   "lien": "https://beninwebtv.bj/ebola-en-rdc-lessai-vaccinal-tumaini-setend-a-beni/",
+   "date_publication": "2026-12-22T06:12:00+00:00",
+   "extrait": "Le dispositif de recherche gagne le Nord-Kivu, où la maladie continue de se propager. Aucun vaccin spécifique contre Bundibugyo n’est encore homologué.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-b1b7abae7d05",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Ankara'da \"yeni nesil suç örgütü\" soruşturmasında 24 gözaltı",
+   "lien": "https://www.aa.com.tr/tr/gundem/ankarada-yeni-nesil-suc-orgutu-sorusturmasinda-24-gozalti/4166722",
+   "date_publication": "2026-12-22T06:10:44+00:00",
+   "extrait": "Ankara Cumhuriyet Başsavcılığınca \"yeni nesil suç örgütlerine\" yönelik yürütülen soruşturmada haklarında gözaltı kararı verilen 28 şüpheliden 24'ü yakalandı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-559738b40311",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C14",
+   "source_nom": "Agence ivoirienne de presse (AIP)",
+   "titre": "Côte d’Ivoire-AIP / Jeux de hasard : l’autorité de régulation propose une collaboration renforcée avec les magistrats dans la lutte contre les activités illicites",
+   "lien": "https://www.aip.ci/cote-divoire-aip-jeux-de-hasard-lautorite-de-regulation-propose-une-collaboration-renforcee-avec-les-magistrats-dans-la-lutte-contre-les-activites-illicites/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-jeux-de-hasard-lautorite-de-regulation-propose-une-collaboration-renforcee-avec-les-magistrats-dans-la-lutte-contre-les-activites-illicites",
+   "date_publication": "2026-12-22T06:10:00+00:00",
+   "extrait": "Abidjan, 22 déc 2026 (AIP)- L’Autorité de régulation des jeux de hasard (ARJH) a proposé, lundi 21 décembre 2026, à Grand-Bassam, le renforcement de la collaboration avec l’institution judiciaire dans la lutte contre les activités illicites liées aux jeux de hasard, lors d’un atelier de…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-03953dfbe1b5",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C14",
+   "source_nom": "Agence ivoirienne de presse (AIP)",
+   "titre": "Côte d’Ivoire-AIP / Aka Aouélé mobilise plus 10 000 personnes autour du vivre-ensemble dans le Sud-Comoé",
+   "lien": "https://www.aip.ci/cote-divoire-aip-aka-aouele-mobilise-plus-10-000-personnes-autour-du-vivre-ensemble-dans-le-sud-comoe/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-aka-aouele-mobilise-plus-10-000-personnes-autour-du-vivre-ensemble-dans-le-sud-comoe",
+   "date_publication": "2026-12-22T06:07:42+00:00",
+   "extrait": "Abidjan, 22 déc 2026 (AIP)- Plus de 10 000 personnes ont répondu samedi 19 décembre 2026, à Aboisso, à l’appel du président du conseil régional du Sud-Comoé, Dr Eugène Aka Aouélé ; lors de la journée de la cohésion sociale organisé à la place Alexis Elleingand Etché, en présence du Vice-Premier…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-a9fe133fd39f",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B09",
+   "source_nom": "Journal du Mali",
+   "titre": "Droits humains : le Forum Tabalen examine l’application des réformes",
+   "lien": "https://journaldumali.com/droits-humains-le-forum-tabalen-examine-lapplication-des-reformes/",
+   "date_publication": "2026-12-22T05:45:46+00:00",
+   "extrait": "© Internet La Constitution de 2023 et les nouveaux Code pénal et Code de procédure pénale promulgués en 2024 ont renforcé la protection juridique des droits humains au Mali. Réunis les 21 et 22 décembre à Bamako, les participants au troisième Forum citoyen Tabalen examinent les conditions de leur…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-f6fa22d80776",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B09",
+   "source_nom": "Journal du Mali",
+   "titre": "Mali-Mètre Genre : des priorités communes mais des perceptions différentes",
+   "lien": "https://journaldumali.com/mali-metre-genre-des-priorites-communes-mais-des-perceptions-differentes/",
+   "date_publication": "2026-12-22T05:44:40+00:00",
+   "extrait": "© Internet Dans une édition spéciale de Mali-Mètre publiée en août 2026, la Friedrich-Ebert-Stiftung (FES) analyse les perceptions des Maliennes et des Maliens sur la situation du pays. L’enquête fait ressortir de larges convergences, mais aussi des différences dans les priorités exprimées par les…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-fcc21b3f7a7d",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "\"Alihan Kuriş çıkar amaçlı suç örgütü\" soruşturmasında 38 şüpheli hakkında gözaltı kararı",
+   "lien": "https://www.aa.com.tr/tr/gundem/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasinda-38-supheli-hakkinda-gozalti-karari/4166699",
+   "date_publication": "2026-12-22T05:36:58+00:00",
+   "extrait": "Ankara Cumhuriyet Başsavcılığınca yürütülen \"Alihan Kuriş çıkar amaçlı suç örgütü\" soruşturması kapsamında 38 şüpheli hakkında gözaltı kararı verildi.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-b4d38a4b7d74",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "DR Congo: Ebola in DRC: Health promotion efforts hampered by shortcomings in the international response",
+   "lien": "https://reliefweb.int/report/democratic-republic-congo/ebola-drc-health-promotion-efforts-hampered-shortcomings-international-response",
+   "date_publication": "2026-12-22T05:34:58+00:00",
+   "extrait": "Country: Democratic Republic of the Congo Source: Médecins Sans Frontières Butembo, December 2026. A city of two million people in North Kivu, many people with Ebola die at home without ever reaching a specialised treatment facility. Rumours about the disease are widespread, with some claiming…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-f2a7cfc5e929",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "oPt: Humanitarian Action for Children 2027 - State of Palestine: Gaza Strip and West Bank",
+   "lien": "https://reliefweb.int/report/occupied-palestinian-territory/humanitarian-action-children-2027-state-palestine-gaza-strip-and-west-bank",
+   "date_publication": "2026-12-22T05:26:50+00:00",
+   "extrait": "Country: occupied Palestinian territory Source: UN Children's Fund Please refer to the attached file. Appeal highlights In the State of Palestine, 3.6 million people, including 1.6 million children, require humanitarian assistance. Persistent violence, displacement, economic hardship and…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-c6def93ccaa9",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Humanitarian Action for Children 2027 - Ukraine",
+   "lien": "https://reliefweb.int/report/ukraine/humanitarian-action-children-2027-ukraine",
+   "date_publication": "2026-12-22T05:24:54+00:00",
+   "extrait": "Country: Ukraine Source: UN Children's Fund Please refer to the attached file. Appeal highlights The escalation and evolution of warfare in Ukraine is devastating the lives of children and young people each day. UNICEF continues to call for an end to attacks that kill and injure children and for…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-d62620c16fed",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R06",
+   "source_nom": "Africa Intelligence",
+   "titre": "L'Événement Algérie, Niger La brouille entre Niamey et le géant chinois CNPC embarrasse Alger",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZkdlWHppOXk1V253LVc4M0x3aW1vRXNGQ1VZWjc4RXYzZWRKdkZ6U05jM2RXTVVoUy15cEpna0U5clNOSXluR2UwbkY0VW9wcWlEeTNncENVVi1yVTZiOE9FcHVoVFBNVjJFa0JVMG5FVU85T0sxOUV1MzltdUN2Y2VCTHhmQXUwRWhJaEtDcEhXc3l0Nms4aV9vVVJtNjhVaFd1RVZyZ0NkeHJwWDUxT2xocmViQnJtcXFvdUpTWGREdmU1TEdLaXc2RHpnN1VvTDZQMHhB?oc=5",
+   "date_publication": "2026-12-22T04:40:00+00:00",
+   "extrait": "L'Événement Algérie, Niger La brouille entre Niamey et le géant chinois CNPC embarrasse Alger Africa Intelligence",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-578872411abc",
+   "pays": [
+    "NE",
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "Capmad",
+   "titre": "La BAD approuve 107,2 M$ pour sécuriser les engrais des producteurs burkinabè en 2027",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcC1USjgxMG1ZZktCeUgtdlN6dlR3RFQwNExwUXY1bW9pOHNvaGlERmFvaG5EbkFWcEotZVR2TWZHVTN2T1puNTFzWEpCTFZROWlkV0owUGt0M25qZGdSUHBoZXVoV2lKUFVaM3BkX081X0d3ejJkZDJMc0hqU1hKVW1odFc4cV9mZ2JUZGlKQmIwY3ozS01jZTNfWTNMR0ZIQjdIOFhobGV3QllLeXVlNkl1UDY?oc=5",
+   "date_publication": "2026-12-21T22:01:00+00:00",
+   "extrait": "La BAD approuve 107,2 M$ pour sécuriser les engrais des producteurs burkinabè en 2027 Capmad",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-b83efa520e5d",
+   "pays": [
+    "BF",
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R10",
+   "source_nom": "Mali Actu",
+   "titre": "Grande Muraille Verte : le 5e sommet des chefs d’État fixé à Bamako d’ici décembre 2027",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUURGUE5uVHpmRDZvb0xRbDl1eTB2MWJQeHR4Z2dJUVNTdmlOOXdZYUJ1VDZkdjM5Q0hiaHhDcWlOWnFpVWdGci1vdzJRTEwxak5SMXVMYnI1eUFpaUpPYm1lM3Vjc2tjaF95cGNONmxmSXFUM0RiRkpoQ184dy1IRS1HM29XaXlrOVR6dVBXNjNaMnJhYWxKQmVBNEplaU1naHJ1cHdtX0vSAbABQVVfeXFMTUpKVzBJNnhlM05McTYtbV9MSFFaYkxFNmtuV3FwS1FLOTZnQ1BfRTEyM05IV3owRjh4eXp5SzN6bG9sUmYzNDk4NWZWc0RsalZkay15YU1yN1RGby1TVzFWY2dncmNzdnZaUTdIRVd5eWMtbktTRmFjUE8zV3hBbXpPN2I2UU01VFhuaEVMZS14Q2lIc1BiQVNtU192NW5MdkZiaV9oVm1VcmNfUHJlZUM?oc=5",
+   "date_publication": "2026-12-21T16:22:51+00:00",
+   "extrait": "Grande Muraille Verte : le 5e sommet des chefs d’État fixé à Bamako d’ici décembre 2027 Mali Actu",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "NE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-5e7d17045043",
+   "pays": [
+    "ML"
+   ],
+   "themes": [
+    "A_confederation"
+   ],
+   "mots_forts": [
+    "sommet"
+   ]
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "AGI",
+   "titre": "Burkina Faso: la Coopération italienne finance un projet lancé pour valoriser les cultures locales",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNEMwTDRDalA3dVNsWFE3R3lQeDlSVXFHUm9Vc0VMcDZuSzNEWnpPazB4dTlCeXVYV3FPZGtNSkRDRFMzWVdNbVJEaS02S2JUME91c0tMR3c5cTRkZUtXU1dCQklybktzTGZMSFZYUFF1Yl9WTXlXSGdITktSLTRWRnMxN2pSUjRNVFlwbFBn?oc=5",
+   "date_publication": "2026-12-21T13:40:02+00:00",
+   "extrait": "Burkina Faso: la Coopération italienne finance un projet lancé pour valoriser les cultures locales AGI",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-590ba4f586a2",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "AK Parti Genel Başkan Yardımcısı Yalçın: Terörü gündemden kaldırdığımızda güçlü Türkiye'yi inşa etmek mümkün olacak",
+   "lien": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-yalcin-teroru-gundemden-kaldirdigimizda-guclu-turkiyeyi-insa-etmek-mumkun-olacak/4165834",
+   "date_publication": "2026-12-21T10:31:58+00:00",
+   "extrait": "AK Parti Genel Başkan Yardımcısı Hasan Basri Yalçın, Terörsüz Türkiye sürecine ilişkin, \"İnşallah terör meselesini bu ülkenin gündeminden bütünüyle kaldırdığımızda çok daha güçlü, çok daha müreffeh bir Türkiye'yi inşa etmek mümkün olacak.\" dedi.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-75c993b91131",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "1. Uluslararası Filistin Filmleri Festivali başladı",
+   "lien": "https://www.aa.com.tr/tr/kultur/1-uluslararasi-filistin-filmleri-festivali-basladi/4165804",
+   "date_publication": "2026-12-21T10:02:35+00:00",
+   "extrait": "Türkiye'de tamamı Filistin konulu filmlerden oluşan ilk kısa film festivali olma özelliğini taşıyan \"1. Uluslararası Filistin Filmleri Festivali\" başladı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-683cb03c98c0",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R17",
+   "source_nom": "TradingView",
+   "titre": "India's NaBFID to raise $300 million from BRICS-backed bank as foreign funding touches new high",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbGVRTnYzX3VhR05oVWVZMDVMZDI5Nmswb3BralpwT2VibGxmZWpxNmN1WUQ1SUdyZHowdEU2LWp1clhxRGRQV2lPcUZaYmN3WkNFWkxHcjNHbnN1ZmdVNDZsWE5KRXc1UkZHZ2M5dlc2R1BQenJtbVZhSnBMdEhXLU9hRnpPemV1TTR2cnpxVTlaUGtSRkR2bk51MHFUcFRaRUd2VzcyQzdqQTUtby1FWHE2cmVrd0lwQXNpalhnR1NReEo0MHZ5cllhYTNjOWlGSjF6NGxfTFR3VU5CZ1k2WjFBNlhtWUs0RGVKcjh1WTVSQXFRRXc?oc=5",
+   "date_publication": "2026-12-21T08:52:33+00:00",
+   "extrait": "India's NaBFID to raise $300 million from BRICS-backed bank as foreign funding touches new high TradingView",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-c881b8d82ce4",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R15",
+   "source_nom": "الإذاعة الجزائرية |",
+   "titre": "Sommet Russie-Afrique à Moscou : le Premier ministre visite les stands de l'exposition économique aux côtés des chefs des délégations participantes",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mblo3V0Y2d0QtNGx3dU4ybndjSFBNenBlU3hCU1hUZ2hjMXJJTW1SNFkzWkx4TW5MUzB5UlFDcEszNTFXWk9TQXRKZFl5bzhLUFBDNA?oc=5",
+   "date_publication": "2026-12-20T17:51:00+00:00",
+   "extrait": "Sommet Russie-Afrique à Moscou : le Premier ministre visite les stands de l'exposition économique aux côtés des chefs des délégations participantes الإذاعة الجزائرية |",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-82efb095d14f",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [
+    "A_confederation",
+    "D_economie"
+   ],
+   "mots_forts": [
+    "sommet"
+   ]
+  },
+  {
+   "source_id": "B08",
+   "source_nom": "Maliweb",
+   "titre": "ONU : le Conseil de sécurité propose Catherine Pollard comme secrétaire générale par intérim",
+   "lien": "https://www.maliweb.net/nations-unies/onu-le-conseil-de-securite-propose-catherine-pollard-comme-secretaire-3123017.html",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "page",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-f6a74245c5ea",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite",
+    "C_diplomatie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C06",
+   "source_nom": "APA News",
+   "titre": "22 décembre 1987 : accord entre la ZANU et la ZAPU au Zimbabwe",
+   "lien": "https://fr.apanews.net/news/22-decembre-1987-accord-entre-la-zanu-et-la-zapu-au-zimbabwe/",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "page",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-46663643810d",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "mots_forts": [
+    "accord"
+   ]
+  },
+  {
+   "source_id": "D06",
+   "source_nom": "Al Jazeera Afrique",
+   "titre": "Fears mount for Uvira as DR Congo rebels reportedly take Sange",
+   "lien": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "en",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-63747c7fb7a4",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Tarımsal girdi fiyat endeksi ekimde yıllık bazda yüzde 34,43, aylık yüzde 3,64 arttı",
+   "lien": "https://www.aa.com.tr/tr/ekonomi/tarimsal-girdi-fiyat-endeksi-ekimde-yillik-bazda-yuzde-34-43-aylik-yuzde-3-64-artti/4166785",
+   "date_publication": "2026-12-22T07:12:48+00:00",
+   "extrait": "Tarımsal girdi fiyat endeksi (Tarım-GFE), ekim ayında yıllık bazda yüzde 34,43, aylık bazda yüzde 3,64 artış gösterdi.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-56f552df4885",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "Bulletin Officiel de la Cote de la BRVM du 21 décembre 2026",
+   "lien": "https://leconomistedufaso.com/2026/12/22/bulletin-officiel-de-la-cote-de-la-brvm-du-21-decembre-2026/",
+   "date_publication": "2026-12-22T07:10:12+00:00",
+   "extrait": "Le Bulletin Officiel de la Cote de la BRVM du 21 décembre 2026 et les documents y rattachés sont mis à votre disposition par le lien de téléchargement ci-après : https://bfin.brvm.org/boc/boc_jour.aspx. Documents rattachés : Avis N°367/BRVM/2026 – Rappel, Vendredi 25 décembre 2026, jour férié ;…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-21d5d8559479",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Doğu Anadolu'da soğuk hava buzlanma ve kırağıya neden oldu",
+   "lien": "https://www.aa.com.tr/tr/gundem/dogu-anadoluda-soguk-hava-buzlanma-ve-kiragiya-neden-oldu/4166780",
+   "date_publication": "2026-12-22T07:10:11+00:00",
+   "extrait": "Erzurum, Kars, Ağrı ve Ardahan'da etkisini sürdüren dondurucu soğuklar buzlanma ve kırağıya neden oldu.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-b4dc50d32e60",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026",
+   "lien": "https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026",
+   "date_publication": "2026-12-22T07:06:38+00:00",
+   "extrait": "Country: Syrian Arab Republic Sources: Government of the Syrian Arab Republic, UN Children's Fund, World Health Organization Please refer to the attached file. SITUATION OVERVIEW Since Situation Report No. 4 for the Syria polio outbreak response, the number of confirmed cases of circulating…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-032718ccbcc3",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "İsrail basını: Genelkurmay Başkanı, Netanyahu'nun İran'a saldırı hazırlığı talimatına karşı çıktı",
+   "lien": "https://www.aa.com.tr/tr/dunya/israil-basini-genelkurmay-baskani-netanyahunun-irana-saldiri-hazirligi-talimatina-karsi-cikti-/4166777",
+   "date_publication": "2026-12-22T07:04:40+00:00",
+   "extrait": "İsrail Genelkurmay Başkanı Eyal Zamir'in, eski Başbakan Netanyahu'nun görevini devretmesinden bir gün önce \"İran'a birkaç gün içinde saldırı düzenlenmesine yönelik hazırlık yapılması\" yönünde verdiği talimata karşı çıkarak uygulamadığı belirtildi.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-8cdfd68e641f",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Borsa güne düşüşle başladı",
+   "lien": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4166770",
+   "date_publication": "2026-12-22T06:58:56+00:00",
+   "extrait": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,15 düşüşle 11.081,45 puandan başladı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-19b473afd209",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "İsrail Başbakanı Eisenkot, ABD Başkanı Trump ile görüşmek üzere Florida'ya gitti",
+   "lien": "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-abd-baskani-trump-ile-gorusmek-uzere-floridaya-gitti/4166761",
+   "date_publication": "2026-12-22T06:49:39+00:00",
+   "extrait": "İsrail Başbakanı Gadi Eisenkot, ABD Başkanı Donald Trump ile Florida'daki Mar-a-Lago malikanesinde görüşmek üzere ABD'ye gitti.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-af13d03f4d60",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Eisenkot, görev tesliminde Netanyahu'nun kendisini İran'a saldırı planına ilişkin bilgilendirmediğini söyledi",
+   "lien": "https://www.aa.com.tr/tr/dunya/eisenkot-gorev-tesliminde-netanyahunun-kendisini-irana-saldiri-planina-iliskin-bilgilendirmedigini-soyledi/4166760",
+   "date_publication": "2026-12-22T06:49:28+00:00",
+   "extrait": "İsrail Başbakanı Gadi Eisenkot, eski Başbakan Binyamin Netanyahu'nun görevi devrederken İran'a karşı ABD ile olası ortak askeri saldırı planları hakkında kendisini bilgilendirmediğini söyledi.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-3a3c99bceaf0",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "ABD, İngiltere vatandaşı 4 \"Palestine Action\" üyesine vize kısıtlaması getirdi",
+   "lien": "https://www.aa.com.tr/tr/dunya/abd-ingiltere-vatandasi-4-palestine-action-uyesine-vize-kisitlamasi-getirdi/4166759",
+   "date_publication": "2026-12-22T06:49:19+00:00",
+   "extrait": "ABD, İngiltere'de İsrail'le iş yapan şirketlere yönelik eylemlerinin ardından yasaklı örgütler listesine alınan \"Palestine Action\" üyesi 4 İngiltere vatandaşına vize kısıtlaması getirdi.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-1d20013bf25b",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "ABD'den ulusal güvenlik gerekçesiyle antrasit kömürü ithalatına yüzde 100 gümrük vergisi",
+   "lien": "https://www.aa.com.tr/tr/ekonomi/abdden-ulusal-guvenlik-gerekcesiyle-antrasit-komuru-ithalatina-yuzde-100-gumruk-vergisi/4166746",
+   "date_publication": "2026-12-22T06:39:21+00:00",
+   "extrait": "ABD Başkanı Donald Trump, ulusal güvenlik gerekçesiyle antrasit kömürü ithalatına yüzde 100 gümrük vergisi uygulanmasını öngören kararnameyi imzaladı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-06c0f5d29a21",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "UKMTO: Irak'ın güneyindeki El-Fav kenti açıklarında bir petrol tankeri vuruldu",
+   "lien": "https://www.aa.com.tr/tr/dunya/ukmto-irakin-guneyindeki-el-fav-kenti-aciklarinda-bir-petrol-tankeri-vuruldu-/4166744",
+   "date_publication": "2026-12-22T06:37:47+00:00",
+   "extrait": "İngiltere Deniz Ticareti Operasyonları (UKMTO), Irak'ın güneyindeki El-Fav kenti açıklarında Basra Körfezi'nde bir petrol tankerinin kaynağı belirsiz mühimmatla vurulduğunu duyurdu.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-f69e14c8d6da",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Yemen: NGOs call for urgent action to protect civilians as casualties reach highest levels in 9 years [EN/AR]",
+   "lien": "https://reliefweb.int/report/yemen/yemen-ngos-call-urgent-action-protect-civilians-casualties-reach-highest-levels-9-years-enar",
+   "date_publication": "2026-12-22T06:18:10+00:00",
+   "extrait": "Country: Yemen Sources: Action for Humanity, Adventist Development and Relief Agency International, CARE, Danish Refugee Council, Dorcas, Geneva Call, Helpcode Italia Onlus, Humanity & Inclusion, International Rescue Committee, Norwegian Refugee Council, Oxfam, Polish Humanitarian Action - Polska…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-80df029f2251",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Hollanda, ABD'nin MATCH Yasası'nın uygulanmasına AB ortaklarıyla karşı çıkacak",
+   "lien": "https://www.aa.com.tr/tr/dunya/hollanda-abdnin-match-yasasinin-uygulanmasina-ab-ortaklariyla-karsi-cikacak/4166728",
+   "date_publication": "2026-12-22T06:17:47+00:00",
+   "extrait": "Hollanda hükümeti, ABD Kongresinin Hollandalı çip üretim teknolojileri firması ASML'nin Çin'e satışlarının kısıtlanmasının önünü açan MATCH Yasası'nı kabul etmesine tepki göstererek yasanın uygulanmasına AB ortaklarıyla karşı çıkacağını duyurdu.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-adb9560a18b4",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "\"İmamoğlu çıkar amaçlı suç örgütü\" davası mütalaasında \"örgüt yöneticileri\"ne ilişkin değerlendirmeler yer aldı",
+   "lien": "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-yoneticilerine-iliskin-degerlendirmeler-yer-aldi/4166727",
+   "date_publication": "2026-12-22T06:16:53+00:00",
+   "extrait": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin 37'si tutuklu 436 sanığın yargılandığı davada, Cumhuriyet savcısının mütalaasında \"örgüt yöneticisi\" olduğu değerlendirilen 5 sanığın örgütsel faaliyetlerine ilişkin tespitlere yer verildi.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-d0449f1dc972",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "ABD'den Suudi Arabistan'a yaklaşık 12 milyar dolarlık uydu sistemi satışına onay",
+   "lien": "https://www.aa.com.tr/tr/dunya/abdden-suudi-arabistana-yaklasik-12-milyar-dolarlik-uydu-sistemi-satisina-onay/4166725",
+   "date_publication": "2026-12-22T06:14:56+00:00",
+   "extrait": "ABD, Suudi Arabistan'a yaklaşık 12 milyar dolar değerinde balistik füze erken uyarı ve uydu haberleşme sistemiyle ilgili ekipmanların satışına onay verdiğini bildirdi.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-c21a924b98cd",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "\"İmamoğlu çıkar amaçlı suç örgütü\" soruşturmasında 26 şüpheli gözaltına alındı",
+   "lien": "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-26-supheli-gozaltina-alindi/4166721",
+   "date_publication": "2026-12-22T06:09:15+00:00",
+   "extrait": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne yönelik yürütülen soruşturma kapsamında, suçtan elde edildiği öne sürülen gelirlerin bir kısmının kripto para platformları aracılığıyla yurt dışına aktarıldığı iddiasına ilişkin 26 şüpheli gözaltına alındı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-d33ebd53a01e",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Küresel piyasalarda çip kısıtlamaları risk iştahını törpülüyor",
+   "lien": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-cip-kisitlamalari-risk-istahini-torpuluyor/4166717",
+   "date_publication": "2026-12-22T06:06:22+00:00",
+   "extrait": "Küresel piyasalarda, ABD Temsilciler Meclisinin Çin'e çip ihracatına yönelik kısıtlamaları sıkılaştırmayı öngören yasa tasarısını kabul etmesiyle risk iştahı zayıfladı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-decec0d5dc7b",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Kişisel verileri \"panel\" sistemiyle hukuka aykırı ele geçirdiği belirlenen 20 zanlı yakalandı",
+   "lien": "https://www.aa.com.tr/tr/gundem/kisisel-verileri-panel-sistemiyle-hukuka-aykiri-ele-gecirdigi-belirlenen-20-zanli-yakalandi/4166712",
+   "date_publication": "2026-12-22T06:01:21+00:00",
+   "extrait": "İstanbul merkezli 12 ilde düzenlenen operasyonda, vatandaşların kişisel verilerini \"panel\" diye bilinen sistemle hukuka aykırı ele geçirdikleri tespit edilen 20 şüpheli gözaltına alındı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-7eb6925a9f09",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Bangladesh: People in Need Calculation and Targeting Guidance",
+   "lien": "https://reliefweb.int/report/bangladesh/bangladesh-people-need-calculation-and-targeting-guidance",
+   "date_publication": "2026-12-22T05:53:41+00:00",
+   "extrait": "Country: Bangladesh Sources: CARE, UN Resident Coordinator in Bangladesh Please refer to the attached file. The Bangladesh People in Need (PiN) Calculation and Targeting Guidance provides a structured, evidence-based approach to assessing humanitarian needs and identifying populations requiring…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-fca0d9b35597",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "GÖKSUR gece dikey atış testini başarıyla tamamladı",
+   "lien": "https://www.aa.com.tr/tr/bilim-teknoloji/goksur-gece-dikey-atis-testini-basariyla-tamamladi/4166706",
+   "date_publication": "2026-12-22T05:46:30+00:00",
+   "extrait": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, GÖKSUR'un gece karanlığında yapılan dik atış testinin başarıyla gerçekleştirildiğini bildirdi.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-1de63d4b3abd",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "World: From risk to resilience – shaping the future of dual-use research in One Health. Four scenarios for 2040",
+   "lien": "https://reliefweb.int/report/world/risk-resilience-shaping-future-dual-use-research-one-health-four-scenarios-2040",
+   "date_publication": "2026-12-22T05:39:27+00:00",
+   "extrait": "Country: World Source: World Health Organization Please refer to the attached file. New foresight report explores future of dual-use research From risk to resilience – shaping the future of dual-use research in One Health. Four scenarios for 2040 Geneva – Rapid advances in the life sciences,…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-235ea786083b",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C11",
+   "source_nom": "Benin Web TV",
+   "titre": "Horoscope du mardi 22 décembre 2026 : douze petites attentions pour son voisinage",
+   "lien": "https://beninwebtv.bj/horoscope-22-decembre-2026-petites-attentions-voisinage/",
+   "date_publication": "2026-12-22T05:38:00+00:00",
+   "extrait": "À l’approche des fêtes, un service proposé sans insistance ou un geste de courtoisie peut faciliter la vie de ceux qui habitent près de chez nous.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-e5f1f038176f",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C11",
+   "source_nom": "Benin Web TV",
+   "titre": "Côte d’Ivoire : un cadre de financement de 1,42 milliard de dollars avec la BADEA",
+   "lien": "https://beninwebtv.bj/cote-divoire-un-cadre-de-financement-de-142-milliard-de-dollars-avec-la-badea/",
+   "date_publication": "2026-12-22T05:30:00+00:00",
+   "extrait": "Le protocole pluriannuel conclu à Riyad couvre les années 2027 à 2030. Une enveloppe de 500 millions de dollars est envisagée pour les projets publics.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-9d2b134bd774",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "E06",
+   "source_nom": "ABC Bourse (cours de l'or)",
+   "titre": "L'Europe attendue en hausse dans le sillage de Wall Street",
+   "lien": "https://www.abcbourse.com/marches/l-europe-attendue-en-hausse-dans-le-sillage-de-wall-street_708006",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-22T07:16:49.783346+00:00",
+   "id": "SIG-c2219cac24f5",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  }
+ ],
+ "sante_sources": [
+  {
+   "source_id": "A01",
+   "nom": "Présidence du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://www.presidencedufaso.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A02",
+   "nom": "Gouvernement du Burkina Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://gouvernement.gov.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A16",
+   "nom": "Journal officiel du Burkina Faso (JOBF)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "A17",
+   "nom": "LégiBurkina",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "A03",
+   "nom": "Présidence de la République du Mali",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://koulouba.ml/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A04",
+   "nom": "Primature du Mali",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "A05",
+   "nom": "Présidence de la République du Niger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "A07",
+   "nom": "Agence d'information du Burkina (AIB)",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 45
+  },
+  {
+   "source_id": "A08",
+   "nom": "Sidwaya",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.sidwaya.info/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A09",
+   "nom": "RTB",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 17,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A10",
+   "nom": "AMAP",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://amap.ml/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A11",
+   "nom": "L'Essor",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 9
+  },
+  {
+   "source_id": "A12",
+   "nom": "ORTM",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "A13",
+   "nom": "Agence nigérienne de presse (ANP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://anp.ne/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A14",
+   "nom": "Le Sahel (ONEP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.lesahel.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A15",
+   "nom": "RTN",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "B01",
+   "nom": "LeFaso.net",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 1
+  },
+  {
+   "source_id": "B02",
+   "nom": "Burkina24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 6,
+   "message": "https://burkina24.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B03",
+   "nom": "L'Observateur Paalga",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 1
+  },
+  {
+   "source_id": "B04",
+   "nom": "L'Économiste du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://leconomistedufaso.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B05",
+   "nom": "Aujourd'hui au Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://aujourd8.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B06",
+   "nom": "Le Pays",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://lepays.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B07",
+   "nom": "Wakat Séra",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.wakatsera.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B08",
+   "nom": "Maliweb",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B09",
+   "nom": "Journal du Mali",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.journaldumali.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B10",
+   "nom": "L'Express du Mali",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "B11",
+   "nom": "Studio Tamani",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.studiotamani.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B12",
+   "nom": "Bamada.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://bamada.net/feed",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B13",
+   "nom": "Mali Actu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://maliactu.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B14",
+   "nom": "ActuNiger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "B15",
+   "nom": "Niger Inter",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://nigerinter.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B17",
+   "nom": "Aïr Info (Agadez)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://airinfoagadez.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B16",
+   "nom": "Niamey et les 2 jours",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "C01",
+   "nom": "Union africaine",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://au.int/fr/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C02",
+   "nom": "CEDEAO",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://www.ecowas.int/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C03",
+   "nom": "UEMOA",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "C04",
+   "nom": "BCEAO",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.bceao.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C05",
+   "nom": "Secrétariat de la ZLECAf",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://au-afcfta.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C06",
+   "nom": "APA News",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C07",
+   "nom": "Africanews",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://fr.africanews.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C08",
+   "nom": "Africa24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://africa24tv.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C09",
+   "nom": "Agence Ecofin",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.agenceecofin.com/component/obrss/agence-ecofin-full",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C10",
+   "nom": "Jeune Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.jeuneafrique.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C11",
+   "nom": "Benin Web TV",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://beninwebtv.bj/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C12",
+   "nom": "KOACI",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C13",
+   "nom": "Le360 Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 5,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C14",
+   "nom": "Agence ivoirienne de presse (AIP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.aip.ci/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C15",
+   "nom": "Agence de presse sénégalaise (APS)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://aps.sn/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C16",
+   "nom": "Algérie Presse Service (APS)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "C17",
+   "nom": "AllAfrica",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "D01",
+   "nom": "Reuters Afrique",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "D02",
+   "nom": "Associated Press",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "D03",
+   "nom": "Anadolu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.aa.com.tr/fr/rss/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D04",
+   "nom": "Xinhua (français)",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 14
+  },
+  {
+   "source_id": "D05",
+   "nom": "TASS",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "D06",
+   "nom": "Al Jazeera Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 19,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D07",
+   "nom": "BBC Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 35,
+   "message": "https://www.bbc.com/afrique/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D08",
+   "nom": "RFI Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 24,
+   "message": "https://www.rfi.fr/fr/afrique/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D09",
+   "nom": "Sputnik Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 100,
+   "message": "https://fr.sputniknews.africa/export/rss2/archive/index.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D16",
+   "nom": "InfoBRICS",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D10",
+   "nom": "ONU Info",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 25,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D11",
+   "nom": "ReliefWeb (OCHA)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://reliefweb.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D12",
+   "nom": "HCR",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "D13",
+   "nom": "FMI",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "D14",
+   "nom": "Banque mondiale",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "D15",
+   "nom": "Banque africaine de développement",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "E01",
+   "nom": "International Crisis Group",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "E02",
+   "nom": "ACLED",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 1
+  },
+  {
+   "source_id": "E03",
+   "nom": "ISS Africa",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 10,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E04",
+   "nom": "Africa Center for Strategic Studies",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "E05",
+   "nom": "Sahel.watch",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://sahel.watch/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E06",
+   "nom": "ABC Bourse (cours de l'or)",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 15,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E07",
+   "nom": "World Nuclear News (uranium)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 51,
+   "message": "https://www.world-nuclear-news.org/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E08",
+   "nom": "OPEP",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 79
+  },
+  {
+   "source_id": "R01",
+   "nom": "Recherche « Confédération des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R02",
+   "nom": "Recherche « Alliance des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R03",
+   "nom": "Recherche « Liptako-Gourma »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R04",
+   "nom": "Recherche « Burkina Faso »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R05",
+   "nom": "Recherche « Mali Bamako »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R06",
+   "nom": "Recherche « Niger Niamey »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R07",
+   "nom": "Recherche « Alliance of Sahel States »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R08",
+   "nom": "Recherche « تحالف دول الساحل »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R09",
+   "nom": "Recherche « \"conseil des ministres\" Mali »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R10",
+   "nom": "Recherche « \"conseil des ministres\" Niger »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R11",
+   "nom": "Recherche « \"conseil des ministres\" Burkina »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R12",
+   "nom": "Recherche « Union africaine »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R13",
+   "nom": "Recherche « CEDEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R14",
+   "nom": "Recherche « ZLECAf OR UEMOA OR BCEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R15",
+   "nom": "Recherche « Russie Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R16",
+   "nom": "Recherche « Chine Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R17",
+   "nom": "Recherche « BRICS »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  }
+ ],
+ "alertes": [
+  {
+   "type": "sources_en_panne",
+   "objet": "25 source(s) en échec depuis 3 collectes ou plus",
+   "sources": [
+    "A16",
+    "A17",
+    "A04",
+    "A05",
+    "A07",
+    "A11",
+    "A12",
+    "A15",
+    "B10",
+    "B14",
+    "B16",
+    "C03",
+    "C16",
+    "C17",
+    "D01",
+    "D02",
+    "D04",
+    "D05",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "E01",
+    "E04",
+    "E08"
+   ]
+  }
+ ]
+}
