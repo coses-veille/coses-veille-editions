@@ -1,0 +1,2541 @@
+{
+ "schema": "coses-veille/edition@1",
+ "edition": "2026-12-23",
+ "origine": "radar",
+ "mode": 1,
+ "version_radar": "2026.12.03.1",
+ "genere_le": "2026-12-23T06:52:13.062923+00:00",
+ "periode": {
+  "debut": "2026-12-21T06:52:13.062923+00:00",
+  "fin": "2026-12-23T06:52:13.062923+00:00"
+ },
+ "bilan_hebdomadaire": false,
+ "evenements": [
+  {
+   "id": "EVT-001",
+   "titre": "Budget 2027 de l’Etat : 4 133,5 milliards F CFA en recettes",
+   "rubrique": "BF",
+   "niveau": "IMPORTANT",
+   "score": 6,
+   "impact": "direct",
+   "pays": [],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-23T06:16:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Sidwaya",
+     "lien": "https://www.sidwaya.info/2026/12/23/budget-2027-de-letat-4-1335-milliards-f-cfa-en-recettes/",
+     "date": "2026-12-23T06:16:00+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-52b447f4ae92"
+   ]
+  },
+  {
+   "id": "EVT-002",
+   "titre": "Défense et Sécurité: la FU-AES, une force armée au service de la stabilisation de l’espace confédéral",
+   "rubrique": "AES",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "AES",
+    "BF",
+    "ML",
+    "NE"
+   ],
+   "themes": [
+    "A_confederation",
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-23T06:23:44+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Sidwaya",
+     "lien": "https://www.sidwaya.info/2026/12/23/defense-et-securite-la-fu-aes-une-force-armee-au-service-de-la-stabilisation-de-lespace-confederal/",
+     "date": "2026-12-23T06:23:44+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-9cb257c041b6"
+   ]
+  },
+  {
+   "id": "EVT-003",
+   "titre": "BCID-AES : transformer l’ambition de souveraineté en réalités économiques",
+   "rubrique": "AES",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "AES"
+   ],
+   "themes": [
+    "A_confederation",
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-23T06:08:41+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Sidwaya",
+     "lien": "https://www.sidwaya.info/2026/12/23/bcid-aes-transformer-lambition-de-souverainete-en-realites-economiques/",
+     "date": "2026-12-23T06:08:41+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-1dc8314e5662"
+   ]
+  },
+  {
+   "id": "EVT-004",
+   "titre": "Bassolma Bazié, président de la Commission nationale de la Confédération AES : « Notre Confédération n’est contre aucun pays. Elle revendique sa souveraineté sur tous les plans »",
+   "rubrique": "AES",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "AES",
+    "BF"
+   ],
+   "themes": [
+    "A_confederation"
+   ],
+   "date_evenement": "2026-12-23T05:59:08+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Sidwaya",
+     "lien": "https://www.sidwaya.info/2026/12/23/bassolma-bazie-president-de-la-commission-nationale-de-la-confederation-aes-notre-confederation-nest-contre-aucun-pays-elle-revendique-sa-souverainete-sur-tous-les-plans/",
+     "date": "2026-12-23T05:59:08+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-fcf503947688"
+   ]
+  },
+  {
+   "id": "EVT-005",
+   "titre": "Le Burkina Faso fait vendre, mais il n’est pas à vendre !",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:36:07+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Sidwaya",
+     "lien": "https://www.sidwaya.info/2026/12/23/le-burkina-faso-fait-vendre-mais-il-nest-pas-a-vendre/",
+     "date": "2026-12-23T06:36:07+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-98b5fbc4d1ec"
+   ]
+  },
+  {
+   "id": "EVT-006",
+   "titre": "Coopération multilatérale : le nouveau Représentant de l’OMS remet ses lettres de cabinet au chef de la diplomatie",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "C_diplomatie",
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-23T06:33:25+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Sidwaya",
+     "lien": "https://www.sidwaya.info/2026/12/23/cooperation-multilaterale-le-nouveau-representant-de-loms-remet-ses-lettres-de-cabinet-au-chef-de-la-diplomatie/",
+     "date": "2026-12-23T06:33:25+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-af6da411d7bf"
+   ]
+  },
+  {
+   "id": "EVT-007",
+   "titre": "Sénégal : un ouf de soulagement",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-23T06:31:34+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Sidwaya",
+     "lien": "https://www.sidwaya.info/2026/12/23/senegal-un-ouf-de-soulagement/",
+     "date": "2026-12-23T06:31:34+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-c7c60b5c16d6"
+   ]
+  },
+  {
+   "id": "EVT-008",
+   "titre": "Fonds de soutien patriotique : les populations des Tannounyan informées de la gestion des ressources",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:29:25+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Sidwaya",
+     "lien": "https://www.sidwaya.info/2026/12/23/fonds-de-soutien-patriotique-les-populations-des-tannounyan-informees-de-la-gestion-des-ressources/",
+     "date": "2026-12-23T06:29:25+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-f2c19d4260d3"
+   ]
+  },
+  {
+   "id": "EVT-009",
+   "titre": "Numérisation des registres d’état civil burkinabè: une réforme majeure aux enjeux multiples",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:27:26+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Sidwaya",
+     "lien": "https://www.sidwaya.info/2026/12/23/numerisation-des-registres-detat-civil-burkinabe-une-reforme-majeure-aux-enjeux-multiples/",
+     "date": "2026-12-23T06:27:26+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-70ac2c5d6c71"
+   ]
+  },
+  {
+   "id": "EVT-010",
+   "titre": "Police nationale : la célébration des 77 ans d’existence en vue",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:22:01+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Sidwaya",
+     "lien": "https://www.sidwaya.info/2026/12/23/police-nationale-la-celebration-des-77-ans-dexistence-en-vue/",
+     "date": "2026-12-23T06:22:01+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-72c1b31ed44c"
+   ]
+  },
+  {
+   "id": "EVT-011",
+   "titre": "BRVM : Après 30 ans, la Bourse régionale mise sur l’épargne locale pour financer les entreprises",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-23T05:57:41+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Burkina24",
+     "lien": "https://burkina24.com/2026/12/23/brvm-apres-30-ans-la-bourse-regionale-mise-sur-lepargne-locale-pour-financer-les-entreprises/",
+     "date": "2026-12-23T05:57:41+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-4e2df1a3c3b6"
+   ]
+  },
+  {
+   "id": "EVT-012",
+   "titre": "Égypte : l’AFC mobilise 500 millions $ pour renforcer le financement des entreprises",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "C_diplomatie",
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-23T06:48:29+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence Ecofin",
+     "lien": "https://www.agenceecofin.com/actualites-finance/2312-144648-egypte-l-afc-mobilise-500-millions-pour-renforcer-le-financement-des-entreprises",
+     "date": "2026-12-23T06:48:29+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-18d904bfcc7b"
+   ]
+  },
+  {
+   "id": "EVT-013",
+   "titre": "The Philippines Set to Turn Growth into Better Jobs, With World Bank Group Support",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:32:39+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/philippines/philippines-set-turn-growth-better-jobs-world-bank-group-support",
+     "date": "2026-12-23T06:32:39+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-0ec56ff22ef7"
+   ]
+  },
+  {
+   "id": "EVT-014",
+   "titre": "World: Before the Next Humanitarian Reform, Test the Last Ones",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-23T05:58:26+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/world/next-humanitarian-reform-test-last-ones",
+     "date": "2026-12-23T05:58:26+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-4ccde3e4494f"
+   ]
+  },
+  {
+   "id": "EVT-015",
+   "titre": "Tonga | NEOC Situation Report 15: National Drought Response 2026",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T04:01:11+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/tonga/tonga-neoc-situation-report-15-national-drought-response-2026",
+     "date": "2026-12-23T04:01:11+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-caeada6c3296"
+   ]
+  },
+  {
+   "id": "EVT-016",
+   "titre": "Soudan du Sud : L’ONU alerte sur un risque de famine",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "KAMA",
+    "ML",
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite",
+    "C_diplomatie"
+   ],
+   "date_evenement": "2026-12-23T06:45:49+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/soudan-du-sud-lonu-alerte-sur-un-risque-de-famine/",
+     "date": "2026-12-23T06:45:49+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-adf62d6c0ba3"
+   ]
+  },
+  {
+   "id": "EVT-017",
+   "titre": "Mali : Lancement d’un ouvrage de référence agricole",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:37:24+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/mali-lancement-dun-ouvrage-de-reference-agricole/",
+     "date": "2026-12-23T06:37:24+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-83b63e55649c"
+   ]
+  },
+  {
+   "id": "EVT-018",
+   "titre": "Prêt de 2 milliards de dollars du FMI au Sénégal: «Une étape importante pour le pays»",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-23T06:25:52+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "RFI Afrique",
+     "lien": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261223-pr%C3%AAt-de-2-milliards-de-dollars-du-fmi-au-s%C3%A9n%C3%A9gal-une-%C3%A9tape-importante-pour-le-pays",
+     "date": "2026-12-23T06:25:52+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-04f5405c6dd1"
+   ]
+  },
+  {
+   "id": "EVT-019",
+   "titre": "RDC: des milliers de déplacés fuient les combats à Sange, dans le Sud-Kivu",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-23T06:34:17+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "RFI Afrique",
+     "lien": "https://www.rfi.fr/fr/afrique/20261223-rdc-des-milliers-de-d%C3%A9plac%C3%A9s-fuient-les-combats-%C3%A0-sange-dans-le-sud-kivu",
+     "date": "2026-12-23T06:34:17+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-d5ec9258b31f"
+   ]
+  },
+  {
+   "id": "EVT-020",
+   "titre": "Türk diplomasisinin hafızası \"Söz ve Mühür\" sergisi açıldı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:02:12+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/turk-diplomasisinin-hafizasi-soz-ve-muhur-sergisi-acildi/4167979",
+     "date": "2026-12-23T06:02:12+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-141e88a6f765"
+   ]
+  },
+  {
+   "id": "EVT-021",
+   "titre": "ABD ordusunu hedef alan İran İHA'larında Nvidia çiplerinin kullanıldığı iddia edildi",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:46:58+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/bilim-teknoloji/abd-ordusunu-hedef-alan-iran-ihalarinda-nvidia-ciplerinin-kullanildigi-iddia-edildi/4168014",
+     "date": "2026-12-23T06:46:58+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-46575fe8585a"
+   ]
+  },
+  {
+   "id": "EVT-022",
+   "titre": "EPDK'den lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:46:03+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/ekonomi/epdkden-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme/4168012",
+     "date": "2026-12-23T06:46:03+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-7e01f4d88906"
+   ]
+  },
+  {
+   "id": "EVT-023",
+   "titre": "Ceza muhakemesindeki tanıklara 170 ila 260 lira ücret ödenecek",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": "2026-12-23T06:43:27+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/ceza-muhakemesindeki-taniklara-170-ila-260-lira-ucret-odenecek/4168009",
+     "date": "2026-12-23T06:43:27+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-b2b3c7ba98ff"
+   ]
+  },
+  {
+   "id": "EVT-024",
+   "titre": "Lübnan'da Hizbullah destekçileri gösterilerin 23. gününde ülkenin farklı bölgelerinde yolları trafiğe kapattı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T05:20:39+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-gosterilerin-23-gununde-ulkenin-farkli-bolgelerinde-yollari-trafige-kapatti/4167968",
+     "date": "2026-12-23T05:20:39+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-da83fae44681"
+   ]
+  },
+  {
+   "id": "EVT-025",
+   "titre": "Hakkari merkezli 10 ildeki \"ihalelerde usulsüzlük\" operasyonunda yakalanan 28 şüpheli tutuklandı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:32:44+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/hakkari-merkezli-10-ildeki-ihalelerde-usulsuzluk-operasyonunda-yakalanan-28-supheli-tutuklandi/4168000",
+     "date": "2026-12-23T06:32:44+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-2623dbf697a2"
+   ]
+  },
+  {
+   "id": "EVT-026",
+   "titre": "İsrail Başbakanı Eisenkot, Suriye konusunda diyalog kurmayı kabul ettiklerini açıkladı",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:39:11+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-suriye-konusunda-diyalog-kurmayi-kabul-ettiklerini-acikladi/4168004",
+     "date": "2026-12-23T06:39:11+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-b56ed2580eed"
+   ]
+  },
+  {
+   "id": "EVT-027",
+   "titre": "Tütün mamulleri ve alkollü içki satış belgelerinin 2027 yılı bedelleri belirlendi",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:34:23+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/ekonomi/tutun-mamulleri-ve-alkollu-icki-satis-belgelerinin-2027-yili-bedelleri-belirlendi/4168001",
+     "date": "2026-12-23T06:34:23+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-cb36b7f02dbe"
+   ]
+  },
+  {
+   "id": "EVT-028",
+   "titre": "İletişim Başkanı Duran: Klasik yöntemlerle aşamadıkları iradeyi, organize dezenformasyonla yıpratmaya çalışıyorlar",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-23T05:05:31+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-klasik-yontemlerle-asamadiklari-iradeyi-organize-dezenformasyonla-yipratmaya-calisiyorlar/4167967",
+     "date": "2026-12-23T05:05:31+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-878a4db7bd2b"
+   ]
+  },
+  {
+   "id": "EVT-029",
+   "titre": "Çorum FK, Ziraat Türkiye Kupası'nın 5. turunda yarın Göztepe ile karşılaşacak",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:16:36+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/spor/corum-fk-ziraat-turkiye-kupasinin-5-turunda-yarin-goztepe-ile-karsilasacak/4167990",
+     "date": "2026-12-23T06:16:36+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-ab3b647326fd"
+   ]
+  },
+  {
+   "id": "EVT-030",
+   "titre": "Beşiktaş, Türkiye Kupası'nda yarın Eskişehirspor'u konuk edecek",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:16:39+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/spor/besiktas-turkiye-kupasinda-yarin-eskisehirsporu-konuk-edecek/4167991",
+     "date": "2026-12-23T06:16:39+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-f787cc6cbe84"
+   ]
+  },
+  {
+   "id": "EVT-031",
+   "titre": "ABD, Karayipler'de uyuşturucu taşıdığını iddia ettiği tekneyi vurdu",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:14:02+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/dunya/abd-karayiplerde-uyusturucu-tasidigini-iddia-ettigi-tekneyi-vurdu/4167987",
+     "date": "2026-12-23T06:14:02+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-711209b6d40e"
+   ]
+  },
+  {
+   "id": "EVT-032",
+   "titre": "ABD Başkanı Trump, Suudi Arabistan'ın Abraham Anlaşmaları'nı imzalamaya yakın olduğunu belirtti",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:13:01+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-suudi-arabistanin-abraham-anlasmalarini-imzalamaya-yakin-oldugunu-belirtti/4167985",
+     "date": "2026-12-23T06:13:01+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-f4e60103630d"
+   ]
+  },
+  {
+   "id": "EVT-033",
+   "titre": "Ankara Keçiörengücü, Ziraat Türkiye Kupası'nda yarın Kocaelispor'u ağırlayacak",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:07:06+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/spor/ankara-keciorengucu-ziraat-turkiye-kupasinda-yarin-kocaelisporu-agirlayacak/4167981",
+     "date": "2026-12-23T06:07:06+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-d4a94d0163b2"
+   ]
+  },
+  {
+   "id": "EVT-034",
+   "titre": "Anthropic'in yapay zeka ajanları sanılandan daha fazla yalana ve hileye başvurdu",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:08:12+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-yapay-zeka-ajanlari-sanilandan-daha-fazla-yalana-ve-hileye-basvurdu/4167982",
+     "date": "2026-12-23T06:08:12+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-4b385a79a63c"
+   ]
+  },
+  {
+   "id": "EVT-035",
+   "titre": "Küresel piyasalarda gözler kritik ABD verilerinde",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-23T06:04:04+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-kritik-abd-verilerinde/4167980",
+     "date": "2026-12-23T06:04:04+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-cee4e7055592"
+   ]
+  },
+  {
+   "id": "EVT-036",
+   "titre": "L'Europe attendue dans le vert avant les chiffres de l'inflation PCE aux Etats-Unis",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ABC Bourse (cours de l'or)",
+     "lien": "https://www.abcbourse.com/marches/l-europe-attendue-dans-le-vert-avant-les-chiffres-de-l-inflation-pce-aux-etats-u_708055",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-ced978680702"
+   ]
+  },
+  {
+   "id": "EVT-037",
+   "titre": "\"Danemark, Norvège et Suède développent un espace militaire pour l'Ukraine\" par Viktor Medvedtchouk",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-23T06:00:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Sputnik Afrique",
+     "lien": "https://fr.sputniknews.africa/20261223/danemark-norvege-et-suede-developpent-un-espace-militaire-pour-lukraine-par-viktor-medvedtchouk-1091983874.html",
+     "date": "2026-12-23T06:00:00+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-73f40cf4cb76"
+   ]
+  }
+ ],
+ "publications": [
+  {
+   "id": "2026-12-23-RADAR-REVUE",
+   "type": "revue_de_presse",
+   "origine": "radar",
+   "canaux": [
+    "telegram_chaine"
+   ],
+   "titre": "Revue de presse du Radar",
+   "texte": "📡 COSES VEILLE — Revue de presse du mercredi 23 décembre 2026\nÉdition automatique du Radar : titres, extraits et liens des sources, sans commentaire.\n\nVoici les titres du jour dans l'espace AES, en Kama (Afrique) et dans le monde.\n\n🟡 CONFÉDÉRATION AES\n• Défense et Sécurité: la FU-AES, une force armée au service de la stabilisation de l’espace confédéral\n  Des militaires burkinabè, maliens et nigériens, en paquetages complets, dans les mêmes rangs, devant d’impressionnants moyens aéroterrestres (véhicules légers et blindés, drones, avions de chasse et hélicoptères, ainsi…\n  Sidwaya — https://www.sidwaya.info/2026/12/23/defense-et-securite-la-fu-aes-une-force-armee-au-service-de-la-stabilisation-de-lespace-confederal/\n• BCID-AES : transformer l’ambition de souveraineté en réalités économiques\n  Née de la volonté des trois pays de l’Alliance des Etats du Sahel de disposer d’un instrument financier à la hauteur de leurs ambitions, la Banque confédérale pour l’investissement et le développement (BCID-AES) amorce…\n  Sidwaya — https://www.sidwaya.info/2026/12/23/bcid-aes-transformer-lambition-de-souverainete-en-realites-economiques/\n• Bassolma Bazié, président de la Commission nationale de la Confédération AES : « Notre Confédération n’est contre aucun pays. Elle revendique sa souveraineté sur tous les plans »\n  La troisième session du Collège des chefs d’Etat de la Confédération des Etats du Sahel (AES), est prévue aujourd’hui 23 décembre 2026 à Ouagadougou. Le Président de la Commission nationale de l’AES au Burkina Faso,…\n  Sidwaya — https://www.sidwaya.info/2026/12/23/bassolma-bazie-president-de-la-commission-nationale-de-la-confederation-aes-notre-confederation-nest-contre-aucun-pays-elle-revendique-sa-souverainete-sur-tous-les-plans/\n\n🔴 BURKINA FASO\n• Budget 2027 de l’Etat : 4 133,5 milliards F CFA en recettes\n  En plénière le mardi 22 décembre 2026, les 71 députés de l’Assemblée législative du peuple ont examiné et adopté la loi de finances exercice 2027. Le budget de l’Etat se chiffre à 4 133,5 milliards F CFA en recettes et…\n  Sidwaya — https://www.sidwaya.info/2026/12/23/budget-2027-de-letat-4-1335-milliards-f-cfa-en-recettes/\n• Le Burkina Faso fait vendre, mais il n’est pas à vendre !\n  «A renifler avec discrétion le pet de l’effronté, il vous juge sans nez ».Cet adage malinké, immortalisé par Ahmadou Kourouma dans Les Soleils des indépendances, me revient à l’esprit chaque fois que je parcours les…\n  Sidwaya — https://www.sidwaya.info/2026/12/23/le-burkina-faso-fait-vendre-mais-il-nest-pas-a-vendre/\n• Coopération multilatérale : le nouveau Représentant de l’OMS remet ses lettres de cabinet au chef de la diplomatie\n  Le camarade ministre des Affaires étrangères, Karamoko Jean Marie Traoré, avec à ses côtés la camarade ministre déléguée, Bêbgnasgnan Stella Eldine Kabré, a reçu en audience, le mercredi 16 décembre dernier, le nouveau…\n  Sidwaya — https://www.sidwaya.info/2026/12/23/cooperation-multilaterale-le-nouveau-representant-de-loms-remet-ses-lettres-de-cabinet-au-chef-de-la-diplomatie/\n• Sénégal : un ouf de soulagement\n  Le Fonds monétaire international (FMI) a annoncé, hier mardi 22 décembre 2026, l’approbation d’une aide de 2 milliards de dollars pour le Sénégal, sous forme de prêt de 36 mois au titre de la facilité élargie de…\n  Sidwaya — https://www.sidwaya.info/2026/12/23/senegal-un-ouf-de-soulagement/\n\n🟢 MALI\n• Soudan du Sud : L’ONU alerte sur un risque de famine\n  Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Soudan du Sud : L’ONU alerte sur un risque de famine La crise alimentaire au Soudan du Sud atteint un seuil critique sous…\n  Mali Actu — https://maliactu.net/soudan-du-sud-lonu-alerte-sur-un-risque-de-famine/\n\n🌍 KAMA\n• Égypte : l’AFC mobilise 500 millions $ pour renforcer le financement des entreprises\n  Dans un contexte de reprise économique et de besoins croissants de financement du secteur privé, l’Africa Finance Corporation accorde un prêt de cinq ans à la Banque égyptienne Misr. L’opération vise notamment à…\n  Agence Ecofin — https://www.agenceecofin.com/actualites-finance/2312-144648-egypte-l-afc-mobilise-500-millions-pour-renforcer-le-financement-des-entreprises\n\n🌐 MONDE\n• The Philippines Set to Turn Growth into Better Jobs, With World Bank Group Support\n  Country: Philippines Source: World Bank MANILA, December 22, 2026 —The World Bank Group today approved two operations to help the Philippines turn its new upper middle-income status into better jobs and lasting…\n  ReliefWeb (OCHA) — https://reliefweb.int/report/philippines/philippines-set-turn-growth-better-jobs-world-bank-group-support\n• World: Before the Next Humanitarian Reform, Test the Last Ones\n  Countries: World, Iraq, South Sudan, Syrian Arab Republic, Türkiye Source: International Peace Institute December 22, 2026 by Dher Hayo On December 4, 2026, Iraq’s Ministry of Migration and Displacement began sending…\n  ReliefWeb (OCHA) — https://reliefweb.int/report/world/next-humanitarian-reform-test-last-ones\n• Tonga | NEOC Situation Report 15: National Drought Response 2026\n  Country: Tonga Source: Government of Tonga Please refer to the attached file. Situation Overview 1.1 Key Highlights To date, 1,700,568 litres of water have been delivered across six reporting areas, comprising…\n  ReliefWeb (OCHA) — https://reliefweb.int/report/tonga/tonga-neoc-situation-report-15-national-drought-response-2026\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  },
+  {
+   "id": "2026-12-23-RADAR-INVITES",
+   "type": "message_invites",
+   "origine": "radar",
+   "canaux": [
+    "whatsapp",
+    "facebook"
+   ],
+   "titre": "À la une (invités)",
+   "texte": "📡 COSES VEILLE — 23 décembre 2026\n\nÀ la une aujourd'hui dans l'espace AES et en Kama (Afrique) :\n\n🟠 Budget 2027 de l’Etat : 4 133,5 milliards F CFA en recettes\n🟢 Défense et Sécurité: la FU-AES, une force armée au service de la stabilisation de l’espace confédéral\n🟢 BCID-AES : transformer l’ambition de souveraineté en réalités économiques\n\nTous les titres et les liens des sources sur notre chaîne Telegram : lien ci-dessous 👇\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  }
+ ],
+ "signaux": [
+  {
+   "source_id": "C09",
+   "source_nom": "Agence Ecofin",
+   "titre": "Égypte : l’AFC mobilise 500 millions $ pour renforcer le financement des entreprises",
+   "lien": "https://www.agenceecofin.com/actualites-finance/2312-144648-egypte-l-afc-mobilise-500-millions-pour-renforcer-le-financement-des-entreprises",
+   "date_publication": "2026-12-23T06:48:29+00:00",
+   "extrait": "Dans un contexte de reprise économique et de besoins croissants de financement du secteur privé, l’Africa Finance Corporation accorde un prêt de cinq ans à la Banque égyptienne Misr. L’opération vise notamment à élargir l’accès au crédit des PME et à soutenir les secteurs productifs ...",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-18d904bfcc7b",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "C_diplomatie",
+    "D_economie"
+   ],
+   "mots_forts": [
+    "accord"
+   ]
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Soudan du Sud : L’ONU alerte sur un risque de famine",
+   "lien": "https://maliactu.net/soudan-du-sud-lonu-alerte-sur-un-risque-de-famine/",
+   "date_publication": "2026-12-23T06:45:49+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Soudan du Sud : L’ONU alerte sur un risque de famine La crise alimentaire au Soudan du Sud atteint un seuil critique sous l’effet conjugué des violences armées et des aléas climatiques. Dans une déclaration…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-adf62d6c0ba3",
+   "pays": [
+    "ML",
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite",
+    "C_diplomatie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Ceza muhakemesindeki tanıklara 170 ila 260 lira ücret ödenecek",
+   "lien": "https://www.aa.com.tr/tr/gundem/ceza-muhakemesindeki-taniklara-170-ila-260-lira-ucret-odenecek/4168009",
+   "date_publication": "2026-12-23T06:43:27+00:00",
+   "extrait": "Ceza muhakemesi sırasındaki tanıklıklar için ilgililere günlük 170 ila 260 liraya kadar ücret ödenmesine ilişkin 2027 Yılı Tanıklık Ücret Tarifesi, Resmi Gazete'de yayımlandı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-b2b3c7ba98ff",
+   "pays": [],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Mali : Lancement d’un ouvrage de référence agricole",
+   "lien": "https://maliactu.net/mali-lancement-dun-ouvrage-de-reference-agricole/",
+   "date_publication": "2026-12-23T06:37:24+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Mali : Lancement d’un ouvrage de référence agricole La recherche scientifique malienne met ses résultats au service de la résilience rurale face aux dérèglements climatiques. Un ouvrage collectif de 811…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-83b63e55649c",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A08",
+   "source_nom": "Sidwaya",
+   "titre": "Le Burkina Faso fait vendre, mais il n’est pas à vendre !",
+   "lien": "https://www.sidwaya.info/2026/12/23/le-burkina-faso-fait-vendre-mais-il-nest-pas-a-vendre/",
+   "date_publication": "2026-12-23T06:36:07+00:00",
+   "extrait": "«A renifler avec discrétion le pet de l’effronté, il vous juge sans nez ».Cet adage malinké, immortalisé par Ahmadou Kourouma dans Les Soleils des indépendances, me revient à l’esprit chaque fois que je parcours les publications d’une certaine presse internationale consacrées au Burkina Faso. Que…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-98b5fbc4d1ec",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D08",
+   "source_nom": "RFI Afrique",
+   "titre": "RDC: des milliers de déplacés fuient les combats à Sange, dans le Sud-Kivu",
+   "lien": "https://www.rfi.fr/fr/afrique/20261223-rdc-des-milliers-de-d%C3%A9plac%C3%A9s-fuient-les-combats-%C3%A0-sange-dans-le-sud-kivu",
+   "date_publication": "2026-12-23T06:34:17+00:00",
+   "extrait": "Depuis l'offensive lancée dimanche 20 décembre par les rebelles du FRN autour de Sange, au nord d'Uvira, des milliers de personnes ont fui leurs villages. Beaucoup dorment à la belle étoile ou dans des écoles et des églises, d'autres traversent la frontière vers le Burundi. Le mouvement citoyen…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-d5ec9258b31f",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A08",
+   "source_nom": "Sidwaya",
+   "titre": "Coopération multilatérale : le nouveau Représentant de l’OMS remet ses lettres de cabinet au chef de la diplomatie",
+   "lien": "https://www.sidwaya.info/2026/12/23/cooperation-multilaterale-le-nouveau-representant-de-loms-remet-ses-lettres-de-cabinet-au-chef-de-la-diplomatie/",
+   "date_publication": "2026-12-23T06:33:25+00:00",
+   "extrait": "Le camarade ministre des Affaires étrangères, Karamoko Jean Marie Traoré, avec à ses côtés la camarade ministre déléguée, Bêbgnasgnan Stella Eldine Kabré, a reçu en audience, le mercredi 16 décembre dernier, le nouveau Représentant de l’Organisation mondiale de la santé (OMS) au Burkina Faso. Dr…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-af6da411d7bf",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "C_diplomatie",
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A08",
+   "source_nom": "Sidwaya",
+   "titre": "Sénégal : un ouf de soulagement",
+   "lien": "https://www.sidwaya.info/2026/12/23/senegal-un-ouf-de-soulagement/",
+   "date_publication": "2026-12-23T06:31:34+00:00",
+   "extrait": "Le Fonds monétaire international (FMI) a annoncé, hier mardi 22 décembre 2026, l’approbation d’une aide de 2 milliards de dollars pour le Sénégal, sous forme de prêt de 36 mois au titre de la facilité élargie de crédit. Ce coup de main, qui était attendu impatiemment par le Président Bassirou…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-c7c60b5c16d6",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A08",
+   "source_nom": "Sidwaya",
+   "titre": "Numérisation des registres d’état civil burkinabè: une réforme majeure aux enjeux multiples",
+   "lien": "https://www.sidwaya.info/2026/12/23/numerisation-des-registres-detat-civil-burkinabe-une-reforme-majeure-aux-enjeux-multiples/",
+   "date_publication": "2026-12-23T06:27:26+00:00",
+   "extrait": "Comment garantir l’identité d’un citoyen lorsque les registres qui attestent de son existence disparaissent dans les flammes ou sont détériorés ? Cette interrogation, qui pouvait paraître théorique il y a quelques années, est tragiquement devenue une réalité pour de nombreux Burkinabè, confrontés…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-70ac2c5d6c71",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D08",
+   "source_nom": "RFI Afrique",
+   "titre": "Prêt de 2 milliards de dollars du FMI au Sénégal: «Une étape importante pour le pays»",
+   "lien": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261223-pr%C3%AAt-de-2-milliards-de-dollars-du-fmi-au-s%C3%A9n%C3%A9gal-une-%C3%A9tape-importante-pour-le-pays",
+   "date_publication": "2026-12-23T06:25:52+00:00",
+   "extrait": "Le Sénégal est surendetté et devra obtenir un allègement auprès de ses créanciers, c'est le constat dressé par le Fonds monétaire international et la Banque mondiale. Lundi 21 décembre, le FMI a pourtant approuvé un nouveau programme d'environ deux milliards de dollars sur trois ans, après plus de…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-04f5405c6dd1",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A08",
+   "source_nom": "Sidwaya",
+   "titre": "Défense et Sécurité: la FU-AES, une force armée au service de la stabilisation de l’espace confédéral",
+   "lien": "https://www.sidwaya.info/2026/12/23/defense-et-securite-la-fu-aes-une-force-armee-au-service-de-la-stabilisation-de-lespace-confederal/",
+   "date_publication": "2026-12-23T06:23:44+00:00",
+   "extrait": "Des militaires burkinabè, maliens et nigériens, en paquetages complets, dans les mêmes rangs, devant d’impressionnants moyens aéroterrestres (véhicules légers et blindés, drones, avions de chasse et hélicoptères, ainsi que des motos), sous le commandement d’un seul homme, le général de brigade…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-9cb257c041b6",
+   "pays": [
+    "AES",
+    "BF",
+    "ML",
+    "NE"
+   ],
+   "themes": [
+    "A_confederation",
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Beşiktaş, Türkiye Kupası'nda yarın Eskişehirspor'u konuk edecek",
+   "lien": "https://www.aa.com.tr/tr/spor/besiktas-turkiye-kupasinda-yarin-eskisehirsporu-konuk-edecek/4167991",
+   "date_publication": "2026-12-23T06:16:39+00:00",
+   "extrait": "Beşiktaş, Ziraat Türkiye Kupası 5. eleme turunda yarın Nesine 3. Lig takımlarından Eskişehirspor'u ağırlayacak.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-f787cc6cbe84",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Çorum FK, Ziraat Türkiye Kupası'nın 5. turunda yarın Göztepe ile karşılaşacak",
+   "lien": "https://www.aa.com.tr/tr/spor/corum-fk-ziraat-turkiye-kupasinin-5-turunda-yarin-goztepe-ile-karsilasacak/4167990",
+   "date_publication": "2026-12-23T06:16:36+00:00",
+   "extrait": "Arca Çorum FK, Ziraat Türkiye Kupası 5. eleme turunda yarın Göztepe ile karşı karşıya gelecek.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-ab3b647326fd",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A08",
+   "source_nom": "Sidwaya",
+   "titre": "Budget 2027 de l’Etat : 4 133,5 milliards F CFA en recettes",
+   "lien": "https://www.sidwaya.info/2026/12/23/budget-2027-de-letat-4-1335-milliards-f-cfa-en-recettes/",
+   "date_publication": "2026-12-23T06:16:00+00:00",
+   "extrait": "En plénière le mardi 22 décembre 2026, les 71 députés de l’Assemblée législative du peuple ont examiné et adopté la loi de finances exercice 2027. Le budget de l’Etat se chiffre à 4 133,5 milliards F CFA en recettes et à 4 752,5 milliards FCFA en dépenses, avec un déficit de 619 milliards F CFA […]",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-52b447f4ae92",
+   "pays": [],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": [
+    " loi ",
+    "budget"
+   ]
+  },
+  {
+   "source_id": "A08",
+   "source_nom": "Sidwaya",
+   "titre": "BCID-AES : transformer l’ambition de souveraineté en réalités économiques",
+   "lien": "https://www.sidwaya.info/2026/12/23/bcid-aes-transformer-lambition-de-souverainete-en-realites-economiques/",
+   "date_publication": "2026-12-23T06:08:41+00:00",
+   "extrait": "Née de la volonté des trois pays de l’Alliance des Etats du Sahel de disposer d’un instrument financier à la hauteur de leurs ambitions, la Banque confédérale pour l’investissement et le développement (BCID-AES) amorce une étape décisive : passer du symbole politique à l’action économique. Entre…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-1dc8314e5662",
+   "pays": [
+    "AES"
+   ],
+   "themes": [
+    "A_confederation",
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Ankara Keçiörengücü, Ziraat Türkiye Kupası'nda yarın Kocaelispor'u ağırlayacak",
+   "lien": "https://www.aa.com.tr/tr/spor/ankara-keciorengucu-ziraat-turkiye-kupasinda-yarin-kocaelisporu-agirlayacak/4167981",
+   "date_publication": "2026-12-23T06:07:06+00:00",
+   "extrait": "Trendyol 1. Lig ekiplerinden Ankara Keçiörengücü, Ziraat Türkiye Kupası 5. eleme turunda yarın sahasında Trendyol Süper Lig temsilcisi Kocaelispor ile karşı karşıya gelecek.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-d4a94d0163b2",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D09",
+   "source_nom": "Sputnik Afrique",
+   "titre": "\"Danemark, Norvège et Suède développent un espace militaire pour l'Ukraine\" par Viktor Medvedtchouk",
+   "lien": "https://fr.sputniknews.africa/20261223/danemark-norvege-et-suede-developpent-un-espace-militaire-pour-lukraine-par-viktor-medvedtchouk-1091983874.html",
+   "date_publication": "2026-12-23T06:00:00+00:00",
+   "extrait": "Les projets communs prévoient le développement du système européen de défense antimissile Freyja et des communications satellitaires. Cependant, \"cette orientation contribue à accroître l'implication de l'Europe dans le conflit\", alerte le dirigeant du mouvement L'autre Ukraine. Retrouvez…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-73f40cf4cb76",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A08",
+   "source_nom": "Sidwaya",
+   "titre": "Bassolma Bazié, président de la Commission nationale de la Confédération AES : « Notre Confédération n’est contre aucun pays. Elle revendique sa souveraineté sur tous les plans »",
+   "lien": "https://www.sidwaya.info/2026/12/23/bassolma-bazie-president-de-la-commission-nationale-de-la-confederation-aes-notre-confederation-nest-contre-aucun-pays-elle-revendique-sa-souverainete-sur-tous-les-plans/",
+   "date_publication": "2026-12-23T05:59:08+00:00",
+   "extrait": "La troisième session du Collège des chefs d’Etat de la Confédération des Etats du Sahel (AES), est prévue aujourd’hui 23 décembre 2026 à Ouagadougou. Le Président de la Commission nationale de l’AES au Burkina Faso, Bassolma Bazié, revient sur le processus de construction de la Confédération, ses…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-fcf503947688",
+   "pays": [
+    "AES",
+    "BF"
+   ],
+   "themes": [
+    "A_confederation"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "World: Before the Next Humanitarian Reform, Test the Last Ones",
+   "lien": "https://reliefweb.int/report/world/next-humanitarian-reform-test-last-ones",
+   "date_publication": "2026-12-23T05:58:26+00:00",
+   "extrait": "Countries: World, Iraq, South Sudan, Syrian Arab Republic, Türkiye Source: International Peace Institute December 22, 2026 by Dher Hayo On December 4, 2026, Iraq’s Ministry of Migration and Displacement began sending field teams into displacement sites to establish whether families displaced…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-4ccde3e4494f",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B02",
+   "source_nom": "Burkina24",
+   "titre": "BRVM : Après 30 ans, la Bourse régionale mise sur l’épargne locale pour financer les entreprises",
+   "lien": "https://burkina24.com/2026/12/23/brvm-apres-30-ans-la-bourse-regionale-mise-sur-lepargne-locale-pour-financer-les-entreprises/",
+   "date_publication": "2026-12-23T05:57:41+00:00",
+   "extrait": "30 ans après sa création, la Bourse régionale des valeurs mobilières (BRVM) avec une capitalisation du marché des actions ayant dépassé les 20 000 milliards de FCFA en 2026, l’institution financière de l’UEMOA entend désormais mobiliser davantage l’épargne locale et celle de la diaspora pour…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-4e2df1a3c3b6",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "İletişim Başkanı Duran: Klasik yöntemlerle aşamadıkları iradeyi, organize dezenformasyonla yıpratmaya çalışıyorlar",
+   "lien": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-klasik-yontemlerle-asamadiklari-iradeyi-organize-dezenformasyonla-yipratmaya-calisiyorlar/4167967",
+   "date_publication": "2026-12-23T05:05:31+00:00",
+   "extrait": "Cumhurbaşkanlığı İletişim Başkanı Duran, \"Türkiye'nin yürüyüşünden rahatsız olanlar, klasik yöntemlerle aşamadıkları iradeyi organize dezenformasyonla, sentetik medya ürünleriyle ve algı operasyonlarıyla yıpratmaya çalışmaktadırlar. \" dedi.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-878a4db7bd2b",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "E06",
+   "source_nom": "ABC Bourse (cours de l'or)",
+   "titre": "L'Europe attendue dans le vert avant les chiffres de l'inflation PCE aux Etats-Unis",
+   "lien": "https://www.abcbourse.com/marches/l-europe-attendue-dans-le-vert-avant-les-chiffres-de-l-inflation-pce-aux-etats-u_708055",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-ced978680702",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "ABD ordusunu hedef alan İran İHA'larında Nvidia çiplerinin kullanıldığı iddia edildi",
+   "lien": "https://www.aa.com.tr/tr/bilim-teknoloji/abd-ordusunu-hedef-alan-iran-ihalarinda-nvidia-ciplerinin-kullanildigi-iddia-edildi/4168014",
+   "date_publication": "2026-12-23T06:46:58+00:00",
+   "extrait": "İran'ın bu yıl Orta Doğu'daki ABD askeri tesislerine yönelik saldırılarda kullandığı insansız hava araçlarında (İHA) Amerikan teknoloji şirketi Nvidia'nın ürettiği çiplerin bulunduğu öne sürüldü.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-46575fe8585a",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "EPDK'den lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
+   "lien": "https://www.aa.com.tr/tr/ekonomi/epdkden-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme/4168012",
+   "date_publication": "2026-12-23T06:46:03+00:00",
+   "extrait": "Enerji Piyasası Düzenleme Kurumu (EPDK), lisanssız elektrik üretim tesisleri ile bunların ilişkili olduğu tüketim tesislerinin mahsuplaşma işlemlerine ilişkin usul ve esaslarda değişikliğe gitti.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-7e01f4d88906",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "İsrail Başbakanı Eisenkot, Suriye konusunda diyalog kurmayı kabul ettiklerini açıkladı",
+   "lien": "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-suriye-konusunda-diyalog-kurmayi-kabul-ettiklerini-acikladi/4168004",
+   "date_publication": "2026-12-23T06:39:11+00:00",
+   "extrait": "İsrail Başbakanı Gadi Eisenkot, ABD Başkanı Donald Trump ile görüşmesinde, İsrail'in Suriye konusunda diyalog kurmayı kabul ettiğini açıkladı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-b56ed2580eed",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Tütün mamulleri ve alkollü içki satış belgelerinin 2027 yılı bedelleri belirlendi",
+   "lien": "https://www.aa.com.tr/tr/ekonomi/tutun-mamulleri-ve-alkollu-icki-satis-belgelerinin-2027-yili-bedelleri-belirlendi/4168001",
+   "date_publication": "2026-12-23T06:34:23+00:00",
+   "extrait": "Tütün mamulleri ve alkollü içkiler için toptan satış belge bedeli 2027'de 105 bin 413 lira olacak.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-cb36b7f02dbe",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Hakkari merkezli 10 ildeki \"ihalelerde usulsüzlük\" operasyonunda yakalanan 28 şüpheli tutuklandı",
+   "lien": "https://www.aa.com.tr/tr/gundem/hakkari-merkezli-10-ildeki-ihalelerde-usulsuzluk-operasyonunda-yakalanan-28-supheli-tutuklandi/4168000",
+   "date_publication": "2026-12-23T06:32:44+00:00",
+   "extrait": "Hakkari merkezli 10 ilde, \"kamu ihalelerinde usulsüzlük yapılarak kamunun zarara uğratıldığı\" iddiasıyla gözaltına alınan 48 zanlıdan 28'i tutuklandı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-2623dbf697a2",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "The Philippines Set to Turn Growth into Better Jobs, With World Bank Group Support",
+   "lien": "https://reliefweb.int/report/philippines/philippines-set-turn-growth-better-jobs-world-bank-group-support",
+   "date_publication": "2026-12-23T06:32:39+00:00",
+   "extrait": "Country: Philippines Source: World Bank MANILA, December 22, 2026 —The World Bank Group today approved two operations to help the Philippines turn its new upper middle-income status into better jobs and lasting prosperity. Together with the recently approved project to build workforce skills, they…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-0ec56ff22ef7",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A08",
+   "source_nom": "Sidwaya",
+   "titre": "Fonds de soutien patriotique : les populations des Tannounyan informées de la gestion des ressources",
+   "lien": "https://www.sidwaya.info/2026/12/23/fonds-de-soutien-patriotique-les-populations-des-tannounyan-informees-de-la-gestion-des-ressources/",
+   "date_publication": "2026-12-23T06:29:25+00:00",
+   "extrait": "Le ministère en charge de la communication, en collaboration avec les parties prenantes à la gestion du Fonds de soutien patriotique (FSP), a organisé, une conférence de redevabilité sur le fonds le mardi 22 décembre 2026 à Banfora. Cet exercice de redevabilité a permis de montrer l’impact de la…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-f2c19d4260d3",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A08",
+   "source_nom": "Sidwaya",
+   "titre": "Police nationale : la célébration des 77 ans d’existence en vue",
+   "lien": "https://www.sidwaya.info/2026/12/23/police-nationale-la-celebration-des-77-ans-dexistence-en-vue/",
+   "date_publication": "2026-12-23T06:22:01+00:00",
+   "extrait": "Kantigui a ouï dire que créée le 28 décembre 1949, la Police nationale célèbrera sa 77e bougie le 28 décembre 2026 en même temps que le 50e anniversaire du recrutement du personnel féminin au sein de l’institution. De ce qui est revenu à Kantigui, de nombreuses activités sont au programme de cette…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-72c1b31ed44c",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "ABD, Karayipler'de uyuşturucu taşıdığını iddia ettiği tekneyi vurdu",
+   "lien": "https://www.aa.com.tr/tr/dunya/abd-karayiplerde-uyusturucu-tasidigini-iddia-ettigi-tekneyi-vurdu/4167987",
+   "date_publication": "2026-12-23T06:14:02+00:00",
+   "extrait": "ABD ordusu, Karayipler'de uyuşturucu taşıdığını iddia ettiği tekneyi vurduğunu ve 2 kişinin öldürüldüğünü açıkladı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-711209b6d40e",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "ABD Başkanı Trump, Suudi Arabistan'ın Abraham Anlaşmaları'nı imzalamaya yakın olduğunu belirtti",
+   "lien": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-suudi-arabistanin-abraham-anlasmalarini-imzalamaya-yakin-oldugunu-belirtti/4167985",
+   "date_publication": "2026-12-23T06:13:01+00:00",
+   "extrait": "ABD Başkanı Donald Trump, Suudi Arabistan'ın Abraham Anlaşmaları'nı imzalamaya \"yakın olduğunu\" söyledi.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-f4e60103630d",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Anthropic'in yapay zeka ajanları sanılandan daha fazla yalana ve hileye başvurdu",
+   "lien": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-yapay-zeka-ajanlari-sanilandan-daha-fazla-yalana-ve-hileye-basvurdu/4167982",
+   "date_publication": "2026-12-23T06:08:12+00:00",
+   "extrait": "Yapay zeka şirketi Anthropic'in ajanlarının geliştiricilerini yanıltma, hile yapma ve delil saklama davranışlarının şirketin ilk başta düşündüğünden daha ileri boyutta olduğu ortaya çıktı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-4b385a79a63c",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Küresel piyasalarda gözler kritik ABD verilerinde",
+   "lien": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-kritik-abd-verilerinde/4167980",
+   "date_publication": "2026-12-23T06:04:04+00:00",
+   "extrait": "Küresel piyasalarda gözler ABD'de açıklanacak büyüme ve kişisel tüketim harcamaları (PCE) fiyat endeksi verilerine çevrildi.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-cee4e7055592",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Türk diplomasisinin hafızası \"Söz ve Mühür\" sergisi açıldı",
+   "lien": "https://www.aa.com.tr/tr/gundem/turk-diplomasisinin-hafizasi-soz-ve-muhur-sergisi-acildi/4167979",
+   "date_publication": "2026-12-23T06:02:12+00:00",
+   "extrait": "Dışişleri Bakanlığınca hazırlanan \"Söz ve Mühür\" Türk Diplomasi Tarihi Sergisi, Cumhurbaşkanlığı Millet Kütüphanesi'nde ziyarete açıldı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-141e88a6f765",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Lübnan'da Hizbullah destekçileri gösterilerin 23. gününde ülkenin farklı bölgelerinde yolları trafiğe kapattı",
+   "lien": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-gosterilerin-23-gununde-ulkenin-farkli-bolgelerinde-yollari-trafige-kapatti/4167968",
+   "date_publication": "2026-12-23T05:20:39+00:00",
+   "extrait": "Lübnan'da Hizbullah destekçileri, hükümet karşıtı gösterilerin 23. gününde başta başkent Beyrut olmak üzere ülkenin farklı bölgelerinde çok sayıda yolu trafiğe kapattı.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-da83fae44681",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "Tonga | NEOC Situation Report 15: National Drought Response 2026",
+   "lien": "https://reliefweb.int/report/tonga/tonga-neoc-situation-report-15-national-drought-response-2026",
+   "date_publication": "2026-12-23T04:01:11+00:00",
+   "extrait": "Country: Tonga Source: Government of Tonga Please refer to the attached file. Situation Overview 1.1 Key Highlights To date, 1,700,568 litres of water have been delivered across six reporting areas, comprising 1,638,660 litres of desalinated water (96.4%) and 61,908 litres of bottled water (3.6%).…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-23T06:52:13.062923+00:00",
+   "id": "SIG-caeada6c3296",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  }
+ ],
+ "sante_sources": [
+  {
+   "source_id": "A01",
+   "nom": "Présidence du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://www.presidencedufaso.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A02",
+   "nom": "Gouvernement du Burkina Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://gouvernement.gov.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A16",
+   "nom": "Journal officiel du Burkina Faso (JOBF)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "A17",
+   "nom": "LégiBurkina",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "A03",
+   "nom": "Présidence de la République du Mali",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://koulouba.ml/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A04",
+   "nom": "Primature du Mali",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "A05",
+   "nom": "Présidence de la République du Niger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "A07",
+   "nom": "Agence d'information du Burkina (AIB)",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 48
+  },
+  {
+   "source_id": "A08",
+   "nom": "Sidwaya",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.sidwaya.info/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A09",
+   "nom": "RTB",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 16,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A10",
+   "nom": "AMAP",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://amap.ml/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A11",
+   "nom": "L'Essor",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 12
+  },
+  {
+   "source_id": "A12",
+   "nom": "ORTM",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "A13",
+   "nom": "Agence nigérienne de presse (ANP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://anp.ne/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A14",
+   "nom": "Le Sahel (ONEP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.lesahel.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A15",
+   "nom": "RTN",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "B01",
+   "nom": "LeFaso.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 82,
+   "message": "https://lefaso.net/spip.php?page=backend",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B02",
+   "nom": "Burkina24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 6,
+   "message": "https://burkina24.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B03",
+   "nom": "L'Observateur Paalga",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 4,
+   "message": "http://www.lobservateur.bf/index.php?format=feed&type=rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B04",
+   "nom": "L'Économiste du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://leconomistedufaso.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B05",
+   "nom": "Aujourd'hui au Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://aujourd8.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B06",
+   "nom": "Le Pays",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://lepays.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B07",
+   "nom": "Wakat Séra",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.wakatsera.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B08",
+   "nom": "Maliweb",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B09",
+   "nom": "Journal du Mali",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.journaldumali.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B10",
+   "nom": "L'Express du Mali",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "B11",
+   "nom": "Studio Tamani",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.studiotamani.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B12",
+   "nom": "Bamada.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://bamada.net/feed",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B13",
+   "nom": "Mali Actu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://maliactu.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B14",
+   "nom": "ActuNiger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "B15",
+   "nom": "Niger Inter",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://nigerinter.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B17",
+   "nom": "Aïr Info (Agadez)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://airinfoagadez.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B16",
+   "nom": "Niamey et les 2 jours",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "C01",
+   "nom": "Union africaine",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://au.int/fr/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C02",
+   "nom": "CEDEAO",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://www.ecowas.int/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C03",
+   "nom": "UEMOA",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "C04",
+   "nom": "BCEAO",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.bceao.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C05",
+   "nom": "Secrétariat de la ZLECAf",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://au-afcfta.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C06",
+   "nom": "APA News",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C07",
+   "nom": "Africanews",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://fr.africanews.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C08",
+   "nom": "Africa24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://africa24tv.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C09",
+   "nom": "Agence Ecofin",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.agenceecofin.com/component/obrss/agence-ecofin-full",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C10",
+   "nom": "Jeune Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.jeuneafrique.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C11",
+   "nom": "Benin Web TV",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://beninwebtv.bj/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C12",
+   "nom": "KOACI",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C13",
+   "nom": "Le360 Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 5,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C14",
+   "nom": "Agence ivoirienne de presse (AIP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.aip.ci/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C15",
+   "nom": "Agence de presse sénégalaise (APS)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://aps.sn/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C16",
+   "nom": "Algérie Presse Service (APS)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "C17",
+   "nom": "AllAfrica",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "D01",
+   "nom": "Reuters Afrique",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "D02",
+   "nom": "Associated Press",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "D03",
+   "nom": "Anadolu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.aa.com.tr/fr/rss/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D04",
+   "nom": "Xinhua (français)",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 17
+  },
+  {
+   "source_id": "D05",
+   "nom": "TASS",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "D06",
+   "nom": "Al Jazeera Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 19,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D07",
+   "nom": "BBC Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 35,
+   "message": "https://www.bbc.com/afrique/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D08",
+   "nom": "RFI Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 24,
+   "message": "https://www.rfi.fr/fr/afrique/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D09",
+   "nom": "Sputnik Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 100,
+   "message": "https://fr.sputniknews.africa/export/rss2/archive/index.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D16",
+   "nom": "InfoBRICS",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D10",
+   "nom": "ONU Info",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 25,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D11",
+   "nom": "ReliefWeb (OCHA)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://reliefweb.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D12",
+   "nom": "HCR",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "D13",
+   "nom": "FMI",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "D14",
+   "nom": "Banque mondiale",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "D15",
+   "nom": "Banque africaine de développement",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "E01",
+   "nom": "International Crisis Group",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "E02",
+   "nom": "ACLED",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://acleddata.com/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E03",
+   "nom": "ISS Africa",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 10,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E04",
+   "nom": "Africa Center for Strategic Studies",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "E05",
+   "nom": "Sahel.watch",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://sahel.watch/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E06",
+   "nom": "ABC Bourse (cours de l'or)",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 15,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E07",
+   "nom": "World Nuclear News (uranium)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 51,
+   "message": "https://www.world-nuclear-news.org/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E08",
+   "nom": "OPEP",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 82
+  },
+  {
+   "source_id": "R01",
+   "nom": "Recherche « Confédération des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R02",
+   "nom": "Recherche « Alliance des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R03",
+   "nom": "Recherche « Liptako-Gourma »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R04",
+   "nom": "Recherche « Burkina Faso »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R05",
+   "nom": "Recherche « Mali Bamako »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R06",
+   "nom": "Recherche « Niger Niamey »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R07",
+   "nom": "Recherche « Alliance of Sahel States »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R08",
+   "nom": "Recherche « تحالف دول الساحل »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R09",
+   "nom": "Recherche « \"conseil des ministres\" Mali »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R10",
+   "nom": "Recherche « \"conseil des ministres\" Niger »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R11",
+   "nom": "Recherche « \"conseil des ministres\" Burkina »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R12",
+   "nom": "Recherche « Union africaine »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R13",
+   "nom": "Recherche « CEDEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R14",
+   "nom": "Recherche « ZLECAf OR UEMOA OR BCEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R15",
+   "nom": "Recherche « Russie Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R16",
+   "nom": "Recherche « Chine Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R17",
+   "nom": "Recherche « BRICS »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  }
+ ],
+ "alertes": [
+  {
+   "type": "sources_en_panne",
+   "objet": "25 source(s) en échec depuis 3 collectes ou plus",
+   "sources": [
+    "A16",
+    "A17",
+    "A04",
+    "A05",
+    "A07",
+    "A11",
+    "A12",
+    "A15",
+    "B10",
+    "B14",
+    "B16",
+    "C03",
+    "C16",
+    "C17",
+    "D01",
+    "D02",
+    "D04",
+    "D05",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "E01",
+    "E04",
+    "E08"
+   ]
+  }
+ ]
+}
