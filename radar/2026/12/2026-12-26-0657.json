@@ -1,0 +1,2738 @@
+{
+ "schema": "coses-veille/edition@1",
+ "edition": "2026-12-26",
+ "origine": "radar",
+ "mode": 1,
+ "version_radar": "2026.12.03.1",
+ "genere_le": "2026-12-26T06:57:54.149964+00:00",
+ "periode": {
+  "debut": "2026-12-24T06:57:54.149964+00:00",
+  "fin": "2026-12-26T06:57:54.149964+00:00"
+ },
+ "bilan_hebdomadaire": false,
+ "evenements": [
+  {
+   "id": "EVT-001",
+   "titre": "Campagne Numérique de Vaccination au Niger",
+   "rubrique": "NE",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "NE"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-26T06:30:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence nigérienne de presse (ANP)",
+     "lien": "https://anp.ne/campagne-numerique-de-vaccination-au-niger-3/",
+     "date": "2026-12-26T06:30:00+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-4846b22079ab"
+   ]
+  },
+  {
+   "id": "EVT-002",
+   "titre": "Macron condamne une attaque de Boko Haram au Tchad",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/france/macron-condamne-une-attaque-de-boko-haram-au-tchad/4171419",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-d20e8b758ae5"
+   ]
+  },
+  {
+   "id": "EVT-003",
+   "titre": "Soudan : l’armée affirme avoir repoussé une attaque des FSR lancée depuis l’Éthiopie",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/afrique/soudan-l-armée-affirme-avoir-repoussé-une-attaque-des-fsr-lancée-depuis-l-éthiopie/4170809",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-9f3dfcc811aa"
+   ]
+  },
+  {
+   "id": "EVT-004",
+   "titre": "Le président Erdogan participe à la cérémonie officielle d’accueil du sommet des dirigeants du G20",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "A_confederation"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/vg/galerie-de-vidéos/le-président-erdogan-participe-à-la-cérémonie-officielle-d-accueil-du-sommet-des-dirigeants-du-g20/159808",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-113e28c77484"
+   ]
+  },
+  {
+   "id": "EVT-005",
+   "titre": "Attaque contre une mosquée aux États-Unis : Mélenchon dénonce un crime commis au nom du suprémacisme blanc",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/pg/galerie-de-photos/attaque-contre-une-mosquée-aux-états-unis-mélenchon-dénonce-un-crime-commis-au-nom-du-suprémacisme-blanc-/171050",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-dfa8d6794a36"
+   ]
+  },
+  {
+   "id": "EVT-006",
+   "titre": "Malgré les attaques israéliennes, les chrétiens palestiniens accueillent Noël avec un message d’amour et de paix",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/pg/galerie-de-photos/malgré-les-attaques-israéliennes-les-chrétiens-palestiniens-accueillent-noël-avec-un-message-d-amour-et-de-paix/170813",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-ceb1bad89060"
+   ]
+  },
+  {
+   "id": "EVT-007",
+   "titre": "A54 Voa Streaming Mag. Actualités 30 min 2023 | CANAL+ Burkina Faso",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-26T06:09:41+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "CANAL+",
+     "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pRldFR3lkZlBfN2pYTmdiNUpxRnUxWUxIYXNOYWwtdC1QQVh1WjN2RW9rczNoZlUwUkZwUHg0SThQQ2VqUjhyaHVIRUtOTS1oYi1XTGk2QTNpS21xWUFtaVlhU3VfZWpSVlhUX3V4S19odw?oc=5",
+     "date": "2026-12-26T06:09:41+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-bd5ffea7c505"
+   ]
+  },
+  {
+   "id": "EVT-008",
+   "titre": "Mali : Excédent commercial historique et réformes",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "KAMA",
+    "ML"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-26T06:50:41+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/mali-excedent-commercial-historique-et-reformes/",
+     "date": "2026-12-26T06:50:41+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-1108fe934d9d"
+   ]
+  },
+  {
+   "id": "EVT-009",
+   "titre": "Soudan : Plus de 378 000 déplacés dans le Nil Bleu",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "KAMA",
+    "ML"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-26T06:36:19+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/soudan-plus-de-378-000-deplaces-dans-le-nil-bleu/",
+     "date": "2026-12-26T06:36:19+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-e644a0418424"
+   ]
+  },
+  {
+   "id": "EVT-010",
+   "titre": "Mali : Contrôle renforcé sur la sécurité privée",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-26T06:26:40+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/mali-controle-renforce-sur-la-securite-privee/",
+     "date": "2026-12-26T06:26:40+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-17c945dfa0a6"
+   ]
+  },
+  {
+   "id": "EVT-011",
+   "titre": "Bamako : à la 6e Nuit des Tounkarankés, Balla Sissoko salue l’apport de la diaspora",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-26T06:09:17+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/bamako-nuit-tounkarankes-balla-sissoko-diaspora-24-decembre-2026/",
+     "date": "2026-12-26T06:09:17+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-dfdcd13bdd90"
+   ]
+  },
+  {
+   "id": "EVT-012",
+   "titre": "Alger et Niamey renforcent leur alliance sécuritaire",
+   "rubrique": "NE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "KAMA",
+    "NE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-26T06:25:47+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Algérie Aujourd'hui",
+     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaVRoekF6YzE0X25DR1VmTUNfUzFyaVNPLVZ6R1NOSmdqR3c3LXJQTEljaU5KWE8zdUxtc2ZuOU5XblF6Y1JiNkRTQUU1RjZCWEZESTFicEpKTmIwdnlDMy1naTF0N3Y2RkVMVnVXbG9xRXZUOFVWMW1MNWRNek5PdjJ3N2pnUDhQLXBz?oc=5",
+     "date": "2026-12-26T06:25:47+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-146cd4bde40b"
+   ]
+  },
+  {
+   "id": "EVT-013",
+   "titre": "Soudan-Éthiopie : une réunion d’urgence du Conseil de sécurité annoncée lundi",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite",
+    "C_diplomatie"
+   ],
+   "date_evenement": "2026-12-26T06:40:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Benin Web TV",
+     "lien": "https://beninwebtv.bj/soudan-ethiopie-une-reunion-durgence-du-conseil-de-securite-annoncee-lundi/",
+     "date": "2026-12-26T06:40:00+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-f0e5d1611085"
+   ]
+  },
+  {
+   "id": "EVT-014",
+   "titre": "Tensions entre le Soudan et l’Éthiopie : réunion d’urgence du Conseil de sécurité de l’ONU lundi",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite",
+    "C_diplomatie"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/monde/tensions-entre-le-soudan-et-l-éthiopie-réunion-d-urgence-du-conseil-de-sécurité-de-l-onu-lundi/4171338",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-b193c4ec1834"
+   ]
+  },
+  {
+   "id": "EVT-015",
+   "titre": "Du Bronx à La Nouvelle-Orléans, la cuisine ouest-africaine gagne les tables des États-Unis",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-26T06:17:30+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "RFI Afrique",
+     "lien": "https://www.rfi.fr/fr/culture/20261226-restaurants-africains-eats-unis-essor-cuisine-ouest-africaine",
+     "date": "2026-12-26T06:17:30+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-debc5ac9fce0"
+   ]
+  },
+  {
+   "id": "EVT-016",
+   "titre": "Le Canada condamne Moscou après la destruction par la Finlande d’un missile de croisière présumé russe",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/politique/le-canada-condamne-moscou-après-la-destruction-par-la-finlande-d-un-missile-de-croisière-présumé-russe/4171487",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-a4b085abb9c3"
+   ]
+  },
+  {
+   "id": "EVT-017",
+   "titre": "États-Unis : la FAA réoriente des vols vers la Floride en invoquant des « opérations spéciales » près de Cuba",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/monde/états-unis-la-faa-réoriente-des-vols-vers-la-floride-en-invoquant-des-opérations-spéciales-près-de-cuba/4171476",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-bacbcd09ce08"
+   ]
+  },
+  {
+   "id": "EVT-018",
+   "titre": "Un séisme de magnitude 5,5 frappe l’île indonésienne de Sulawesi",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/monde/un-séisme-de-magnitude-5-5-frappe-l-île-indonésienne-de-sulawesi/4171475",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-137edf733255"
+   ]
+  },
+  {
+   "id": "EVT-019",
+   "titre": "Trump envisage de renforcer la pression sur Cuba, sans exclure une intervention militaire",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/politique/trump-envisage-de-renforcer-la-pression-sur-cuba-sans-exclure-une-intervention-militaire/4171350",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-e0f2ec910faf"
+   ]
+  },
+  {
+   "id": "EVT-020",
+   "titre": "La France dénonce les « actions irresponsables » de la Russie après la violation de l’espace aérien finlandais",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/politique/la-france-dénonce-les-actions-irresponsables-de-la-russie-après-la-violation-de-l-espace-aérien-finlandais/4171348",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-750873f33541"
+   ]
+  },
+  {
+   "id": "EVT-021",
+   "titre": "Les catastrophes naturelles, notamment les séismes, les inondations et les glissements de terrain, ont fait des milliers de morts en 2026",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/info/infographie/55556",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-2cfc2e4f8f7e"
+   ]
+  },
+  {
+   "id": "EVT-022",
+   "titre": "Au moins 14 personnes, principalement des femmes et des enfants, ont péri dans le naufrage d’une embarcation transportant 49 migrants au large de Lampedusa, en Italie, après avoir heurté des rochers",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/info/infographie/55443",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-07cd49c3bd46"
+   ]
+  },
+  {
+   "id": "EVT-023",
+   "titre": "304 millions de personnes vivent hors de leur pays de naissance",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/info/infographie/55417",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-e211c6e576e7"
+   ]
+  },
+  {
+   "id": "EVT-024",
+   "titre": "Syrie : l’armée israélienne frappe un site de l’ONU sur le mont Hermon",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite",
+    "C_diplomatie"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/info/infographie/55406",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-e913ded30b27"
+   ]
+  },
+  {
+   "id": "EVT-025",
+   "titre": "Liban : le président français Emmanuel Macron reçu à Beyrouth par le président libanais Joseph Aoun",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/vg/galerie-de-vidéos/liban-le-président-francais-emmanuel-macron-recu-à-beyrouth-par-le-président-libanais-joseph-aoun/160169",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-2ad160974dc8"
+   ]
+  },
+  {
+   "id": "EVT-026",
+   "titre": "Türkiye : essai réussi pour le système de défense aérienne SIPER Urun-2",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/vg/galerie-de-vidéos/turkiye-essai-réussi-pour-le-système-de-défense-aérienne-siper-urun-2/159874",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-d345b9a1ce6c"
+   ]
+  },
+  {
+   "id": "EVT-027",
+   "titre": "G20 : Erdogan participe au dîner officiel organisé en l’honneur des dirigeants mondiaux",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/vg/galerie-de-vidéos/g20-erdogan-participe-au-dîner-officiel-organisé-en-l-honneur-des-dirigeants-mondiaux/159822",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-e8f4ffa3f04c"
+   ]
+  },
+  {
+   "id": "EVT-028",
+   "titre": "Yémen : l’armée affirme avoir « neutralisé » 987 combattants et commandants houthis",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/la-coupe-du-monde-2026/yémen-l-armée-affirme-avoir-neutralisé-987-combattants-et-commandants-houthis/4171270",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-1ec7becad407"
+   ]
+  },
+  {
+   "id": "EVT-029",
+   "titre": "Tempêtes hivernales : 22 Palestiniens morts à Gaza, tandis que les inondations menacent 400 000 autres personnes",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/monde/tempêtes-hivernales-22-palestiniens-morts-à-gaza-tandis-que-les-inondations-menacent-400-000-autres-personnes/4170116",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-6e7a59ac2492"
+   ]
+  },
+  {
+   "id": "EVT-030",
+   "titre": "Trêve de Noël : la Russie et l’Ukraine échangent les corps de 273 soldats",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/monde/trêve-de-noël-la-russie-et-l-ukraine-échangent-les-corps-de-273-soldats/4170015",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-484957cc4dc5"
+   ]
+  },
+  {
+   "id": "EVT-031",
+   "titre": "Japon : les numéros d’identification nationale de 9 000 personnes potentiellement divulgués",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/monde/japon-les-numéros-d-identification-nationale-de-9-000-personnes-potentiellement-divulgués/4171125",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-2122b26a7022"
+   ]
+  },
+  {
+   "id": "EVT-032",
+   "titre": "Anadolu annonce le jury de l’édition 2027 des Istanbul Photo Awards",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/art-et-culture/anadolu-annonce-le-jury-de-l-édition-2027-des-istanbul-photo-awards/4171117",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-04716c4004ff"
+   ]
+  },
+  {
+   "id": "EVT-033",
+   "titre": "France : une sénatrice appelle à accélérer l’encadrement des jouets intégrant l’intelligence artificielle",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/science-et-technologie/france-une-sénatrice-appelle-à-accélérer-l-encadrement-des-jouets-intégrant-l-intelligence-artificielle/4171111",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-617d112eee3a"
+   ]
+  },
+  {
+   "id": "EVT-034",
+   "titre": "Ebola : le bilan s’alourdit à 6 959 morts dans cinq pays",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/sante/ebola-le-bilan-s-alourdit-à-6-959-morts-dans-cinq-pays/4171076",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-b7d57b40b212"
+   ]
+  },
+  {
+   "id": "EVT-035",
+   "titre": "France : une fusillade fait un mort et un blessé grave à Villejuif",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/france/france-une-fusillade-fait-un-mort-et-un-blessé-grave-à-villejuif/4171075",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-3ee849e17f38"
+   ]
+  },
+  {
+   "id": "EVT-036",
+   "titre": "Le bitcoin franchit le seuil des 50 000 dollars, porté par le rebond de Noël",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/économie/le-bitcoin-franchit-le-seuil-des-50-000-dollars-porté-par-le-rebond-de-noël/4171044",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-f5b5165abbfe"
+   ]
+  },
+  {
+   "id": "EVT-037",
+   "titre": "La Finlande convoque l’ambassadeur de Russie après la violation de son espace aérien",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/monde/la-finlande-convoque-l-ambassadeur-de-russie-après-la-violation-de-son-espace-aérien/4171039",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-afadd6ecb810"
+   ]
+  },
+  {
+   "id": "EVT-038",
+   "titre": "Trump promet de durcir la lutte contre l’immigration illégale dans son message de Noël",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/monde/trump-promet-de-durcir-la-lutte-contre-l-immigration-illégale-dans-son-message-de-noël/4171259",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-a07602f79971"
+   ]
+  },
+  {
+   "id": "EVT-039",
+   "titre": "La Russie affirme avoir déjoué un attentat visant un haut responsable militaire à Moscou",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/fr/monde/la-russie-affirme-avoir-déjoué-un-attentat-visant-un-haut-responsable-militaire-à-moscou/4170874",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-30100eeab78c"
+   ]
+  },
+  {
+   "id": "EVT-040",
+   "titre": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Al Jazeera Afrique",
+     "lien": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-d9a50a43c1b6"
+   ]
+  },
+  {
+   "id": "EVT-041",
+   "titre": "L'information à la carte",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-26T06:32:45+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "CANAL+",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdTlpUlc5aTU1alhVUU9KdUZMYjVTWUFXeU96WFlPeFU0QkRjSmRlcWsyUm5pUG8tcGlrZ2pRM21hQkJqWHlSOHRPOV9uNGtydTlibjBYa0hOUWZNdDg4SV9FNHcxb0JQbXV6R0M5X3VFR244TlF6empwcHhobGdaencycnBFOWdVaWJuaQ?oc=5",
+     "date": "2026-12-26T06:32:45+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-1bbcdc17e07e"
+   ]
+  }
+ ],
+ "publications": [
+  {
+   "id": "2026-12-26-RADAR-REVUE",
+   "type": "revue_de_presse",
+   "origine": "radar",
+   "canaux": [
+    "telegram_chaine"
+   ],
+   "titre": "Revue de presse du Radar",
+   "texte": "📡 COSES VEILLE — Revue de presse du samedi 26 décembre 2026\nÉdition automatique du Radar : titres, extraits et liens des sources, sans commentaire.\n\nVoici les titres du jour dans l'espace AES, en Kama (Afrique) et dans le monde.\n\n🔴 BURKINA FASO\n• A54 Voa Streaming Mag. Actualités 30 min 2023 | CANAL+ Burkina Faso\n  CANAL+ — https://news.google.com/rss/articles/CBMickFVX3lxTE1pRldFR3lkZlBfN2pYTmdiNUpxRnUxWUxIYXNOYWwtdC1QQVh1WjN2RW9rczNoZlUwUkZwUHg0SThQQ2VqUjhyaHVIRUtOTS1oYi1XTGk2QTNpS21xWUFtaVlhU3VfZWpSVlhUX3V4S19odw?oc=5\n\n🟢 MALI\n• Mali : Excédent commercial historique et réformes\n  Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Mali : Excédent commercial historique et réformes Selon les chiffres dévoilés le jeudi 17 décembre 2026 par la Banque centrale…\n  Mali Actu — https://maliactu.net/mali-excedent-commercial-historique-et-reformes/\n• Soudan : Plus de 378 000 déplacés dans le Nil Bleu\n  Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Soudan : Plus de 378 000 déplacés dans le Nil Bleu La dégradation sécuritaire dans le sud-est du Soudan provoque une…\n  Mali Actu — https://maliactu.net/soudan-plus-de-378-000-deplaces-dans-le-nil-bleu/\n• Mali : Contrôle renforcé sur la sécurité privée\n  Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Mali : Contrôle renforcé sur la sécurité privée Le gouvernement malien passe à l’étape supérieure pour assainir et encadrer le…\n  Mali Actu — https://maliactu.net/mali-controle-renforce-sur-la-securite-privee/\n• Bamako : à la 6e Nuit des Tounkarankés, Balla Sissoko salue l’apport de la diaspora\n  Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Bamako : à la 6e Nuit des Tounkarankés, Balla Sissoko salue l’apport de la diaspora La Nuit du Migrant, couplée à la 6e Nuit…\n  Mali Actu — https://maliactu.net/bamako-nuit-tounkarankes-balla-sissoko-diaspora-24-decembre-2026/\n\n🟠 NIGER\n• Campagne Numérique de Vaccination au Niger\n  Une rumeur n’a ni visage ni preuve. Mais elle a un téléphone. Mariama a reçu un vocal inquiétant sur la vaccination de son bébé. Regardez comment Moussa, relais communautaire, lui explique les 14 boucliers qui…\n  Agence nigérienne de presse (ANP) — https://anp.ne/campagne-numerique-de-vaccination-au-niger-3/\n• Alger et Niamey renforcent leur alliance sécuritaire\n  L'Algérie Aujourd'hui — https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaVRoekF6YzE0X25DR1VmTUNfUzFyaVNPLVZ6R1NOSmdqR3c3LXJQTEljaU5KWE8zdUxtc2ZuOU5XblF6Y1JiNkRTQUU1RjZCWEZESTFicEpKTmIwdnlDMy1naTF0N3Y2RkVMVnVXbG9xRXZUOFVWMW1MNWRNek5PdjJ3N2pnUDhQLXBz?oc=5\n\n🌍 KAMA\n• Macron condamne une attaque de Boko Haram au Tchad\n  Anadolu — https://www.aa.com.tr/fr/france/macron-condamne-une-attaque-de-boko-haram-au-tchad/4171419\n• Soudan : l’armée affirme avoir repoussé une attaque des FSR lancée depuis l’Éthiopie\n  Anadolu — https://www.aa.com.tr/fr/afrique/soudan-l-armée-affirme-avoir-repoussé-une-attaque-des-fsr-lancée-depuis-l-éthiopie/4170809\n\n🌐 MONDE\n• Le président Erdogan participe à la cérémonie officielle d’accueil du sommet des dirigeants du G20\n  Anadolu — https://www.aa.com.tr/fr/vg/galerie-de-vidéos/le-président-erdogan-participe-à-la-cérémonie-officielle-d-accueil-du-sommet-des-dirigeants-du-g20/159808\n• Attaque contre une mosquée aux États-Unis : Mélenchon dénonce un crime commis au nom du suprémacisme blanc\n  Anadolu — https://www.aa.com.tr/fr/pg/galerie-de-photos/attaque-contre-une-mosquée-aux-états-unis-mélenchon-dénonce-un-crime-commis-au-nom-du-suprémacisme-blanc-/171050\n• Malgré les attaques israéliennes, les chrétiens palestiniens accueillent Noël avec un message d’amour et de paix\n  Anadolu — https://www.aa.com.tr/fr/pg/galerie-de-photos/malgré-les-attaques-israéliennes-les-chrétiens-palestiniens-accueillent-noël-avec-un-message-d-amour-et-de-paix/170813\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  },
+  {
+   "id": "2026-12-26-RADAR-INVITES",
+   "type": "message_invites",
+   "origine": "radar",
+   "canaux": [
+    "whatsapp",
+    "facebook"
+   ],
+   "titre": "À la une (invités)",
+   "texte": "📡 COSES VEILLE — 26 décembre 2026\n\nÀ la une aujourd'hui dans l'espace AES et en Kama (Afrique) :\n\n🟢 Campagne Numérique de Vaccination au Niger\n🟢 Macron condamne une attaque de Boko Haram au Tchad\n🟢 Soudan : l’armée affirme avoir repoussé une attaque des FSR lancée depuis l’Éthiopie\n\nTous les titres et les liens des sources sur notre chaîne Telegram : lien ci-dessous 👇\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  }
+ ],
+ "signaux": [
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Mali : Excédent commercial historique et réformes",
+   "lien": "https://maliactu.net/mali-excedent-commercial-historique-et-reformes/",
+   "date_publication": "2026-12-26T06:50:41+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Mali : Excédent commercial historique et réformes Selon les chiffres dévoilés le jeudi 17 décembre 2026 par la Banque centrale des États de l’Afrique de l’Ouest (BCEAO), le Mali a dégagé un… Mali : Excédent…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-1108fe934d9d",
+   "pays": [
+    "ML",
+    "KAMA"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C11",
+   "source_nom": "Benin Web TV",
+   "titre": "Soudan-Éthiopie : une réunion d’urgence du Conseil de sécurité annoncée lundi",
+   "lien": "https://beninwebtv.bj/soudan-ethiopie-une-reunion-durgence-du-conseil-de-securite-annoncee-lundi/",
+   "date_publication": "2026-12-26T06:40:00+00:00",
+   "extrait": "Les tensions à la frontière entre les deux pays doivent être examinées le 28 décembre à New York, après deux démarches de Khartoum auprès de l’ONU.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-f0e5d1611085",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite",
+    "C_diplomatie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Soudan : Plus de 378 000 déplacés dans le Nil Bleu",
+   "lien": "https://maliactu.net/soudan-plus-de-378-000-deplaces-dans-le-nil-bleu/",
+   "date_publication": "2026-12-26T06:36:19+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Soudan : Plus de 378 000 déplacés dans le Nil Bleu La dégradation sécuritaire dans le sud-est du Soudan provoque une accélération préoccupante des déplacements forcés de populations. Selon un rapport de…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-e644a0418424",
+   "pays": [
+    "ML",
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A13",
+   "source_nom": "Agence nigérienne de presse (ANP)",
+   "titre": "Campagne Numérique de Vaccination au Niger",
+   "lien": "https://anp.ne/campagne-numerique-de-vaccination-au-niger-3/",
+   "date_publication": "2026-12-26T06:30:00+00:00",
+   "extrait": "Une rumeur n’a ni visage ni preuve. Mais elle a un téléphone. Mariama a reçu un vocal inquiétant sur la vaccination de son bébé. Regardez comment Moussa, relais communautaire, lui explique les 14 boucliers qui protègent Harouna. Le vaccin est gratuit et disponible partout. Vérifiez le carnet de…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "NE",
+   "methode": "rss",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-4846b22079ab",
+   "pays": [
+    "NE"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Mali : Contrôle renforcé sur la sécurité privée",
+   "lien": "https://maliactu.net/mali-controle-renforce-sur-la-securite-privee/",
+   "date_publication": "2026-12-26T06:26:40+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Mali : Contrôle renforcé sur la sécurité privée Le gouvernement malien passe à l’étape supérieure pour assainir et encadrer le secteur de la sécurité privée. Dans une lettre-circulaire N° 4213/MSPC-SG…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-17c945dfa0a6",
+   "pays": [
+    "ML"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R06",
+   "source_nom": "L'Algérie Aujourd'hui",
+   "titre": "Alger et Niamey renforcent leur alliance sécuritaire",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaVRoekF6YzE0X25DR1VmTUNfUzFyaVNPLVZ6R1NOSmdqR3c3LXJQTEljaU5KWE8zdUxtc2ZuOU5XblF6Y1JiNkRTQUU1RjZCWEZESTFicEpKTmIwdnlDMy1naTF0N3Y2RkVMVnVXbG9xRXZUOFVWMW1MNWRNek5PdjJ3N2pnUDhQLXBz?oc=5",
+   "date_publication": "2026-12-26T06:25:47+00:00",
+   "extrait": "Alger et Niamey renforcent leur alliance sécuritaire L'Algérie Aujourd'hui",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-146cd4bde40b",
+   "pays": [
+    "NE",
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D08",
+   "source_nom": "RFI Afrique",
+   "titre": "Du Bronx à La Nouvelle-Orléans, la cuisine ouest-africaine gagne les tables des États-Unis",
+   "lien": "https://www.rfi.fr/fr/culture/20261226-restaurants-africains-eats-unis-essor-cuisine-ouest-africaine",
+   "date_publication": "2026-12-26T06:17:30+00:00",
+   "extrait": "Thiéboudiène, Yassa ou Mafé ont le vent en poupe de ce côté de l’Atlantique. De plus en plus présentes dans les habitudes alimentaires aux États-Unis, les cuisines d’Afrique de l’Ouest gagnent une place importante et leur exposition dans l’immense diversité gastronomique du pays avance à grands…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-debc5ac9fce0",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "CANAL+",
+   "titre": "A54 Voa Streaming Mag. Actualités 30 min 2023 | CANAL+ Burkina Faso",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pRldFR3lkZlBfN2pYTmdiNUpxRnUxWUxIYXNOYWwtdC1QQVh1WjN2RW9rczNoZlUwUkZwUHg0SThQQ2VqUjhyaHVIRUtOTS1oYi1XTGk2QTNpS21xWUFtaVlhU3VfZWpSVlhUX3V4S19odw?oc=5",
+   "date_publication": "2026-12-26T06:09:41+00:00",
+   "extrait": "A54 Voa Streaming Mag. Actualités 30 min 2023 | CANAL+ Burkina Faso CANAL+",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-bd5ffea7c505",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Bamako : à la 6e Nuit des Tounkarankés, Balla Sissoko salue l’apport de la diaspora",
+   "lien": "https://maliactu.net/bamako-nuit-tounkarankes-balla-sissoko-diaspora-24-decembre-2026/",
+   "date_publication": "2026-12-26T06:09:17+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Bamako : à la 6e Nuit des Tounkarankés, Balla Sissoko salue l’apport de la diaspora La Nuit du Migrant, couplée à la 6e Nuit des Tounkarankés, s’est tenue le 24 décembre 2026 à Bamako. Son parrain, Balla…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-dfdcd13bdd90",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Le Canada condamne Moscou après la destruction par la Finlande d’un missile de croisière présumé russe",
+   "lien": "https://www.aa.com.tr/fr/politique/le-canada-condamne-moscou-après-la-destruction-par-la-finlande-d-un-missile-de-croisière-présumé-russe/4171487",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-a4b085abb9c3",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "États-Unis : la FAA réoriente des vols vers la Floride en invoquant des « opérations spéciales » près de Cuba",
+   "lien": "https://www.aa.com.tr/fr/monde/états-unis-la-faa-réoriente-des-vols-vers-la-floride-en-invoquant-des-opérations-spéciales-près-de-cuba/4171476",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-bacbcd09ce08",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Macron condamne une attaque de Boko Haram au Tchad",
+   "lien": "https://www.aa.com.tr/fr/france/macron-condamne-une-attaque-de-boko-haram-au-tchad/4171419",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-d20e8b758ae5",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": [
+    "attaque"
+   ]
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "La France dénonce les « actions irresponsables » de la Russie après la violation de l’espace aérien finlandais",
+   "lien": "https://www.aa.com.tr/fr/politique/la-france-dénonce-les-actions-irresponsables-de-la-russie-après-la-violation-de-l-espace-aérien-finlandais/4171348",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-750873f33541",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Tensions entre le Soudan et l’Éthiopie : réunion d’urgence du Conseil de sécurité de l’ONU lundi",
+   "lien": "https://www.aa.com.tr/fr/monde/tensions-entre-le-soudan-et-l-éthiopie-réunion-d-urgence-du-conseil-de-sécurité-de-l-onu-lundi/4171338",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-b193c4ec1834",
+   "pays": [
+    "KAMA",
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite",
+    "C_diplomatie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Syrie : l’armée israélienne frappe un site de l’ONU sur le mont Hermon",
+   "lien": "https://www.aa.com.tr/fr/info/infographie/55406",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-e913ded30b27",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite",
+    "C_diplomatie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Türkiye : essai réussi pour le système de défense aérienne SIPER Urun-2",
+   "lien": "https://www.aa.com.tr/fr/vg/galerie-de-vidéos/turkiye-essai-réussi-pour-le-système-de-défense-aérienne-siper-urun-2/159874",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-d345b9a1ce6c",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "G20 : Erdogan participe au dîner officiel organisé en l’honneur des dirigeants mondiaux",
+   "lien": "https://www.aa.com.tr/fr/vg/galerie-de-vidéos/g20-erdogan-participe-au-dîner-officiel-organisé-en-l-honneur-des-dirigeants-mondiaux/159822",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-e8f4ffa3f04c",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Le président Erdogan participe à la cérémonie officielle d’accueil du sommet des dirigeants du G20",
+   "lien": "https://www.aa.com.tr/fr/vg/galerie-de-vidéos/le-président-erdogan-participe-à-la-cérémonie-officielle-d-accueil-du-sommet-des-dirigeants-du-g20/159808",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-113e28c77484",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "A_confederation"
+   ],
+   "mots_forts": [
+    "sommet"
+   ]
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Yémen : l’armée affirme avoir « neutralisé » 987 combattants et commandants houthis",
+   "lien": "https://www.aa.com.tr/fr/la-coupe-du-monde-2026/yémen-l-armée-affirme-avoir-neutralisé-987-combattants-et-commandants-houthis/4171270",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-1ec7becad407",
+   "pays": [],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Tempêtes hivernales : 22 Palestiniens morts à Gaza, tandis que les inondations menacent 400 000 autres personnes",
+   "lien": "https://www.aa.com.tr/fr/monde/tempêtes-hivernales-22-palestiniens-morts-à-gaza-tandis-que-les-inondations-menacent-400-000-autres-personnes/4170116",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-6e7a59ac2492",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Trêve de Noël : la Russie et l’Ukraine échangent les corps de 273 soldats",
+   "lien": "https://www.aa.com.tr/fr/monde/trêve-de-noël-la-russie-et-l-ukraine-échangent-les-corps-de-273-soldats/4170015",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-484957cc4dc5",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Japon : les numéros d’identification nationale de 9 000 personnes potentiellement divulgués",
+   "lien": "https://www.aa.com.tr/fr/monde/japon-les-numéros-d-identification-nationale-de-9-000-personnes-potentiellement-divulgués/4171125",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-2122b26a7022",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "France : une sénatrice appelle à accélérer l’encadrement des jouets intégrant l’intelligence artificielle",
+   "lien": "https://www.aa.com.tr/fr/science-et-technologie/france-une-sénatrice-appelle-à-accélérer-l-encadrement-des-jouets-intégrant-l-intelligence-artificielle/4171111",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-617d112eee3a",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "France : une fusillade fait un mort et un blessé grave à Villejuif",
+   "lien": "https://www.aa.com.tr/fr/france/france-une-fusillade-fait-un-mort-et-un-blessé-grave-à-villejuif/4171075",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-3ee849e17f38",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "La Finlande convoque l’ambassadeur de Russie après la violation de son espace aérien",
+   "lien": "https://www.aa.com.tr/fr/monde/la-finlande-convoque-l-ambassadeur-de-russie-après-la-violation-de-son-espace-aérien/4171039",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-afadd6ecb810",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "La Russie affirme avoir déjoué un attentat visant un haut responsable militaire à Moscou",
+   "lien": "https://www.aa.com.tr/fr/monde/la-russie-affirme-avoir-déjoué-un-attentat-visant-un-haut-responsable-militaire-à-moscou/4170874",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-30100eeab78c",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Soudan : l’armée affirme avoir repoussé une attaque des FSR lancée depuis l’Éthiopie",
+   "lien": "https://www.aa.com.tr/fr/afrique/soudan-l-armée-affirme-avoir-repoussé-une-attaque-des-fsr-lancée-depuis-l-éthiopie/4170809",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-9f3dfcc811aa",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": [
+    "attaque"
+   ]
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Attaque contre une mosquée aux États-Unis : Mélenchon dénonce un crime commis au nom du suprémacisme blanc",
+   "lien": "https://www.aa.com.tr/fr/pg/galerie-de-photos/attaque-contre-une-mosquée-aux-états-unis-mélenchon-dénonce-un-crime-commis-au-nom-du-suprémacisme-blanc-/171050",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-dfa8d6794a36",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": [
+    "attaque"
+   ]
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Malgré les attaques israéliennes, les chrétiens palestiniens accueillent Noël avec un message d’amour et de paix",
+   "lien": "https://www.aa.com.tr/fr/pg/galerie-de-photos/malgré-les-attaques-israéliennes-les-chrétiens-palestiniens-accueillent-noël-avec-un-message-d-amour-et-de-paix/170813",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-ceb1bad89060",
+   "pays": [],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": [
+    "attaque"
+   ]
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "CANAL+",
+   "titre": "L'information à la carte",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdTlpUlc5aTU1alhVUU9KdUZMYjVTWUFXeU96WFlPeFU0QkRjSmRlcWsyUm5pUG8tcGlrZ2pRM21hQkJqWHlSOHRPOV9uNGtydTlibjBYa0hOUWZNdDg4SV9FNHcxb0JQbXV6R0M5X3VFR244TlF6empwcHhobGdaencycnBFOWdVaWJuaQ?oc=5",
+   "date_publication": "2026-12-26T06:32:45+00:00",
+   "extrait": "L'information à la carte CANAL+",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-1bbcdc17e07e",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Un séisme de magnitude 5,5 frappe l’île indonésienne de Sulawesi",
+   "lien": "https://www.aa.com.tr/fr/monde/un-séisme-de-magnitude-5-5-frappe-l-île-indonésienne-de-sulawesi/4171475",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-137edf733255",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Trump envisage de renforcer la pression sur Cuba, sans exclure une intervention militaire",
+   "lien": "https://www.aa.com.tr/fr/politique/trump-envisage-de-renforcer-la-pression-sur-cuba-sans-exclure-une-intervention-militaire/4171350",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-e0f2ec910faf",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Les catastrophes naturelles, notamment les séismes, les inondations et les glissements de terrain, ont fait des milliers de morts en 2026",
+   "lien": "https://www.aa.com.tr/fr/info/infographie/55556",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-2cfc2e4f8f7e",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Au moins 14 personnes, principalement des femmes et des enfants, ont péri dans le naufrage d’une embarcation transportant 49 migrants au large de Lampedusa, en Italie, après avoir heurté des rochers",
+   "lien": "https://www.aa.com.tr/fr/info/infographie/55443",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-07cd49c3bd46",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "304 millions de personnes vivent hors de leur pays de naissance",
+   "lien": "https://www.aa.com.tr/fr/info/infographie/55417",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-e211c6e576e7",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Liban : le président français Emmanuel Macron reçu à Beyrouth par le président libanais Joseph Aoun",
+   "lien": "https://www.aa.com.tr/fr/vg/galerie-de-vidéos/liban-le-président-francais-emmanuel-macron-recu-à-beyrouth-par-le-président-libanais-joseph-aoun/160169",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-2ad160974dc8",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Anadolu annonce le jury de l’édition 2027 des Istanbul Photo Awards",
+   "lien": "https://www.aa.com.tr/fr/art-et-culture/anadolu-annonce-le-jury-de-l-édition-2027-des-istanbul-photo-awards/4171117",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-04716c4004ff",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Ebola : le bilan s’alourdit à 6 959 morts dans cinq pays",
+   "lien": "https://www.aa.com.tr/fr/sante/ebola-le-bilan-s-alourdit-à-6-959-morts-dans-cinq-pays/4171076",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-b7d57b40b212",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Le bitcoin franchit le seuil des 50 000 dollars, porté par le rebond de Noël",
+   "lien": "https://www.aa.com.tr/fr/économie/le-bitcoin-franchit-le-seuil-des-50-000-dollars-porté-par-le-rebond-de-noël/4171044",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-f5b5165abbfe",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Trump promet de durcir la lutte contre l’immigration illégale dans son message de Noël",
+   "lien": "https://www.aa.com.tr/fr/monde/trump-promet-de-durcir-la-lutte-contre-l-immigration-illégale-dans-son-message-de-noël/4171259",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-a07602f79971",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D06",
+   "source_nom": "Al Jazeera Afrique",
+   "titre": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+   "lien": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "en",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-26T06:57:54.149964+00:00",
+   "id": "SIG-d9a50a43c1b6",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  }
+ ],
+ "sante_sources": [
+  {
+   "source_id": "A01",
+   "nom": "Présidence du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://www.presidencedufaso.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A02",
+   "nom": "Gouvernement du Burkina Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://gouvernement.gov.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A16",
+   "nom": "Journal officiel du Burkina Faso (JOBF)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "A17",
+   "nom": "LégiBurkina",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "A03",
+   "nom": "Présidence de la République du Mali",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://koulouba.ml/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A04",
+   "nom": "Primature du Mali",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "A05",
+   "nom": "Présidence de la République du Niger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "A07",
+   "nom": "Agence d'information du Burkina (AIB)",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 57
+  },
+  {
+   "source_id": "A08",
+   "nom": "Sidwaya",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.sidwaya.info/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A09",
+   "nom": "RTB",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 16,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A10",
+   "nom": "AMAP",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://amap.ml/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A11",
+   "nom": "L'Essor",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 21
+  },
+  {
+   "source_id": "A12",
+   "nom": "ORTM",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "A13",
+   "nom": "Agence nigérienne de presse (ANP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://anp.ne/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A14",
+   "nom": "Le Sahel (ONEP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.lesahel.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A15",
+   "nom": "RTN",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "B01",
+   "nom": "LeFaso.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 67,
+   "message": "https://lefaso.net/spip.php?page=backend",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B02",
+   "nom": "Burkina24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 6,
+   "message": "https://burkina24.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B03",
+   "nom": "L'Observateur Paalga",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 4,
+   "message": "http://www.lobservateur.bf/index.php?format=feed&type=rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B04",
+   "nom": "L'Économiste du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://leconomistedufaso.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B05",
+   "nom": "Aujourd'hui au Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://aujourd8.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B06",
+   "nom": "Le Pays",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://lepays.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B07",
+   "nom": "Wakat Séra",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.wakatsera.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B08",
+   "nom": "Maliweb",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B09",
+   "nom": "Journal du Mali",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.journaldumali.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B10",
+   "nom": "L'Express du Mali",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "B11",
+   "nom": "Studio Tamani",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.studiotamani.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B12",
+   "nom": "Bamada.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://bamada.net/feed",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B13",
+   "nom": "Mali Actu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://maliactu.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B14",
+   "nom": "ActuNiger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "B15",
+   "nom": "Niger Inter",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://nigerinter.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B17",
+   "nom": "Aïr Info (Agadez)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://airinfoagadez.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B16",
+   "nom": "Niamey et les 2 jours",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "C01",
+   "nom": "Union africaine",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 4,
+   "message": "https://au.int/fr/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C02",
+   "nom": "CEDEAO",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 1
+  },
+  {
+   "source_id": "C03",
+   "nom": "UEMOA",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "C04",
+   "nom": "BCEAO",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.bceao.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C05",
+   "nom": "Secrétariat de la ZLECAf",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 4,
+   "message": "https://au-afcfta.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C06",
+   "nom": "APA News",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C07",
+   "nom": "Africanews",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://fr.africanews.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C08",
+   "nom": "Africa24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://africa24tv.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C09",
+   "nom": "Agence Ecofin",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.agenceecofin.com/component/obrss/agence-ecofin-full",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C10",
+   "nom": "Jeune Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.jeuneafrique.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C11",
+   "nom": "Benin Web TV",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://beninwebtv.bj/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C12",
+   "nom": "KOACI",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C13",
+   "nom": "Le360 Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 5,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C14",
+   "nom": "Agence ivoirienne de presse (AIP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.aip.ci/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C15",
+   "nom": "Agence de presse sénégalaise (APS)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://aps.sn/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C16",
+   "nom": "Algérie Presse Service (APS)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "C17",
+   "nom": "AllAfrica",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "D01",
+   "nom": "Reuters Afrique",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "D02",
+   "nom": "Associated Press",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "D03",
+   "nom": "Anadolu",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D04",
+   "nom": "Xinhua (français)",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 26
+  },
+  {
+   "source_id": "D05",
+   "nom": "TASS",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "D06",
+   "nom": "Al Jazeera Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 19,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D07",
+   "nom": "BBC Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 35,
+   "message": "https://www.bbc.com/afrique/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D08",
+   "nom": "RFI Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 24,
+   "message": "https://www.rfi.fr/fr/afrique/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D09",
+   "nom": "Sputnik Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 100,
+   "message": "https://fr.sputniknews.africa/export/rss2/archive/index.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D16",
+   "nom": "InfoBRICS",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D10",
+   "nom": "ONU Info",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 25,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D11",
+   "nom": "ReliefWeb (OCHA)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 18,
+   "message": "https://reliefweb.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D12",
+   "nom": "HCR",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "D13",
+   "nom": "FMI",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "D14",
+   "nom": "Banque mondiale",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "D15",
+   "nom": "Banque africaine de développement",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "E01",
+   "nom": "International Crisis Group",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "E02",
+   "nom": "ACLED",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://acleddata.com/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E03",
+   "nom": "ISS Africa",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 10,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E04",
+   "nom": "Africa Center for Strategic Studies",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "E05",
+   "nom": "Sahel.watch",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://sahel.watch/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E06",
+   "nom": "ABC Bourse (cours de l'or)",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 15,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E07",
+   "nom": "World Nuclear News (uranium)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 41,
+   "message": "https://www.world-nuclear-news.org/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E08",
+   "nom": "OPEP",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 91
+  },
+  {
+   "source_id": "R01",
+   "nom": "Recherche « Confédération des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 99,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R02",
+   "nom": "Recherche « Alliance des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 91,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R03",
+   "nom": "Recherche « Liptako-Gourma »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 99,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R04",
+   "nom": "Recherche « Burkina Faso »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 102,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R05",
+   "nom": "Recherche « Mali Bamako »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 95,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R06",
+   "nom": "Recherche « Niger Niamey »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 98,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R07",
+   "nom": "Recherche « Alliance of Sahel States »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R08",
+   "nom": "Recherche « تحالف دول الساحل »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R09",
+   "nom": "Recherche « \"conseil des ministres\" Mali »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R10",
+   "nom": "Recherche « \"conseil des ministres\" Niger »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 86,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R11",
+   "nom": "Recherche « \"conseil des ministres\" Burkina »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 99,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R12",
+   "nom": "Recherche « Union africaine »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 87,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R13",
+   "nom": "Recherche « CEDEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 96,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R14",
+   "nom": "Recherche « ZLECAf OR UEMOA OR BCEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 95,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R15",
+   "nom": "Recherche « Russie Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 96,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R16",
+   "nom": "Recherche « Chine Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 99,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R17",
+   "nom": "Recherche « BRICS »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 90,
+   "message": "",
+   "echecs_consecutifs": 0
+  }
+ ],
+ "alertes": [
+  {
+   "type": "sources_en_panne",
+   "objet": "25 source(s) en échec depuis 3 collectes ou plus",
+   "sources": [
+    "A16",
+    "A17",
+    "A04",
+    "A05",
+    "A07",
+    "A11",
+    "A12",
+    "A15",
+    "B10",
+    "B14",
+    "B16",
+    "C03",
+    "C16",
+    "C17",
+    "D01",
+    "D02",
+    "D04",
+    "D05",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "E01",
+    "E04",
+    "E08"
+   ]
+  }
+ ]
+}
