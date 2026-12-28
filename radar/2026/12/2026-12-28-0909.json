@@ -1,0 +1,4460 @@
+{
+ "schema": "coses-veille/edition@1",
+ "edition": "2026-12-28",
+ "origine": "radar",
+ "mode": 1,
+ "version_radar": "2026.12.03.1",
+ "genere_le": "2026-12-28T09:09:52.398292+00:00",
+ "periode": {
+  "debut": "2026-12-26T09:09:52.398292+00:00",
+  "fin": "2026-12-28T09:09:52.398292+00:00"
+ },
+ "bilan_hebdomadaire": true,
+ "evenements": [
+  {
+   "id": "EVT-001",
+   "titre": "Loi de règlement au titre du Budget de l’Etat, exercice 2025: l’inflation s’établit à -0,5% en 2025, contre 4,2% en 2024",
+   "rubrique": "BF",
+   "niveau": "IMPORTANT",
+   "score": 5,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-28T08:03:56+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/28/loi-de-reglement-au-titre-du-budget-de-letat-exercice-2025-linflation-setablit-a-05-en-2025-contre-42-en-2024/",
+     "date": "2026-12-28T08:03:56+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-bd704bb05b04"
+   ]
+  },
+  {
+   "id": "EVT-002",
+   "titre": "𝐃𝐣𝐢𝐛𝐨 : 𝐥𝐞 𝐏𝐫𝐞𝐦𝐢𝐞𝐫 𝐦𝐢𝐧𝐢𝐬𝐭𝐫𝐞 𝐞́𝐜𝐡𝐚𝐧𝐠𝐞 𝐚𝐯𝐞𝐜 𝐥𝐞𝐬 𝐜𝐨𝐫𝐩𝐬 𝐜𝐨𝐧𝐬𝐭𝐢𝐭𝐮𝐞́𝐬 𝐝𝐮 𝐒𝐨𝐮𝐦",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-28T09:01:45+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Sidwaya",
+     "lien": "https://www.sidwaya.info/2026/12/28/%f0%9d%90%83%f0%9d%90%a3%f0%9d%90%a2%f0%9d%90%9b%f0%9d%90%a8-%f0%9d%90%a5%f0%9d%90%9e-%f0%9d%90%8f%f0%9d%90%ab%f0%9d%90%9e%f0%9d%90%a6%f0%9d%90%a2%f0%9d%90%9e%f0%9d%90%ab-%f0%9d%90%a6%f0%9d%90%a2/",
+     "date": "2026-12-28T09:01:45+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-303952128a2e"
+   ]
+  },
+  {
+   "id": "EVT-003",
+   "titre": "Evaluations des politiques et institutions nationales: le Burkina Faso consolide ses performances",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "BF",
+    "ML",
+    "NE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-28T08:12:33+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/28/evaluations-des-politiques-et-institutions-nationales-le-burkina-faso-consolide-ses-performances/",
+     "date": "2026-12-28T08:12:33+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-fee08b4d282b"
+   ]
+  },
+  {
+   "id": "EVT-004",
+   "titre": "Hausse des recettes fiscales en 2027: proposition de nouvelles mesures fiscales",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-28T08:09:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/28/hausse-des-recettes-fiscales-en-2027-proposition-de-nouvelles-mesures-fiscales/",
+     "date": "2026-12-28T08:09:00+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-f19d34fe34a5"
+   ]
+  },
+  {
+   "id": "EVT-005",
+   "titre": "Tillabéri : Ouverture de la 6è session du Comité de pilotage du Projet de Gestion Intégrée des Paysages (PGIP)",
+   "rubrique": "NE",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-28T09:04:10+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Le Sahel (ONEP)",
+     "lien": "https://www.lesahel.org/tillaberi-ouverture-de-la-6e-session-du-comite-de-pilotage-du-projet-de-gestion-integree-des-paysages-pgip/",
+     "date": "2026-12-28T09:04:10+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-efc5079135fa"
+   ]
+  },
+  {
+   "id": "EVT-006",
+   "titre": "Dosso : Le PRAPS-2 tient la 11è session ordinaire de son Comité national de pilotage",
+   "rubrique": "NE",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-28T08:54:49+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Le Sahel (ONEP)",
+     "lien": "https://www.lesahel.org/dosso-le-praps-2-tient-la-11e-session-ordinaire-de-son-comite-national-de-pilotage/",
+     "date": "2026-12-28T08:54:49+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-161365e84576"
+   ]
+  },
+  {
+   "id": "EVT-007",
+   "titre": "Plateforme eTresorNiger : La DGTCP achève la sensibilisation de ses agents dans les huit régions du Niger",
+   "rubrique": "NE",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "NE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-28T08:52:17+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Le Sahel (ONEP)",
+     "lien": "https://www.lesahel.org/plateforme-etresorniger-la-dgtcp-acheve-la-sensibilisation-de-ses-agents-dans-les-huit-regions-du-niger/",
+     "date": "2026-12-28T08:52:17+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-c482d9c34275"
+   ]
+  },
+  {
+   "id": "EVT-008",
+   "titre": "Clôture de la 11è édition du championnat d’athlétisme des FAN : La GNN se classe première au classement général",
+   "rubrique": "NE",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "NE"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-28T08:49:51+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Le Sahel (ONEP)",
+     "lien": "https://www.lesahel.org/cloture-de-la-11e-edition-du-championnat-dathletisme-des-fan-la-gnn-se-classe-premiere-au-classement-general/",
+     "date": "2026-12-28T08:49:51+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-d434f61b5693"
+   ]
+  },
+  {
+   "id": "EVT-009",
+   "titre": "Lutte traditionnelle scolaire : La 5ᵉ édition du Championnat national de lutte traditionnelle scolaire en apothéose",
+   "rubrique": "NE",
+   "niveau": "À SURVEILLER",
+   "score": 4,
+   "impact": "direct",
+   "pays": [
+    "NE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T08:46:52+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Le Sahel (ONEP)",
+     "lien": "https://www.lesahel.org/lutte-traditionnelle-scolaire-la-5%e1%b5%89-edition-du-championnat-national-de-lutte-traditionnelle-scolaire-en-apotheose/",
+     "date": "2026-12-28T08:46:52+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-2e74e20c1c11"
+   ]
+  },
+  {
+   "id": "EVT-010",
+   "titre": "Communiqué | DGI : Paiement de la taxe additionnelle aux terrains non mis en valeur ou insuffisamment mis en valeur",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-28T09:00:04+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Burkina24",
+     "lien": "https://burkina24.com/2026/12/28/communique-dgi-paiement-de-la-taxe-additionnelle-aux-terrains-non-mis-en-valeur-ou-insuffisamment-mis-en-valeur-4/",
+     "date": "2026-12-28T09:00:04+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-adacfe36ce52"
+   ]
+  },
+  {
+   "id": "EVT-011",
+   "titre": "Communiqué | CAMEG : Fermeture des magasins pour inventaires",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T08:00:43+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Burkina24",
+     "lien": "https://burkina24.com/2026/12/28/communique-cameg-fermeture-des-magasins-pour-inventaires-2/",
+     "date": "2026-12-28T08:00:43+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-d2ad664f795b"
+   ]
+  },
+  {
+   "id": "EVT-012",
+   "titre": "BULLETIN D’INFORMATION DU 20 AU 24 DECEMBRE 2026",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T08:37:19+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/28/bulletin-dinformation-du-20-au-24-decembre-2026/",
+     "date": "2026-12-28T08:37:19+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-69dc2123c9b4"
+   ]
+  },
+  {
+   "id": "EVT-013",
+   "titre": "Distinctions honorifiques: et de trois pour L’Economiste du Faso",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T08:33:46+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/28/distinctions-honorifiques-et-de-trois-pour-leconomiste-du-faso/",
+     "date": "2026-12-28T08:33:46+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-1dc96d20ea7a"
+   ]
+  },
+  {
+   "id": "EVT-014",
+   "titre": "COMMUNIQUE DE PRESSE: la BRVM célèbre ses 30 ans : 18 décembre 1996 -18 décembre 2026",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T08:28:49+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/28/communique-de-presse-la-brvm-celebre-ses-30-ans-18-decembre-1996-18-decembre-2026/",
+     "date": "2026-12-28T08:28:49+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-85f1debc9147"
+   ]
+  },
+  {
+   "id": "EVT-015",
+   "titre": "Protection des données statistiques: 16 agents de l’INSD s’engagent devant la Justice",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-28T08:21:53+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/28/protection-des-donnees-statistiques-16-agents-de-linsd-sengagent-devant-la-justice/",
+     "date": "2026-12-28T08:21:53+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-07f7c3782a3c"
+   ]
+  },
+  {
+   "id": "EVT-016",
+   "titre": "Fourniture locale à IAMGOLD Essakane SA: « Essakane Fournisseurs Impact » pour ouvrir un marché de plus de 250 milliards FCFA aux PME",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": "2026-12-28T08:17:30+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/28/fourniture-locale-a-iamgold-essakane-sa-essakane-fournisseurs-impact-pour-ouvrir-un-marche-de-plus-de-250-milliards-fcfa-aux-pme/",
+     "date": "2026-12-28T08:17:30+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-332dc575e8af"
+   ]
+  },
+  {
+   "id": "EVT-017",
+   "titre": "Neema Agricole du Faso: du business dans l’agriculture",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-28T08:00:59+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/28/neema-agricole-du-faso-du-business-dans-lagriculture/",
+     "date": "2026-12-28T08:00:59+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-9c2f317e71e4"
+   ]
+  },
+  {
+   "id": "EVT-018",
+   "titre": "Dépenses énergétiques de l’État: des réflexions pour réduire la facture",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-28T07:55:55+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "L'Économiste du Faso",
+     "lien": "https://leconomistedufaso.com/2026/12/28/depenses-energetiques-de-letat-des-reflexions-pour-reduire-la-facture/",
+     "date": "2026-12-28T07:55:55+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-a3945b52aac6"
+   ]
+  },
+  {
+   "id": "EVT-019",
+   "titre": "Le Soudan accuse l’Éthiopie d’avoir soutenu une attaque de 5 000 combattants à sa frontière orientale",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "direct",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-28T07:40:42+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Bamada.net",
+     "lien": "https://bamada.net/le-soudan-accuse-lethiopie-davoir-soutenu-une-attaque-de-5-000-combattants-a-sa-frontiere-orientale",
+     "date": "2026-12-28T07:40:42+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-7899bdc46c24"
+   ]
+  },
+  {
+   "id": "EVT-020",
+   "titre": "Soudan-Ethiopie : l’UA appelle à une cessation immédiate des hostilités",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "APA News",
+     "lien": "https://fr.apanews.net/diplomacy/soudan-ethiopie-lua-appelle-a-une-cessation-immediate-des-hostilites/",
+     "date": null,
+     "fiabilite": 2
+    },
+    {
+     "organisme": "APAnews - Agence de Presse Africaine",
+     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3pQMnF2c240Z1JHVXptcEtwQm1hV0U3Y2pJa3hweHJpMUxnOFpBNkdQMi1nSDNTQTA2SEdkakRjYk8tTmdWY1poVXNmTTYzd0VzRFVxRTg4U3RIZE1TeGdKbUpYQTM0YVBNdmp5ZEZEb3kzM2o5VnNGMFFwVE1tN2xVdnBTQURicDBQQldSSWF4c2dXNTNjZ0ZCWjdtR1dBbUFYTQ?oc=5",
+     "date": "2026-12-28T08:47:17+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-f7b6e95c61cb",
+    "SIG-1ac388c8ae8d"
+   ]
+  },
+  {
+   "id": "EVT-021",
+   "titre": "Soudan : vers un nouveau front à la frontière éthiopienne ?",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-28T06:56:41+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Africanews",
+     "lien": "http://fr.africanews.com/2026/12/28/soudan-vers-un-nouveau-front-a-la-frontiere-ethiopienne/",
+     "date": "2026-12-28T06:56:41+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-f994f4a88fb2"
+   ]
+  },
+  {
+   "id": "EVT-022",
+   "titre": "La BOAD confirme une cyberattaque par rançongiciel et ouvre des investigations",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-28T08:59:49+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence Ecofin",
+     "lien": "https://www.agenceecofin.com/actualites-numerique/2812-144701-la-boad-confirme-une-cyberattaque-par-rancongiciel-et-ouvre-des-investigations",
+     "date": "2026-12-28T08:59:49+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-45f7929f8688"
+   ]
+  },
+  {
+   "id": "EVT-023",
+   "titre": "BOAD : une attaque informatique entraîne une divulgation non autorisée de données",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-28T07:58:55+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence Ecofin",
+     "lien": "https://www.agenceecofin.com/actualites-finance/2812-144697-boad-une-attaque-informatique-entraine-une-divulgation-non-autorisee-de-donnees",
+     "date": "2026-12-28T07:58:55+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-36fbaa05281a"
+   ]
+  },
+  {
+   "id": "EVT-024",
+   "titre": "Bénin: le gouvernement veux passer d’une administration de procédures à celle de résultats en 2027",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-28T07:49:57+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Benin Web TV",
+     "lien": "https://beninwebtv.bj/benin-le-gouvernement-veux-passer-dune-administration-de-procedures-a-celle-de-resultats-en-2027/",
+     "date": "2026-12-28T07:49:57+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-e381acf48212"
+   ]
+  },
+  {
+   "id": "EVT-025",
+   "titre": "Mozambique: 34 morts dans une attaque contre une église au Niassa",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Le360 Afrique",
+     "lien": "https://afrique.le360.ma/societe/mozambique-34-morts-dans-une-attaque-contre-une-eglise-au-niassa_UIUNVTGXKRHK7OLHIAAO3FSISQ/",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-b6dceb29e2a7"
+   ]
+  },
+  {
+   "id": "EVT-026",
+   "titre": "Côte d’Ivoire-AIP/ Serge Beynaud fait vibrer les populations à un concert gratuit offert par le maire",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-28T09:04:29+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence ivoirienne de presse (AIP)",
+     "lien": "https://www.aip.ci/cote-divoire-aip-serge-beynaud-fait-vibrer-les-populations-a-un-concert-gratuit-offert-par-le-maire/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-serge-beynaud-fait-vibrer-les-populations-a-un-concert-gratuit-offert-par-le-maire",
+     "date": "2026-12-28T09:04:29+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-d6bd3bab3ccc"
+   ]
+  },
+  {
+   "id": "EVT-027",
+   "titre": "Côte d’Ivoire-AIP/ Tanda occupe la troisième place des régies de recettes propres des communes dans sa zone",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-28T09:01:22+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence ivoirienne de presse (AIP)",
+     "lien": "https://www.aip.ci/cote-divoire-aip-tanda-occupe-la-troisieme-place-des-regies-de-recettes-propres-des-communes-dans-sa-zone/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-tanda-occupe-la-troisieme-place-des-regies-de-recettes-propres-des-communes-dans-sa-zone",
+     "date": "2026-12-28T09:01:22+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-35da49fc42d5"
+   ]
+  },
+  {
+   "id": "EVT-028",
+   "titre": "Côte d’Ivoire-AIP/Bondoukou : le groupe Gontougo Culture comble de cadeaux plus de 1 800 enfants",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-28T08:39:10+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence ivoirienne de presse (AIP)",
+     "lien": "https://www.aip.ci/cote-divoire-aip-bondoukou-le-groupe-gontougo-culture-comble-de-cadeaux-plus-de-1-800-enfants/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-bondoukou-le-groupe-gontougo-culture-comble-de-cadeaux-plus-de-1-800-enfants",
+     "date": "2026-12-28T08:39:10+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-1f67710cd267"
+   ]
+  },
+  {
+   "id": "EVT-029",
+   "titre": "Diawara étrenne son stade municipal à gazon synthétique",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [
+    "E_ressources"
+   ],
+   "date_evenement": "2026-12-28T08:59:10+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence de presse sénégalaise (APS)",
+     "lien": "https://aps.sn/diawara-etrenne-son-stade-municipal-a-gazon-synthetique/",
+     "date": "2026-12-28T08:59:10+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-886e369a0ae4"
+   ]
+  },
+  {
+   "id": "EVT-030",
+   "titre": "Anniversaire de Baye Niass : affluence et ferveur religieuse à Taïba Niassène",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-28T08:55:22+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence de presse sénégalaise (APS)",
+     "lien": "https://aps.sn/anniversaire-de-baye-niass-affluence-et-ferveur-religieuse-a-taiba-niassene/",
+     "date": "2026-12-28T08:55:22+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-8d1add87693c"
+   ]
+  },
+  {
+   "id": "EVT-031",
+   "titre": "Les sujets économiques, dont la réforme du Code des impôts, parmi les plus en vue",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite",
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-28T08:04:28+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence de presse sénégalaise (APS)",
+     "lien": "https://aps.sn/les-sujets-economiques-dont-la-reforme-du-code-des-impots-parmi-les-plus-en-vue/",
+     "date": "2026-12-28T08:04:28+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-a0d102cddb4d"
+   ]
+  },
+  {
+   "id": "EVT-032",
+   "titre": "APS HEBDO N° 115",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-28T07:40:12+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence de presse sénégalaise (APS)",
+     "lien": "https://aps.sn/aps-hebdo-n-115/",
+     "date": "2026-12-28T07:40:12+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-20a89cebeb7d"
+   ]
+  },
+  {
+   "id": "EVT-033",
+   "titre": "‎Performance des Lions à l’étranger : Jackson, Dieng et Sylla buteurs avant la trêve hivernale",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-27T22:37:52+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence de presse sénégalaise (APS)",
+     "lien": "https://aps.sn/performance-des-lions-a-letranger-jackson-dieng-et-sylla-buteurs-avant-la-treve-hivernale/",
+     "date": "2026-12-27T22:37:52+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-10b016951786"
+   ]
+  },
+  {
+   "id": "EVT-034",
+   "titre": "Kaffrine : une cinquantaine de personnes formées en entrepreneuriat culturel et en création de contenus",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-27T20:38:08+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence de presse sénégalaise (APS)",
+     "lien": "https://aps.sn/kaffrine-une-cinquantaine-de-personnes-formees-en-entrepreneuriat-culturel-et-en-creation-de-contenus/",
+     "date": "2026-12-27T20:38:08+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-c1cb9b136240"
+   ]
+  },
+  {
+   "id": "EVT-035",
+   "titre": "‎Ligue 1 : le Jaraaf conforte son fauteuil, le Casa Sports signe sa première victoire de la saison",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-27T20:18:36+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence de presse sénégalaise (APS)",
+     "lien": "https://aps.sn/ligue-1-le-jaraaf-conforte-son-fauteuil-le-casa-sport-signe-sa-premiere-victoire-de-la-saison/",
+     "date": "2026-12-27T20:18:36+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-9515fefdcfe1"
+   ]
+  },
+  {
+   "id": "EVT-036",
+   "titre": "Saraya : 56 dragues détruites lors d’une opération de la gendarmerie et du GARSI à Moussala Kéniékho",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-27T20:01:29+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence de presse sénégalaise (APS)",
+     "lien": "https://aps.sn/saraya-56-dragues-detruites-lors-dune-operation-de-la-gendarmerie-et-du-garsi-a-moussala-keniekho/",
+     "date": "2026-12-27T20:01:29+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-c086028eee7a"
+   ]
+  },
+  {
+   "id": "EVT-037",
+   "titre": "Jeu responsable : la LONASE associe sport, santé et sensibilisation",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-27T19:36:51+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence de presse sénégalaise (APS)",
+     "lien": "https://aps.sn/jeu-responsable-la-lonase-associe-sport-sante-et-sensibilisation/",
+     "date": "2026-12-27T19:36:51+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-84b5a0c20c46"
+   ]
+  },
+  {
+   "id": "EVT-038",
+   "titre": "CAR: RCA_Analyse_Alertes_Janvier_Novembre_2026_Finale",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T07:53:39+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/central-african-republic/rcaanalysealertesjanviernovembre2026finale",
+     "date": "2026-12-28T07:53:39+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-d4eed20b2435"
+   ]
+  },
+  {
+   "id": "EVT-039",
+   "titre": "Saisie de plus de 370 Kg de chanvre indien d’une contrevaleur de plus 37 millions FCFA (Douanes)",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-27T22:02:42+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence de presse sénégalaise (APS)",
+     "lien": "https://aps.sn/saisie-de-plus-de-370-kg-de-chanvre-indien-dune-contrevaleur-de-plus-37-millions-fcfa-douanes/",
+     "date": "2026-12-27T22:02:42+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-e992dd673003"
+   ]
+  },
+  {
+   "id": "EVT-040",
+   "titre": "Trump affirme que les États-Unis ont mené une « frappe de précision » contre Cuba, « détruisant » une installation militaire à La Havane",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-28T08:31:17+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "BBC Afrique",
+     "lien": "https://www.bbc.com/afrique/articles/cq4ggz82e4j2o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-28T08:31:17+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-dec49e07061b"
+   ]
+  },
+  {
+   "id": "EVT-041",
+   "titre": "CAR: Note_methodologique_Alertes_RCA_2026",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 3,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-28T07:51:57+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ReliefWeb (OCHA)",
+     "lien": "https://reliefweb.int/report/central-african-republic/notemethodologiquealertesrca2026",
+     "date": "2026-12-28T07:51:57+00:00",
+     "fiabilite": 3
+    }
+   ],
+   "signaux": [
+    "SIG-a5071d323c2a"
+   ]
+  },
+  {
+   "id": "EVT-042",
+   "titre": "Burkina Faso : 130 millions d’euros pour les importations de carburants",
+   "rubrique": "BF",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T09:00:36+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Sahel Intelligence",
+     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0FEYWl5ZWV5N182OVRlM2xuUzJRYjJtcnVPa2VUX3I0ckoxR2hhWlVJblFCUTRwMFAzdUZnMmVxcnRpOVIzTlU4T3NjMlhVUVdLT0hRN3NSU3duTE1ELVE4STAzbXdjTHY4S1dZOVFQWE54MWVNZmM5WE9sb3BxaEpUSGVqdFRraktJLVAwb0VlSDVJNWVMYmszb3FONE9YTmtMY0tWNVFOMFQyaGhB?oc=5",
+     "date": "2026-12-28T09:00:36+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-240531346c15"
+   ]
+  },
+  {
+   "id": "EVT-043",
+   "titre": "Cuba : Donald Trump annonce que les États-Unis ont mené une frappe « de précision » pour détruire une...",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Maliweb",
+     "lien": "https://www.maliweb.net/international/cuba-donald-trump-annonce-que-les-etats-unis-ont-mene-une-frappe-de-3123247.html",
+     "date": null,
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-1197988221cf"
+   ]
+  },
+  {
+   "id": "EVT-044",
+   "titre": "Moyen-Orient: L'Iran a reçu un «message» des Etats-Unis pour des négociations",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Maliweb",
+     "lien": "https://www.maliweb.net/international/moyen-orient-liran-a-recu-un-message-des-etats-unis-pour-des-3123251.html",
+     "date": null,
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-c5fccd9f6c1a"
+   ]
+  },
+  {
+   "id": "EVT-045",
+   "titre": "“L’armée de l’air américaine n’était pas prête pour une guerre contre l’Iran”, révèle un rap...",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Maliweb",
+     "lien": "https://www.maliweb.net/international/larmee-de-lair-americaine-netait-pas-prete-pour-une-guerre-contre-3123250.html",
+     "date": null,
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-81ab0985b65c"
+   ]
+  },
+  {
+   "id": "EVT-046",
+   "titre": "Pendaison: Le Japon exécute deux condamnés à mort, dont un a assassiné 19 handicapés mentaux",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Maliweb",
+     "lien": "https://www.maliweb.net/international/pendaison-le-japon-execute-deux-condamnes-a-mort-dont-un-a-assassine-3123246.html",
+     "date": null,
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-26cd7468bdcf"
+   ]
+  },
+  {
+   "id": "EVT-047",
+   "titre": "SOFARA SOUS MESURES SÉCURITAIRES RENFORCÉES : LES GROSSES MOTOS DÉSORMAIS INTERDITES DE SORTIE ET D’ENTRÉE JUSQU’À NOUVEL ORDRE",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-28T08:23:43+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Bamada.net",
+     "lien": "https://bamada.net/sofara-sous-mesures-securitaires-renforcees-les-grosses-motos-desormais-interdites-de-sortie-et-dentree-jusqua-nouvel-ordre",
+     "date": "2026-12-28T08:23:43+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-f8cde4a0f389"
+   ]
+  },
+  {
+   "id": "EVT-048",
+   "titre": "Insécurité à Sikasso : le 2e arrondissement met la main sur un membre présumé d’un réseau de braqueurs",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-28T07:58:38+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Bamada.net",
+     "lien": "https://bamada.net/insecurite-a-sikasso-le-2e-arrondissement-met-la-main-sur-un-membre-presume-dun-reseau-de-braqueurs",
+     "date": "2026-12-28T07:58:38+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-70f0a96ea1d9"
+   ]
+  },
+  {
+   "id": "EVT-049",
+   "titre": "Un immeuble s’effondre en Allemagne: onze personnes recherchées",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T07:49:57+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Bamada.net",
+     "lien": "https://bamada.net/un-immeuble-seffondre-en-allemagne-onze-personnes-recherchees",
+     "date": "2026-12-28T07:49:57+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-5d686a047fbe"
+   ]
+  },
+  {
+   "id": "EVT-050",
+   "titre": "«Pire que la Russie ou la Chine»: Trump s’en prend violemment à la Fed",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T07:44:59+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Bamada.net",
+     "lien": "https://bamada.net/pire-que-la-russie-ou-la-chine-trump-sen-prend-violemment-a-la-fed",
+     "date": "2026-12-28T07:44:59+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-7b1a3113ae88"
+   ]
+  },
+  {
+   "id": "EVT-051",
+   "titre": "Mopti : les restrictions de circulation nocturne maintenues jusqu’en janvier 2027",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T09:04:31+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/mopti-les-restrictions-de-circulation-nocturne-maintenues-jusquen-janvier-2027/",
+     "date": "2026-12-28T09:04:31+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-9a0966b06ec4"
+   ]
+  },
+  {
+   "id": "EVT-052",
+   "titre": "Charbon de tiges de coton : près de Bamako, la tige brûlée au champ devient boulet",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T09:00:18+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/charbon-de-tiges-de-coton-pres-de-bamako-la-tige-brulee-au-champ-devient-boulet/",
+     "date": "2026-12-28T09:00:18+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-a8e057bca49b"
+   ]
+  },
+  {
+   "id": "EVT-053",
+   "titre": "Mali : les excès de vitesse bientôt surveillés par des caméras",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": "2026-12-28T08:59:05+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/mali-les-exces-de-vitesse-bientot-surveilles-par-des-cameras/",
+     "date": "2026-12-28T08:59:05+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-755fd01b32c2"
+   ]
+  },
+  {
+   "id": "EVT-054",
+   "titre": "Guinée : près d’une jeune femme sur deux mariée avant 18 ans, le défi d’une génération privée de choix",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "KAMA",
+    "ML"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T08:25:15+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/guinee-pres-dune-jeune-femme-sur-deux-mariee-avant-18-ans-le-defi-dune-generation-privee-de-choix/",
+     "date": "2026-12-28T08:25:15+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-4098733cac3c"
+   ]
+  },
+  {
+   "id": "EVT-055",
+   "titre": "Taekwondo : Ismaël Coulibaly retrouve Bamako après son sacre mondial",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T07:54:45+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://maliactu.net/taekwondo-ismael-coulibaly-retrouve-bamako-apres-son-sacre-mondial/",
+     "date": "2026-12-28T07:54:45+00:00",
+     "fiabilite": 1
+    },
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaG9RNmxnVDJVV2RuWnpGNWtDSDlDTUZKZEYxcnkyQkYxNFpxNDU4SS0yZlB5cWdiV0xUTVlxWVFDSUp0QlRMRk1TYTVOd2tvREF2WU1yWFMxdm5wUDU4Wl9uNmY5YnpXa0hOQXFpZXVTU3NkNjZpcXlqT0ZhRlNDT3VjblVWeHE5TDZ3czhEbGluUdIBmgFBVV95cUxPU2t4SUl2aEdzeFItN0RqTzh6a1ZZUUVvMmtPNHl5aUt5bmFEWDlDQkpLSmhGaGNUejdtalFEZnZqX05yVmNMRlBLMFA2cXZocEhpMk1xVnVRT1FONzdfSUFyQXgtYjVheHY0blppS0V6Yk1ycVRlSmdjeHZ2N2VwVHZydWU5T3puT3UwWjVmOUdtT1kzQ2U2ZXp3?oc=5",
+     "date": "2026-12-28T07:54:45+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-fc53b92cfbcc",
+    "SIG-c2a00e8b1b3d"
+   ]
+  },
+  {
+   "id": "EVT-056",
+   "titre": "Mali / Niger : Abdoulaye Maïga accueilli à Niamey",
+   "rubrique": "ML",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "direct",
+   "pays": [
+    "ML",
+    "NE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-26T18:39:37+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Mali Actu",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1BhSjRmR3NYaVhTdUNBU2JFdjQ0WjZjendfQnpyMUZ5a3JBRmpPeDhSNG8yNWN6RF9wVEc1Y21nX19oTEI5VF95UVRVNG1obGtkWG5hR2JjdmhfUGFySDAzWGgwQnA0QnYxVkgyM1NsYzV4ZDd0SFF4ajNoN2tCWUl0V2RhVWhNVVpUZ9IBlAFBVV95cUxOLVE5WEx5WXJZai1IbEVkYS1GMkIwM1VHT1hwQjF1cWF5dWluZ3dyYUZXSXhsbnVueHBFU2s1ZlNYVTI4V013anhySGZXbFhsNzB6WWlEUlc2SEt3cGw0Ylp0bGJPY2FYdDdpTlZtTUtXOEZCNUU5clIxa2lld1VsSjAzQ181cnFwMDNmb09jYmt6dlMt?oc=5",
+     "date": "2026-12-26T18:39:37+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-59a6d1973e50"
+   ]
+  },
+  {
+   "id": "EVT-057",
+   "titre": "Échecs : l’Afrique présente aux Mondiaux d’Istanbul",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "APA News",
+     "lien": "https://fr.apanews.net/egypte/echecs-lafrique-presente-aux-mondiaux-distanbul/",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-b8e13c30daf4"
+   ]
+  },
+  {
+   "id": "EVT-058",
+   "titre": "Soudan-Ethiopie : Khartoum hausse le ton et déclare Addis-Abeba « Etat agresseur »",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "APA News",
+     "lien": "https://fr.apanews.net/news/soudan-ethiopie-khartoum-hausse-le-ton-et-declare-addis-abeba-etat-agresseur/",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-3247971469a0"
+   ]
+  },
+  {
+   "id": "EVT-059",
+   "titre": "Football féminin : les faits marquants de 2026 en Afrique",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "APA News",
+     "lien": "https://fr.apanews.net/not-to-be-missed/football-feminin-les-faits-marquants-de-2026-en-afrique/",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-655b171c6158"
+   ]
+  },
+  {
+   "id": "EVT-060",
+   "titre": "Sénégal : le secteur du numérique visé par de nouvelles taxes",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "D_economie",
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-28T08:43:33+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence Ecofin",
+     "lien": "https://www.agenceecofin.com/actualites-numerique/2812-144700-senegal-le-secteur-du-numerique-vise-par-de-nouvelles-taxes",
+     "date": "2026-12-28T08:43:33+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-13ddad26327f"
+   ]
+  },
+  {
+   "id": "EVT-061",
+   "titre": "En Somalie, la menace de Trump sur l’argent de la diaspora tombe mal",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-28T08:41:01+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence Ecofin",
+     "lien": "https://www.agenceecofin.com/actualites/2812-144699-en-somalie-la-menace-de-trump-sur-l-argent-de-la-diaspora-tombe-mal",
+     "date": "2026-12-28T08:41:01+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-19ab980928a1"
+   ]
+  },
+  {
+   "id": "EVT-062",
+   "titre": "La relance du rail sud-africain profite encore inégalement aux exportations minières",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "date_evenement": "2026-12-28T08:01:43+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Agence Ecofin",
+     "lien": "https://www.agenceecofin.com/actualites-infrastructures/2812-144698-la-relance-du-rail-sud-africain-profite-encore-inegalement-aux-exportations-minieres",
+     "date": "2026-12-28T08:01:43+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-a72c668aeb60"
+   ]
+  },
+  {
+   "id": "EVT-063",
+   "titre": "Bénin: les acteurs de l’électricité en tournée d’inspection sur les infrastructures",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "date_evenement": "2026-12-28T08:56:48+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Benin Web TV",
+     "lien": "https://beninwebtv.bj/benin-les-acteurs-de-lelectricite-en-tournee-dinspection-sur-les-infrastructures/",
+     "date": "2026-12-28T08:56:48+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-136c9bc4d58f"
+   ]
+  },
+  {
+   "id": "EVT-064",
+   "titre": "Bénin: que savoir du lénacapavir, le nouvel antiviral injectable contre le VIH ?",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T08:28:35+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Benin Web TV",
+     "lien": "https://beninwebtv.bj/benin-que-savoir-du-lenacapavir-le-nouvel-antiviral-injectable-contre-le-vih/",
+     "date": "2026-12-28T08:28:35+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-bfc891c6e049"
+   ]
+  },
+  {
+   "id": "EVT-065",
+   "titre": "Economie Côte d'Ivoire : Crise des 100 000 tonnes de cacao, l'OIA et le Conseil se renvoient la responsabilit...",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "KOACI",
+     "lien": "https://www.koaci.com/article/2026/12/28/cote-divoire/economie/cote-divoire-crise-des-100-000-tonnes-de-cacao-loia-et-le-conseil-se-renvoient-la-responsabilite-un-audit-des-291-milliards-devient-necessaire_204156.html",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-c0cb13b923f1"
+   ]
+  },
+  {
+   "id": "EVT-066",
+   "titre": "Politique Cameroun : Bousculade au stade militaire, 21 morts selon le gouvernement, l'organisatrice brièvement...",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "KOACI",
+     "lien": "https://www.koaci.com/article/2026/12/28/cameroun/politique/cameroun-bousculade-au-stade-militaire-21-morts-selon-le-gouvernement-lorganisatrice-brievement-interpellee-puis-liberee_204155.html",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-2e027207110f"
+   ]
+  },
+  {
+   "id": "EVT-067",
+   "titre": "Société Côte d'Ivoire : Contingent ivoirien en Haïti, l'autre défi majeur pour l'armée",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "KOACI",
+     "lien": "https://www.koaci.com/article/2026/12/28/cote-divoire/societe/cote-divoire-contingent-ivoirien-en-haiti-lautre-defi-majeur-pour-larmee_204157.html",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-3e46e7268b94"
+   ]
+  },
+  {
+   "id": "EVT-068",
+   "titre": "Togo: les entrepreneurs à l’épreuve des fêtes de fin d’année",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Le360 Afrique",
+     "lien": "https://afrique.le360.ma/economie/togo-les-entrepreneurs-a-lepreuve-des-fetes-de-fin-dannee_EZWK6IMLWVAGLFG5NMJACOD4NE/",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-a66d9510f7e8"
+   ]
+  },
+  {
+   "id": "EVT-069",
+   "titre": "Guinée: le sélectionneur Paulo Duarte quitte le Syli National dénonçant des salaires impayés",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Le360 Afrique",
+     "lien": "https://afrique.le360.ma/sports/guinee-le-selectionneur-paulo-duarte-quitte-le-syli-national-denoncant-des-salaires-impayes_MHCMU6AOXJF3XE7YDWQK3RSZYE/",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-168841bd3015"
+   ]
+  },
+  {
+   "id": "EVT-070",
+   "titre": "28 décembre 1962 : l’ONU lance l’offensive décisive contre la sécession du Katanga",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "APA News",
+     "lien": "https://fr.apanews.net/security/28-decembre-1962-lonu-lance-loffensive-decisive-contre-la-secession-du-katanga/",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-724811317aeb"
+   ]
+  },
+  {
+   "id": "EVT-071",
+   "titre": "Trabzonspor'da ilk bölümün en golcüsü Muhammed Salah oldu",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": "2026-12-28T08:20:06+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/spor/trabzonsporda-ilk-bolumun-en-golcusu-muhammed-salah-oldu/4173059",
+     "date": "2026-12-28T08:20:06+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-762ac2159fcc"
+   ]
+  },
+  {
+   "id": "EVT-072",
+   "titre": "Kuveyt Türk Genel Müdürü Uyan, 2027'de finansman maliyetlerinin gerilemesini öngörüyor",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T08:18:00+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Anadolu",
+     "lien": "https://www.aa.com.tr/tr/ekonomi/kuveyt-turk-genel-muduru-uyan-2027de-finansman-maliyetlerinin-gerilemesini-ongoruyor/4173055",
+     "date": "2026-12-28T08:18:00+00:00",
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-4a4c0b2ba130"
+   ]
+  },
+  {
+   "id": "EVT-073",
+   "titre": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Al Jazeera Afrique",
+     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-e93352291be7"
+   ]
+  },
+  {
+   "id": "EVT-074",
+   "titre": "L'Europe ouvre en hausse malgré un regain de tensions géopolitiques",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ABC Bourse (cours de l'or)",
+     "lien": "https://www.abcbourse.com/marches/l-europe-ouvre-en-hausse-malgre-un-regain-de-tensions-geopolitiques_708146",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-6a5a4b04c010"
+   ]
+  },
+  {
+   "id": "EVT-075",
+   "titre": "Le secteur du luxe s'apprête à boucler sa pire année en Bourse depuis 2022",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ABC Bourse (cours de l'or)",
+     "lien": "https://www.abcbourse.com/marches/le-secteur-du-luxe-s-apprete-a-boucler-sa-pire-annee-en-bourse-depuis-2022_708147",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-004dbb87eebc"
+   ]
+  },
+  {
+   "id": "EVT-076",
+   "titre": "Immobilier 2026 : les prix baissent dans six des dix plus grandes villes de France",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ABC Bourse (cours de l'or)",
+     "lien": "https://www.abcbourse.com/marches/immobilier-2026-les-prix-baissent-dans-six-des-dix-plus-grandes-villes-de-fran_708142",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-ce8bc3fee4ad"
+   ]
+  },
+  {
+   "id": "EVT-077",
+   "titre": "Livret A, LDDS, LEP : vos intérêts arrivent cette semaine, voici le calendrier par banque",
+   "rubrique": "MONDE",
+   "niveau": "À SURVEILLER",
+   "score": 2,
+   "impact": "à évaluer",
+   "pays": [],
+   "themes": [],
+   "date_evenement": null,
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "ABC Bourse (cours de l'or)",
+     "lien": "https://www.abcbourse.com/marches/livret-a-ldds-lep-vos-interets-arrivent-cette-semaine-voici-le-calendrier-p_708140",
+     "date": null,
+     "fiabilite": 2
+    }
+   ],
+   "signaux": [
+    "SIG-3707042b3567"
+   ]
+  },
+  {
+   "id": "EVT-078",
+   "titre": "Maroc-Afrique : dix ans après, le besoin d’un nouveau souffle – par François Soudan",
+   "rubrique": "KAMA",
+   "niveau": "À SURVEILLER",
+   "score": 1,
+   "impact": "à évaluer",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "date_evenement": "2026-12-28T08:37:23+00:00",
+   "statut_info": "à vérifier",
+   "sources": [
+    {
+     "organisme": "Jeune Afrique",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWVYxcUVKZ2tEVDNtZEdydnBFUTdUZHpXaUZBNmpobG9ObHh6aGNKdnhFX09LYncxUTF6am9kelUzR19TeTdURXUxUWhReGJUeUtpOVRPREgwOUJiWW9wNTJ3ZnRyY0pHTWdsdzZxbDN3T2VucGpfNjh1Y0FSOU1QVFdWaE4xam4zeEhkcmVVdC1mNWNlOENoQ2huMWIxTlpTakZ4TXZXcl9hTk1zRV9jcHNvaHZHbHh1R25KSU0xZGlIa2s?oc=5",
+     "date": "2026-12-28T08:37:23+00:00",
+     "fiabilite": 1
+    }
+   ],
+   "signaux": [
+    "SIG-f97622667bd3"
+   ]
+  }
+ ],
+ "publications": [
+  {
+   "id": "2026-12-28-RADAR-REVUE",
+   "type": "revue_de_presse",
+   "origine": "radar",
+   "canaux": [
+    "telegram_chaine"
+   ],
+   "titre": "Revue de presse du Radar",
+   "texte": "📡 COSES VEILLE — Revue de presse du lundi 28 décembre 2026\nÉdition automatique du Radar : titres, extraits et liens des sources, sans commentaire.\n\nVoici les titres du jour dans l'espace AES, en Kama (Afrique) et dans le monde.\n\n🔴 BURKINA FASO\n• Loi de règlement au titre du Budget de l’Etat, exercice 2025: l’inflation s’établit à -0,5% en 2025, contre 4,2% en 2024\n  • Grâce à la maîtrise des prix des denrées alimentaires • Une croissance de 5,3% en 2025, après 4,8% en 2024 • Les recettes se chiffraient, respectivement à 3.461.010.882.079 FCFA, avec des dépenses de…\n  L'Économiste du Faso — https://leconomistedufaso.com/2026/12/28/loi-de-reglement-au-titre-du-budget-de-letat-exercice-2025-linflation-setablit-a-05-en-2025-contre-42-en-2024/\n• 𝐃𝐣𝐢𝐛𝐨 : 𝐥𝐞 𝐏𝐫𝐞𝐦𝐢𝐞𝐫 𝐦𝐢𝐧𝐢𝐬𝐭𝐫𝐞 𝐞́𝐜𝐡𝐚𝐧𝐠𝐞 𝐚𝐯𝐞𝐜 𝐥𝐞𝐬 𝐜𝐨𝐫𝐩𝐬 𝐜𝐨𝐧𝐬𝐭𝐢𝐭𝐮𝐞́𝐬 𝐝𝐮 𝐒𝐨𝐮𝐦\n  Le Camarade Premier ministre, Chef du Gouvernement, Rimtalba Jean Emmanuel Ouédraogo, a reçu en audience, ce dimanche 27 décembre 2026 à Djibo, les corps constitués de la région du Soum. À cette occasion, il a salué le…\n  Sidwaya — https://www.sidwaya.info/2026/12/28/%f0%9d%90%83%f0%9d%90%a3%f0%9d%90%a2%f0%9d%90%9b%f0%9d%90%a8-%f0%9d%90%a5%f0%9d%90%9e-%f0%9d%90%8f%f0%9d%90%ab%f0%9d%90%9e%f0%9d%90%a6%f0%9d%90%a2%f0%9d%90%9e%f0%9d%90%ab-%f0%9d%90%a6%f0%9d%90%a2/\n• Evaluations des politiques et institutions nationales: le Burkina Faso consolide ses performances\n  • Des efforts de gestion économique qui payent • Un meilleur alignement entre budgets et priorités politiques • Les marges de progression institutionnelle au Mali et au Niger Dans son rapport 2026 sur l’Évaluation des…\n  L'Économiste du Faso — https://leconomistedufaso.com/2026/12/28/evaluations-des-politiques-et-institutions-nationales-le-burkina-faso-consolide-ses-performances/\n• Hausse des recettes fiscales en 2027: proposition de nouvelles mesures fiscales\n  • Portant sur la généralisation de la télédéclaration et du télépaiement • L’autoliquidation de la taxe foncière des sociétés et la réforme de la contribution des patentes • Le projet de loi de finances initiale,…\n  L'Économiste du Faso — https://leconomistedufaso.com/2026/12/28/hausse-des-recettes-fiscales-en-2027-proposition-de-nouvelles-mesures-fiscales/\n\n🟢 MALI\n• Le Soudan accuse l’Éthiopie d’avoir soutenu une attaque de 5 000 combattants à sa frontière orientale\n  Plus de 500 véhicules de combat et 100 motos blindées auraient franchi la frontière depuis le territoire éthiopien Le Soudan a affirmé dimanche qu’environ 5 000 combattants avaient attaqué sa frontière orientale avec «…\n  Bamada.net — https://bamada.net/le-soudan-accuse-lethiopie-davoir-soutenu-une-attaque-de-5-000-combattants-a-sa-frontiere-orientale\n\n🟠 NIGER\n• Tillabéri : Ouverture de la 6è session du Comité de pilotage du Projet de Gestion Intégrée des Paysages (PGIP)\n  Présidée par le Secrétaire Général du ministère de l’Environnement, de l’Hydraulique et de l’Assainissement également President du COPIL du PGIP, Monsieur Awali Rabo, la cérémonie d’ouverture de la 6ème session du…\n  Le Sahel (ONEP) — https://www.lesahel.org/tillaberi-ouverture-de-la-6e-session-du-comite-de-pilotage-du-projet-de-gestion-integree-des-paysages-pgip/\n• Dosso : Le PRAPS-2 tient la 11è session ordinaire de son Comité national de pilotage\n  La 11è session ordinaire du Comité national de pilotage du Projet régional d’appui au pastoralisme au Sahel (PRAPS-2) s’est ouverte, le mercredi 23 décembre 2026 à Dosso. Présidée par l’Inspectrice générale des…\n  Le Sahel (ONEP) — https://www.lesahel.org/dosso-le-praps-2-tient-la-11e-session-ordinaire-de-son-comite-national-de-pilotage/\n• Plateforme eTresorNiger : La DGTCP achève la sensibilisation de ses agents dans les huit régions du Niger\n  La Direction Générale du Trésor et de la Comptabilité Publique (DGT/CP) a bouclé, le jeudi 24 décembre 2026 à Niamey, sa tournée nationale de sensibilisation sur eTresorNiger, sa nouvelle plateforme de paiement, une…\n  Le Sahel (ONEP) — https://www.lesahel.org/plateforme-etresorniger-la-dgtcp-acheve-la-sensibilisation-de-ses-agents-dans-les-huit-regions-du-niger/\n• Clôture de la 11è édition du championnat d’athlétisme des FAN : La GNN se classe première au classement général\n  Après trois jours d’affrontements sans relâche entre 25 équipes, les compétitions de la 11è édition du championnat d’athlétisme des Forces armées nigériennes ont pris fin le jeudi 24 décembre 2026 au Stade Général…\n  Le Sahel (ONEP) — https://www.lesahel.org/cloture-de-la-11e-edition-du-championnat-dathletisme-des-fan-la-gnn-se-classe-premiere-au-classement-general/\n\n🌍 KAMA\n• Soudan-Ethiopie : l’UA appelle à une cessation immédiate des hostilités\n  Soudan-Ethiopie : l’UA appelle à une cessation immédiate des hostilités APAnews - Agence de Presse Kamite\n  APA News — https://fr.apanews.net/diplomacy/soudan-ethiopie-lua-appelle-a-une-cessation-immediate-des-hostilites/\n• Soudan : vers un nouveau front à la frontière éthiopienne ?\n  La tension monte entre le Soudan et l’Éthiopie. Dimanche, les autorités soudanaises ont qualifié leur voisin d’« État agresseur », l’accusant de faciliter les attaques des Forces de soutien rapide, en guerre contre…\n  Africanews — http://fr.africanews.com/2026/12/28/soudan-vers-un-nouveau-front-a-la-frontiere-ethiopienne/\n• La BOAD confirme une cyberattaque par rançongiciel et ouvre des investigations\n  La Banque Ouest Kamite de Développement (BOAD) confirme avoir identifié un incident de cybersécurité de type rançongiciel (ransomware), accompagné d'une divulgation non autorisée de données, observée sur des sources…\n  Agence Ecofin — https://www.agenceecofin.com/actualites-numerique/2812-144701-la-boad-confirme-une-cyberattaque-par-rancongiciel-et-ouvre-des-investigations\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  },
+  {
+   "id": "2026-12-28-RADAR-INVITES",
+   "type": "message_invites",
+   "origine": "radar",
+   "canaux": [
+    "whatsapp",
+    "facebook"
+   ],
+   "titre": "À la une (invités)",
+   "texte": "📡 COSES VEILLE — 28 décembre 2026\n\nÀ la une aujourd'hui dans l'espace AES et en Kama (Afrique) :\n\n🟠 Loi de règlement au titre du Budget de l’Etat, exercice 2025: l’inflation s’établit à -0,5% en 2025, contre 4,2% en 2024\n🟢 𝐃𝐣𝐢𝐛𝐨 : 𝐥𝐞 𝐏𝐫𝐞𝐦𝐢𝐞𝐫 𝐦𝐢𝐧𝐢𝐬𝐭𝐫𝐞 𝐞́𝐜𝐡𝐚𝐧𝐠𝐞 𝐚𝐯𝐞𝐜 𝐥𝐞𝐬 𝐜𝐨𝐫𝐩𝐬 𝐜𝐨𝐧𝐬𝐭𝐢𝐭𝐮𝐞́𝐬 𝐝𝐮 𝐒𝐨𝐮𝐦\n🟢 Tillabéri : Ouverture de la 6è session du Comité de pilotage du Projet de Gestion Intégrée des Paysages (PGIP)\n\nTous les titres et les liens des sources sur notre chaîne Telegram : lien ci-dessous 👇\n\nCOSES — Coalition Ouverte de Soutien aux États du Sahel (anciennement COSAES-RUK Coalition des OSC de Soutien à l'AES pour les Royaumes Unis de Kama/États-Unis d'Afrique) 👇🏾👇🏿👇\nStatut : Déclaration d'existence déposée. Dossier en cours d'examen.\n\n✊🏿 Pour la libération totale de Kama !\n𝐋𝐚 𝐏𝐚𝐭𝐫𝐢𝐞 𝐨𝐮 𝐥𝐚 𝐦𝐨𝐫𝐭, 𝐧𝐨𝐮𝐬 𝐯𝐚𝐢𝐧𝐜𝐫𝐨𝐧𝐬 !\n\n📢 REJOIGNEZ-NOUS\n📡 Chaîne Telegram (l'actualité détaillée) :\nhttps://t.me/+OPyDzcwNH5gzODFk\n💬 Groupe Telegram (débats et échanges) :\nhttps://t.me/+TjOYoqF9JFs0MGY0\n🟢 Groupe WhatsApp :\nhttps://chat.whatsapp.com/EpTsiaS0Ju87xowJrZxRJh\n🎵 TikTok : https://www.tiktok.com/@cosaesruk\n📘 Facebook : https://www.facebook.com/profile.php?id=61559969762984\n\n#Mali #Niger #BurkinaFaso #AES #Souveraineté #COSES #Kama",
+   "image": null,
+   "statut": "brouillon"
+  }
+ ],
+ "signaux": [
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Mopti : les restrictions de circulation nocturne maintenues jusqu’en janvier 2027",
+   "lien": "https://maliactu.net/mopti-les-restrictions-de-circulation-nocturne-maintenues-jusquen-janvier-2027/",
+   "date_publication": "2026-12-28T09:04:31+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Mopti : les restrictions de circulation nocturne maintenues jusqu’en janvier 2027 Les habitants de la région de Mopti devront continuer à respecter les restrictions de circulation nocturne. Les autorités…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-9a0966b06ec4",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R04",
+   "source_nom": "Sahel Intelligence",
+   "titre": "Burkina Faso : 130 millions d’euros pour les importations de carburants",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0FEYWl5ZWV5N182OVRlM2xuUzJRYjJtcnVPa2VUX3I0ckoxR2hhWlVJblFCUTRwMFAzdUZnMmVxcnRpOVIzTlU4T3NjMlhVUVdLT0hRN3NSU3duTE1ELVE4STAzbXdjTHY4S1dZOVFQWE54MWVNZmM5WE9sb3BxaEpUSGVqdFRraktJLVAwb0VlSDVJNWVMYmszb3FONE9YTmtMY0tWNVFOMFQyaGhB?oc=5",
+   "date_publication": "2026-12-28T09:00:36+00:00",
+   "extrait": "Burkina Faso : 130 millions d’euros pour les importations de carburants Sahel Intelligence",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-240531346c15",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Charbon de tiges de coton : près de Bamako, la tige brûlée au champ devient boulet",
+   "lien": "https://maliactu.net/charbon-de-tiges-de-coton-pres-de-bamako-la-tige-brulee-au-champ-devient-boulet/",
+   "date_publication": "2026-12-28T09:00:18+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Charbon de tiges de coton : près de Bamako, la tige brûlée au champ devient boulet À N'Gabacoro, sur la route de Koulikoro, une petite entreprise née en 2005 a carbonisé, broyé et pressé en boulets la tige…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-a8e057bca49b",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C09",
+   "source_nom": "Agence Ecofin",
+   "titre": "La BOAD confirme une cyberattaque par rançongiciel et ouvre des investigations",
+   "lien": "https://www.agenceecofin.com/actualites-numerique/2812-144701-la-boad-confirme-une-cyberattaque-par-rancongiciel-et-ouvre-des-investigations",
+   "date_publication": "2026-12-28T08:59:49+00:00",
+   "extrait": "La Banque Ouest Africaine de Développement (BOAD) confirme avoir identifié un incident de cybersécurité de type rançongiciel (ransomware), accompagné d'une divulgation non autorisée de données, observée sur des sources externes. Dès ...",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-45f7929f8688",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": [
+    "attaque"
+   ]
+  },
+  {
+   "source_id": "C15",
+   "source_nom": "Agence de presse sénégalaise (APS)",
+   "titre": "Diawara étrenne son stade municipal à gazon synthétique",
+   "lien": "https://aps.sn/diawara-etrenne-son-stade-municipal-a-gazon-synthetique/",
+   "date_publication": "2026-12-28T08:59:10+00:00",
+   "extrait": "Diawara étrenne son stade municipal à gazon synthétique Diawara, 28 déc (APS) – Le ministre de la Culture, de l’Artisanat et du Tourisme, Alpha Thiam, a procédé, dimanche soir, à l’inauguration du nouveau stade municipal de la commune de Diawara, dans le département de Bakel (est). D’un coût de…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-886e369a0ae4",
+   "pays": [],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Mali : les excès de vitesse bientôt surveillés par des caméras",
+   "lien": "https://maliactu.net/mali-les-exces-de-vitesse-bientot-surveilles-par-des-cameras/",
+   "date_publication": "2026-12-28T08:59:05+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Mali : les excès de vitesse bientôt surveillés par des caméras Les automobilistes maliens pourraient être soumis à de nouveaux dispositifs de contrôle routier dès 2027. L’Agence nationale de la sécurité…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-755fd01b32c2",
+   "pays": [
+    "ML"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C11",
+   "source_nom": "Benin Web TV",
+   "titre": "Bénin: les acteurs de l’électricité en tournée d’inspection sur les infrastructures",
+   "lien": "https://beninwebtv.bj/benin-les-acteurs-de-lelectricite-en-tournee-dinspection-sur-les-infrastructures/",
+   "date_publication": "2026-12-28T08:56:48+00:00",
+   "extrait": "Les principaux opérateurs du secteur électrique béninois ont effectué, le vendredi 25 décembre 2026, une tournée d’inspection sur plusieurs infrastructures névralgiques du réseau national. Conduite par la Société béninoise de production d’électricité (SBPE), cette opération s’est déroulée en…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-136c9bc4d58f",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A14",
+   "source_nom": "Le Sahel (ONEP)",
+   "titre": "Dosso : Le PRAPS-2 tient la 11è session ordinaire de son Comité national de pilotage",
+   "lien": "https://www.lesahel.org/dosso-le-praps-2-tient-la-11e-session-ordinaire-de-son-comite-national-de-pilotage/",
+   "date_publication": "2026-12-28T08:54:49+00:00",
+   "extrait": "La 11è session ordinaire du Comité national de pilotage du Projet régional d’appui au pastoralisme au Sahel (PRAPS-2) s’est ouverte, le mercredi 23 décembre 2026 à Dosso. Présidée par l’Inspectrice générale des services du ministère de l’Agriculture et de l’Élevage, Mme Kadi Hassane, cette…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "NE",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-161365e84576",
+   "pays": [],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A14",
+   "source_nom": "Le Sahel (ONEP)",
+   "titre": "Plateforme eTresorNiger : La DGTCP achève la sensibilisation de ses agents dans les huit régions du Niger",
+   "lien": "https://www.lesahel.org/plateforme-etresorniger-la-dgtcp-acheve-la-sensibilisation-de-ses-agents-dans-les-huit-regions-du-niger/",
+   "date_publication": "2026-12-28T08:52:17+00:00",
+   "extrait": "La Direction Générale du Trésor et de la Comptabilité Publique (DGT/CP) a bouclé, le jeudi 24 décembre 2026 à Niamey, sa tournée nationale de sensibilisation sur eTresorNiger, sa nouvelle plateforme de paiement, une étape décisive dans la modernisation des finances publiques nigériennes menée avec…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "NE",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-c482d9c34275",
+   "pays": [
+    "NE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A14",
+   "source_nom": "Le Sahel (ONEP)",
+   "titre": "Clôture de la 11è édition du championnat d’athlétisme des FAN : La GNN se classe première au classement général",
+   "lien": "https://www.lesahel.org/cloture-de-la-11e-edition-du-championnat-dathletisme-des-fan-la-gnn-se-classe-premiere-au-classement-general/",
+   "date_publication": "2026-12-28T08:49:51+00:00",
+   "extrait": "Après trois jours d’affrontements sans relâche entre 25 équipes, les compétitions de la 11è édition du championnat d’athlétisme des Forces armées nigériennes ont pris fin le jeudi 24 décembre 2026 au Stade Général Seyni Kountché. Suite au classement général, la Garde Nationale du Niger (GNN) a…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "NE",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-d434f61b5693",
+   "pays": [
+    "NE"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R12",
+   "source_nom": "APAnews - Agence de Presse Africaine",
+   "titre": "Soudan-Ethiopie : l’UA appelle à une cessation immédiate des hostilités",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3pQMnF2c240Z1JHVXptcEtwQm1hV0U3Y2pJa3hweHJpMUxnOFpBNkdQMi1nSDNTQTA2SEdkakRjYk8tTmdWY1poVXNmTTYzd0VzRFVxRTg4U3RIZE1TeGdKbUpYQTM0YVBNdmp5ZEZEb3kzM2o5VnNGMFFwVE1tN2xVdnBTQURicDBQQldSSWF4c2dXNTNjZ0ZCWjdtR1dBbUFYTQ?oc=5",
+   "date_publication": "2026-12-28T08:47:17+00:00",
+   "extrait": "Soudan-Ethiopie : l’UA appelle à une cessation immédiate des hostilités APAnews - Agence de Presse Africaine",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "KAMA",
+   "methode": "recherche",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-1ac388c8ae8d",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A14",
+   "source_nom": "Le Sahel (ONEP)",
+   "titre": "Lutte traditionnelle scolaire : La 5ᵉ édition du Championnat national de lutte traditionnelle scolaire en apothéose",
+   "lien": "https://www.lesahel.org/lutte-traditionnelle-scolaire-la-5%e1%b5%89-edition-du-championnat-national-de-lutte-traditionnelle-scolaire-en-apotheose/",
+   "date_publication": "2026-12-28T08:46:52+00:00",
+   "extrait": "En marge de la cérémonie officielle d’ouverture de la 47è édition du Sabre national de lutte traditionnelle « Kokowa » Zinder 2026, les deux finales de la 5è édition du Championnat national de lutte traditionnelle scolaire se sont déroulées, le mardi 22 décembre 2026, en présence du ministre de la…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "NE",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-2e74e20c1c11",
+   "pays": [
+    "NE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C09",
+   "source_nom": "Agence Ecofin",
+   "titre": "Sénégal : le secteur du numérique visé par de nouvelles taxes",
+   "lien": "https://www.agenceecofin.com/actualites-numerique/2812-144700-senegal-le-secteur-du-numerique-vise-par-de-nouvelles-taxes",
+   "date_publication": "2026-12-28T08:43:33+00:00",
+   "extrait": "L'Etat sénégalais entend tirer davantage de recettes fiscales de l’expansion de son économie numérique. Dans un contexte de modernisation de l'administration fiscale et d’élargissement de l’assiette imposable, il cible notamment les multinationales technologiques et les acteurs des plateformes…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-13ddad26327f",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "D_economie",
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C09",
+   "source_nom": "Agence Ecofin",
+   "titre": "En Somalie, la menace de Trump sur l’argent de la diaspora tombe mal",
+   "lien": "https://www.agenceecofin.com/actualites/2812-144699-en-somalie-la-menace-de-trump-sur-l-argent-de-la-diaspora-tombe-mal",
+   "date_publication": "2026-12-28T08:41:01+00:00",
+   "extrait": "Confrontée aux conséquences de sécheresses successives et au renchérissement des produits alimentaires et énergétiques importés, la Somalie peine à consolider sa reprise économique. Le Fonds monétaire international prévoit un ralentissement de sa croissance à 2,3 % en 2026.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-19ab980928a1",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R12",
+   "source_nom": "Jeune Afrique",
+   "titre": "Maroc-Afrique : dix ans après, le besoin d’un nouveau souffle – par François Soudan",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWVYxcUVKZ2tEVDNtZEdydnBFUTdUZHpXaUZBNmpobG9ObHh6aGNKdnhFX09LYncxUTF6am9kelUzR19TeTdURXUxUWhReGJUeUtpOVRPREgwOUJiWW9wNTJ3ZnRyY0pHTWdsdzZxbDN3T2VucGpfNjh1Y0FSOU1QVFdWaE4xam4zeEhkcmVVdC1mNWNlOENoQ2huMWIxTlpTakZ4TXZXcl9hTk1zRV9jcHNvaHZHbHh1R25KSU0xZGlIa2s?oc=5",
+   "date_publication": "2026-12-28T08:37:23+00:00",
+   "extrait": "Maroc-Afrique : dix ans après, le besoin d’un nouveau souffle – par François Soudan Jeune Afrique",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "KAMA",
+   "methode": "recherche",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-f97622667bd3",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "BULLETIN D’INFORMATION DU 20 AU 24 DECEMBRE 2026",
+   "lien": "https://leconomistedufaso.com/2026/12/28/bulletin-dinformation-du-20-au-24-decembre-2026/",
+   "date_publication": "2026-12-28T08:37:19+00:00",
+   "extrait": "The post BULLETIN D’INFORMATION DU 20 AU 24 DECEMBRE 2026 appeared first on L'economiste du faso .",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-69dc2123c9b4",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "Distinctions honorifiques: et de trois pour L’Economiste du Faso",
+   "lien": "https://leconomistedufaso.com/2026/12/28/distinctions-honorifiques-et-de-trois-pour-leconomiste-du-faso/",
+   "date_publication": "2026-12-28T08:33:46+00:00",
+   "extrait": "• Mme HEBIE/SAWADOGO Elsa Sandrine, distinguée par l’ARCOD • Avec 41 autres professionnels des médias • Un parcours professionnel reconnu par la Nation «Mme HEBIE/SAWADOGO D. Elsa Sandrine C. Au nom du président du Faso et en vertu des pouvoirs qui me sont conférés, nous vous faisons Chevalier de…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-1dc96d20ea7a",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D07",
+   "source_nom": "BBC Afrique",
+   "titre": "Trump affirme que les États-Unis ont mené une « frappe de précision » contre Cuba, « détruisant » une installation militaire à La Havane",
+   "lien": "https://www.bbc.com/afrique/articles/cq4ggz82e4j2o?at_medium=RSS&at_campaign=rss",
+   "date_publication": "2026-12-28T08:31:17+00:00",
+   "extrait": "L'attaque américaine contre Cuba intervient après plusieurs semaines de tensions entre les deux pays et la mobilisation de matériel, de personnel et de navires militaires américains.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-dec49e07061b",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": [
+    "attaque"
+   ]
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "COMMUNIQUE DE PRESSE: la BRVM célèbre ses 30 ans : 18 décembre 1996 -18 décembre 2026",
+   "lien": "https://leconomistedufaso.com/2026/12/28/communique-de-presse-la-brvm-celebre-ses-30-ans-18-decembre-1996-18-decembre-2026/",
+   "date_publication": "2026-12-28T08:28:49+00:00",
+   "extrait": "Abidjan, le 22 décembre 2026 – La Bourse régionale des valeurs mobilières (BRVM) a célébré son 30e anniversaire avec un Village de la Bourse ouvert au grand public le 17 décembre et une conférence internationale, suivie d’un dîner de gala le 18 décembre. Portée sur les fonts baptismaux le 18…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-85f1debc9147",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C11",
+   "source_nom": "Benin Web TV",
+   "titre": "Bénin: que savoir du lénacapavir, le nouvel antiviral injectable contre le VIH ?",
+   "lien": "https://beninwebtv.bj/benin-que-savoir-du-lenacapavir-le-nouvel-antiviral-injectable-contre-le-vih/",
+   "date_publication": "2026-12-28T08:28:35+00:00",
+   "extrait": "Depuis le 23 décembre 2026, le Bénin propose le lénacapavir dans son offre de prévention contre le VIH. Contrairement à une idée fréquemment répandue, il ne s’agit pas d’un vaccin mais d’un antirétroviral innovant appartenant à la classe des inhibiteurs de capside. Alors qu’un vaccin apprend au…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-bfc891c6e049",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Guinée : près d’une jeune femme sur deux mariée avant 18 ans, le défi d’une génération privée de choix",
+   "lien": "https://maliactu.net/guinee-pres-dune-jeune-femme-sur-deux-mariee-avant-18-ans-le-defi-dune-generation-privee-de-choix/",
+   "date_publication": "2026-12-28T08:25:15+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Guinée : près d’une jeune femme sur deux mariée avant 18 ans, le défi d’une génération privée de choix Refuser un mariage imposé ne suffit pas toujours à retrouver sa liberté. En Guinée, où 47 % des femmes…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-4098733cac3c",
+   "pays": [
+    "ML",
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B12",
+   "source_nom": "Bamada.net",
+   "titre": "SOFARA SOUS MESURES SÉCURITAIRES RENFORCÉES : LES GROSSES MOTOS DÉSORMAIS INTERDITES DE SORTIE ET D’ENTRÉE JUSQU’À NOUVEL ORDRE",
+   "lien": "https://bamada.net/sofara-sous-mesures-securitaires-renforcees-les-grosses-motos-desormais-interdites-de-sortie-et-dentree-jusqua-nouvel-ordre",
+   "date_publication": "2026-12-28T08:23:43+00:00",
+   "extrait": "Les autorités renforcent les mesures de sécurité à Sofara, dans le Cercle de Djenné. Désormais, les grosses cylindrées ne sont plus autorisées à entrer dans la localité, ni à en sortir, et ce, jusqu’à nouvel ordre. La décision a été portée à la connaissance des habitants par un crieur…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-f8cde4a0f389",
+   "pays": [],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "Protection des données statistiques: 16 agents de l’INSD s’engagent devant la Justice",
+   "lien": "https://leconomistedufaso.com/2026/12/28/protection-des-donnees-statistiques-16-agents-de-linsd-sengagent-devant-la-justice/",
+   "date_publication": "2026-12-28T08:21:53+00:00",
+   "extrait": "• Au terme de deux ans de formation • Une exigence à la fois légale et professionnelle • Pour les assermentés, une invite à la responsabilité ​La salle de jugement du Pôle économique et financier du Tribunal de Grande instance Ouaga 1 a abrité, le 23 décembre 2026, plusieurs prestations de…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-07f7c3782a3c",
+   "pays": [],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Kuveyt Türk Genel Müdürü Uyan, 2027'de finansman maliyetlerinin gerilemesini öngörüyor",
+   "lien": "https://www.aa.com.tr/tr/ekonomi/kuveyt-turk-genel-muduru-uyan-2027de-finansman-maliyetlerinin-gerilemesini-ongoruyor/4173055",
+   "date_publication": "2026-12-28T08:18:00+00:00",
+   "extrait": "Kuveyt Türk Genel Müdürü Ufuk Uyan, katılım finans sektörünün 2026 yılını sağlıklı ve sürdürülebilir bir büyüme performansıyla tamamladığını ve Türkiye’nin finansal sistemindeki stratejik konumunu daha da güçlendirdiğini belirtti.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-4a4c0b2ba130",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "Fourniture locale à IAMGOLD Essakane SA: « Essakane Fournisseurs Impact » pour ouvrir un marché de plus de 250 milliards FCFA aux PME",
+   "lien": "https://leconomistedufaso.com/2026/12/28/fourniture-locale-a-iamgold-essakane-sa-essakane-fournisseurs-impact-pour-ouvrir-un-marche-de-plus-de-250-milliards-fcfa-aux-pme/",
+   "date_publication": "2026-12-28T08:17:30+00:00",
+   "extrait": "• Un programme à mettre en œuvre sur 9 mois • 25 PME à accompagner • Capter le marché annuel de 250 milliards FCFA d’Essakane Comment permettre aux petites et moyennes entreprises (PME) burkinabè de capter une part croissante de la commande minière ? À l’occasion de la deuxième édition de sa Table…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-332dc575e8af",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "E_ressources"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "Evaluations des politiques et institutions nationales: le Burkina Faso consolide ses performances",
+   "lien": "https://leconomistedufaso.com/2026/12/28/evaluations-des-politiques-et-institutions-nationales-le-burkina-faso-consolide-ses-performances/",
+   "date_publication": "2026-12-28T08:12:33+00:00",
+   "extrait": "• Des efforts de gestion économique qui payent • Un meilleur alignement entre budgets et priorités politiques • Les marges de progression institutionnelle au Mali et au Niger Dans son rapport 2026 sur l’Évaluation des politiques et des institutions nationales (CPIA), consacré aux performances de…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-fee08b4d282b",
+   "pays": [
+    "BF",
+    "ML",
+    "NE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": [
+    "budget"
+   ]
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "Hausse des recettes fiscales en 2027: proposition de nouvelles mesures fiscales",
+   "lien": "https://leconomistedufaso.com/2026/12/28/hausse-des-recettes-fiscales-en-2027-proposition-de-nouvelles-mesures-fiscales/",
+   "date_publication": "2026-12-28T08:09:00+00:00",
+   "extrait": "• Portant sur la généralisation de la télédéclaration et du télépaiement • L’autoliquidation de la taxe foncière des sociétés et la réforme de la contribution des patentes • Le projet de loi de finances initiale, exercice 2027, en parle En 2027, le gouvernement burkinabè entend implémenter de…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-f19d34fe34a5",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": [
+    " loi "
+   ]
+  },
+  {
+   "source_id": "C15",
+   "source_nom": "Agence de presse sénégalaise (APS)",
+   "titre": "Les sujets économiques, dont la réforme du Code des impôts, parmi les plus en vue",
+   "lien": "https://aps.sn/les-sujets-economiques-dont-la-reforme-du-code-des-impots-parmi-les-plus-en-vue/",
+   "date_publication": "2026-12-28T08:04:28+00:00",
+   "extrait": "Les sujets économiques, dont la réforme du Code des impôts, parmi les plus en vue Dakar 28 déc (APS) – La réforme du Code général des impôts, les Bourses de sécurité familiale et divers autres sujets résument le menu des quotidiens parvenus lundi à l’APS. Rejeté en commission par les députés, le…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-a0d102cddb4d",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite",
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "Loi de règlement au titre du Budget de l’Etat, exercice 2025: l’inflation s’établit à -0,5% en 2025, contre 4,2% en 2024",
+   "lien": "https://leconomistedufaso.com/2026/12/28/loi-de-reglement-au-titre-du-budget-de-letat-exercice-2025-linflation-setablit-a-05-en-2025-contre-42-en-2024/",
+   "date_publication": "2026-12-28T08:03:56+00:00",
+   "extrait": "• Grâce à la maîtrise des prix des denrées alimentaires • Une croissance de 5,3% en 2025, après 4,8% en 2024 • Les recettes se chiffraient, respectivement à 3.461.010.882.079 FCFA, avec des dépenses de 4.074.937.145.546 FCFA. L’économie burkinabè s’est bien comportée en 2025, selon la Loi de…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-bd704bb05b04",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": [
+    " loi ",
+    "budget"
+   ]
+  },
+  {
+   "source_id": "C09",
+   "source_nom": "Agence Ecofin",
+   "titre": "La relance du rail sud-africain profite encore inégalement aux exportations minières",
+   "lien": "https://www.agenceecofin.com/actualites-infrastructures/2812-144698-la-relance-du-rail-sud-africain-profite-encore-inegalement-aux-exportations-minieres",
+   "date_publication": "2026-12-28T08:01:43+00:00",
+   "extrait": "La progression du fret ferroviaire sud-africain révèle des évolutions contrastées entre les principales filières minières du pays. Cette divergence s’inscrit dans un contexte où la logistique reste un enjeu stratégique pour une économie fortement dépendante des exportations ...",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-a72c668aeb60",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "Neema Agricole du Faso: du business dans l’agriculture",
+   "lien": "https://leconomistedufaso.com/2026/12/28/neema-agricole-du-faso-du-business-dans-lagriculture/",
+   "date_publication": "2026-12-28T08:00:59+00:00",
+   "extrait": "• De la semence certifiée au départ • Du riz étuvé, du poisson et de la banane plantain par la suite • Et toujours une plus-value entre deux activités Il y a des entreprises qui se racontent en chiffres, d’autres en destin. NAFASO, Neema Agricole du Faso, se raconte des deux manières à la fois. ……",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-9c2f317e71e4",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B02",
+   "source_nom": "Burkina24",
+   "titre": "Communiqué | CAMEG : Fermeture des magasins pour inventaires",
+   "lien": "https://burkina24.com/2026/12/28/communique-cameg-fermeture-des-magasins-pour-inventaires-2/",
+   "date_publication": "2026-12-28T08:00:43+00:00",
+   "extrait": "La CAMEG informe son aimable clientèle qu’en raison des inventaires de fin d’année, ses magasins de vente resteront fermés du mercredi 30 décembre 2026 au jeudi 14 janvier 2027 inclus. Cette fermeture concerne les agences commerciales de la CAMEG Ouagadougou I et II, Bobo-Dioulasso, Fada-N’Gourma,…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-d2ad664f795b",
+   "pays": [
+    "BF"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C09",
+   "source_nom": "Agence Ecofin",
+   "titre": "BOAD : une attaque informatique entraîne une divulgation non autorisée de données",
+   "lien": "https://www.agenceecofin.com/actualites-finance/2812-144697-boad-une-attaque-informatique-entraine-une-divulgation-non-autorisee-de-donnees",
+   "date_publication": "2026-12-28T07:58:55+00:00",
+   "extrait": "La Banque ouest-africaine de développement (BOAD) a annoncé avoir subi une cyberattaque par rançongiciel ayant entraîné une fuite d’informations. Le groupe LockBit 5.0 revendique l’attaque et affirme avoir dérobé 257 Go de données. La banque mène des investigations pour établir l’étendue ...",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-36fbaa05281a",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": [
+    "attaque"
+   ]
+  },
+  {
+   "source_id": "B12",
+   "source_nom": "Bamada.net",
+   "titre": "Insécurité à Sikasso : le 2e arrondissement met la main sur un membre présumé d’un réseau de braqueurs",
+   "lien": "https://bamada.net/insecurite-a-sikasso-le-2e-arrondissement-met-la-main-sur-un-membre-presume-dun-reseau-de-braqueurs",
+   "date_publication": "2026-12-28T07:58:38+00:00",
+   "extrait": "Dans le cadre du renforcement des actions de lutte contre la criminalité et la délinquance, engagées par le Directeur Régional de la Police Nationale de Sikasso, le Contrôleur Principal de Police Joseph DIAWARA, le Commissariat de Police du 2e Arrondissement de Sikasso, dirigé par le Commissaire…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-70f0a96ea1d9",
+   "pays": [],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B04",
+   "source_nom": "L'Économiste du Faso",
+   "titre": "Dépenses énergétiques de l’État: des réflexions pour réduire la facture",
+   "lien": "https://leconomistedufaso.com/2026/12/28/depenses-energetiques-de-letat-des-reflexions-pour-reduire-la-facture/",
+   "date_publication": "2026-12-28T07:55:55+00:00",
+   "extrait": "• Lors de la 2e session ordinaire du CASEM Energie • Les dépenses publiques en électricité en hausse de 19% sur quatre ans • Des performances sectorielles au vert, malgré les défis Chaque année, le fonctionnement des infrastructures administratives burkinabè absorbe une part croissante des…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-a3945b52aac6",
+   "pays": [
+    "BF"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B13",
+   "source_nom": "Mali Actu",
+   "titre": "Taekwondo : Ismaël Coulibaly retrouve Bamako après son sacre mondial",
+   "lien": "https://maliactu.net/taekwondo-ismael-coulibaly-retrouve-bamako-apres-son-sacre-mondial/",
+   "date_publication": "2026-12-28T07:54:45+00:00",
+   "extrait": "Mali Actu - maliactu.net - Mali Actualités, Les Actus et Informations sur le Mali Mali Actu Taekwondo : Ismaël Coulibaly retrouve Bamako après son sacre mondial Le champion malien de taekwondo, Ismaël Coulibaly, est de retour au pays avec un nouveau titre à son palmarès. Sacré Kombat Taekwondo…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-fc53b92cfbcc",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R05",
+   "source_nom": "Mali Actu",
+   "titre": "Taekwondo : Ismaël Coulibaly retrouve Bamako après son sacre mondial",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaG9RNmxnVDJVV2RuWnpGNWtDSDlDTUZKZEYxcnkyQkYxNFpxNDU4SS0yZlB5cWdiV0xUTVlxWVFDSUp0QlRMRk1TYTVOd2tvREF2WU1yWFMxdm5wUDU4Wl9uNmY5YnpXa0hOQXFpZXVTU3NkNjZpcXlqT0ZhRlNDT3VjblVWeHE5TDZ3czhEbGluUdIBmgFBVV95cUxPU2t4SUl2aEdzeFItN0RqTzh6a1ZZUUVvMmtPNHl5aUt5bmFEWDlDQkpLSmhGaGNUejdtalFEZnZqX05yVmNMRlBLMFA2cXZocEhpMk1xVnVRT1FONzdfSUFyQXgtYjVheHY0blppS0V6Yk1ycVRlSmdjeHZ2N2VwVHZydWU5T3puT3UwWjVmOUdtT1kzQ2U2ZXp3?oc=5",
+   "date_publication": "2026-12-28T07:54:45+00:00",
+   "extrait": "Taekwondo : Ismaël Coulibaly retrouve Bamako après son sacre mondial Mali Actu",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-c2a00e8b1b3d",
+   "pays": [
+    "ML"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "CAR: RCA_Analyse_Alertes_Janvier_Novembre_2026_Finale",
+   "lien": "https://reliefweb.int/report/central-african-republic/rcaanalysealertesjanviernovembre2026finale",
+   "date_publication": "2026-12-28T07:53:39+00:00",
+   "extrait": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Du 1er janvier au 30 novembre 2026, OCHA a recensé en République centrafricaine (RCA) 81 alertes validées à la suite de chocs ayant touché 92 467 personnes selon les…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-d4eed20b2435",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B12",
+   "source_nom": "Bamada.net",
+   "titre": "Un immeuble s’effondre en Allemagne: onze personnes recherchées",
+   "lien": "https://bamada.net/un-immeuble-seffondre-en-allemagne-onze-personnes-recherchees",
+   "date_publication": "2026-12-28T07:49:57+00:00",
+   "extrait": "Un immeuble d’habitation s’est effondré tôt lundi matin à Leverkusen, en Allemagne. «Pour le moment, nous estimons à onze le nombre de personnes portées disparues», ont indiqué les pompiers sur le réseau social X. Une personne a été secourue. La cause de l’effondrement est inconnue. Aucune…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-5d686a047fbe",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C11",
+   "source_nom": "Benin Web TV",
+   "titre": "Bénin: le gouvernement veux passer d’une administration de procédures à celle de résultats en 2027",
+   "lien": "https://beninwebtv.bj/benin-le-gouvernement-veux-passer-dune-administration-de-procedures-a-celle-de-resultats-en-2027/",
+   "date_publication": "2026-12-28T07:49:57+00:00",
+   "extrait": "Le ministre délégué Rodrigue Chaou a présidé la mise au vert des ordonnateurs, responsables de programmes budgétaires et gestionnaires, organisée par la Direction générale du Budget avec l’appui des structures du pôle économique et financier en prélude au lancement de l’exécution du budget 2027.…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-e381acf48212",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": [
+    "budget"
+   ]
+  },
+  {
+   "source_id": "B12",
+   "source_nom": "Bamada.net",
+   "titre": "«Pire que la Russie ou la Chine»: Trump s’en prend violemment à la Fed",
+   "lien": "https://bamada.net/pire-que-la-russie-ou-la-chine-trump-sen-prend-violemment-a-la-fed",
+   "date_publication": "2026-12-28T07:44:59+00:00",
+   "extrait": "Le président américain Donald Trump a estimé dimanche que la banque centrale américaine, la Fed, représentait «le plus grand et le plus dangereux ennemi» des États-Unis, davantage que tout autre pays au monde, même la Chine ou la Russie. Il l’accuse de «détruire» la richesse du pays. «La Réserve…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-7b1a3113ae88",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B12",
+   "source_nom": "Bamada.net",
+   "titre": "Le Soudan accuse l’Éthiopie d’avoir soutenu une attaque de 5 000 combattants à sa frontière orientale",
+   "lien": "https://bamada.net/le-soudan-accuse-lethiopie-davoir-soutenu-une-attaque-de-5-000-combattants-a-sa-frontiere-orientale",
+   "date_publication": "2026-12-28T07:40:42+00:00",
+   "extrait": "Plus de 500 véhicules de combat et 100 motos blindées auraient franchi la frontière depuis le territoire éthiopien Le Soudan a affirmé dimanche qu’environ 5 000 combattants avaient attaqué sa frontière orientale avec « le soutien direct des forces et de l’aviation éthiopiennes ». L’assaut a…",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-7899bdc46c24",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": [
+    "attaque"
+   ]
+  },
+  {
+   "source_id": "C07",
+   "source_nom": "Africanews",
+   "titre": "Soudan : vers un nouveau front à la frontière éthiopienne ?",
+   "lien": "http://fr.africanews.com/2026/12/28/soudan-vers-un-nouveau-front-a-la-frontiere-ethiopienne/",
+   "date_publication": "2026-12-28T06:56:41+00:00",
+   "extrait": "La tension monte entre le Soudan et l’Éthiopie. Dimanche, les autorités soudanaises ont qualifié leur voisin d’« État agresseur », l’accusant de faciliter les attaques des Forces de soutien rapide, en guerre contre l’armée soudanaise.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-f994f4a88fb2",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": [
+    "attaque"
+   ]
+  },
+  {
+   "source_id": "C15",
+   "source_nom": "Agence de presse sénégalaise (APS)",
+   "titre": "‎Performance des Lions à l’étranger : Jackson, Dieng et Sylla buteurs avant la trêve hivernale",
+   "lien": "https://aps.sn/performance-des-lions-a-letranger-jackson-dieng-et-sylla-buteurs-avant-la-treve-hivernale/",
+   "date_publication": "2026-12-27T22:37:52+00:00",
+   "extrait": "‎Performance des Lions à l’étranger : Jackson, Dieng et Sylla buteurs avant la trêve hivernale Dakar, 27 déc (APS) – Nicolas Jackson, Ibrahima Dieng et Massiré Sylla se sont illustrés ce week-end en trouvant le chemin des filets avec leurs clubs respectifs, dans un contexte marqué par la mise en…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-10b016951786",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C15",
+   "source_nom": "Agence de presse sénégalaise (APS)",
+   "titre": "Saisie de plus de 370 Kg de chanvre indien d’une contrevaleur de plus 37 millions FCFA (Douanes)",
+   "lien": "https://aps.sn/saisie-de-plus-de-370-kg-de-chanvre-indien-dune-contrevaleur-de-plus-37-millions-fcfa-douanes/",
+   "date_publication": "2026-12-27T22:02:42+00:00",
+   "extrait": "Saisie de plus de 370 Kg de chanvre indien d’une contrevaleur de plus 37 millions FCFA (Douanes) Fatick, 27 déc (APS) – Les Unités fluviomaritimes du Littoral Sud de la Brigade maritimes des douanes de Toubacouta (Fatick, centre-ouest) ont procédé à la saisie de 372 Kg de chanvre indien, d’une…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-e992dd673003",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "D_economie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C15",
+   "source_nom": "Agence de presse sénégalaise (APS)",
+   "titre": "‎Ligue 1 : le Jaraaf conforte son fauteuil, le Casa Sports signe sa première victoire de la saison",
+   "lien": "https://aps.sn/ligue-1-le-jaraaf-conforte-son-fauteuil-le-casa-sport-signe-sa-premiere-victoire-de-la-saison/",
+   "date_publication": "2026-12-27T20:18:36+00:00",
+   "extrait": "‎Ligue 1 : le Jaraaf conforte son fauteuil, le Casa Sports signe sa première victoire de la saison ‎Dakar, 27 déc (APS) – Le Jaraaf de Dakar a conforté son fauteuil de leader en battant Génération Foot (1-0), dimanche, en match comptant pour la 11e journée de la Ligue 1 de football, pendant que la…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-9515fefdcfe1",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C15",
+   "source_nom": "Agence de presse sénégalaise (APS)",
+   "titre": "Jeu responsable : la LONASE associe sport, santé et sensibilisation",
+   "lien": "https://aps.sn/jeu-responsable-la-lonase-associe-sport-sante-et-sensibilisation/",
+   "date_publication": "2026-12-27T19:36:51+00:00",
+   "extrait": "Jeu responsable : la LONASE associe sport, santé et sensibilisation La Loterie nationale sénégalaise (LONASE) a organisé, dimanche, une randonnée pédestre placée sous le thème « Jouons responsable ». À travers cette initiative, l’institution entend promouvoir la pratique régulière de l’activité…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-84b5a0c20c46",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "F_societe"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "R06",
+   "source_nom": "Mali Actu",
+   "titre": "Mali / Niger : Abdoulaye Maïga accueilli à Niamey",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1BhSjRmR3NYaVhTdUNBU2JFdjQ0WjZjendfQnpyMUZ5a3JBRmpPeDhSNG8yNWN6RF9wVEc1Y21nX19oTEI5VF95UVRVNG1obGtkWG5hR2JjdmhfUGFySDAzWGgwQnA0QnYxVkgyM1NsYzV4ZDd0SFF4ajNoN2tCWUl0V2RhVWhNVVpUZ9IBlAFBVV95cUxOLVE5WEx5WXJZai1IbEVkYS1GMkIwM1VHT1hwQjF1cWF5dWluZ3dyYUZXSXhsbnVueHBFU2s1ZlNYVTI4V013anhySGZXbFhsNzB6WWlEUlc2SEt3cGw0Ylp0bGJPY2FYdDdpTlZtTUtXOEZCNUU5clIxa2lld1VsSjAzQ181cnFwMDNmb09jYmt6dlMt?oc=5",
+   "date_publication": "2026-12-26T18:39:37+00:00",
+   "extrait": "Mali / Niger : Abdoulaye Maïga accueilli à Niamey Mali Actu",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "MONDE",
+   "methode": "recherche",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-59a6d1973e50",
+   "pays": [
+    "ML",
+    "NE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B08",
+   "source_nom": "Maliweb",
+   "titre": "Cuba : Donald Trump annonce que les États-Unis ont mené une frappe « de précision » pour détruire une...",
+   "lien": "https://www.maliweb.net/international/cuba-donald-trump-annonce-que-les-etats-unis-ont-mene-une-frappe-de-3123247.html",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-1197988221cf",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B08",
+   "source_nom": "Maliweb",
+   "titre": "Moyen-Orient: L'Iran a reçu un «message» des Etats-Unis pour des négociations",
+   "lien": "https://www.maliweb.net/international/moyen-orient-liran-a-recu-un-message-des-etats-unis-pour-des-3123251.html",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-c5fccd9f6c1a",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B08",
+   "source_nom": "Maliweb",
+   "titre": "“L’armée de l’air américaine n’était pas prête pour une guerre contre l’Iran”, révèle un rap...",
+   "lien": "https://www.maliweb.net/international/larmee-de-lair-americaine-netait-pas-prete-pour-une-guerre-contre-3123250.html",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-81ab0985b65c",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B08",
+   "source_nom": "Maliweb",
+   "titre": "Pendaison: Le Japon exécute deux condamnés à mort, dont un a assassiné 19 handicapés mentaux",
+   "lien": "https://www.maliweb.net/international/pendaison-le-japon-execute-deux-condamnes-a-mort-dont-un-a-assassine-3123246.html",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 1,
+   "pays_source": "ML",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-26cd7468bdcf",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C06",
+   "source_nom": "APA News",
+   "titre": "Soudan-Ethiopie : l’UA appelle à une cessation immédiate des hostilités",
+   "lien": "https://fr.apanews.net/diplomacy/soudan-ethiopie-lua-appelle-a-une-cessation-immediate-des-hostilites/",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-f7b6e95c61cb",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C06",
+   "source_nom": "APA News",
+   "titre": "Échecs : l’Afrique présente aux Mondiaux d’Istanbul",
+   "lien": "https://fr.apanews.net/egypte/echecs-lafrique-presente-aux-mondiaux-distanbul/",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-b8e13c30daf4",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C06",
+   "source_nom": "APA News",
+   "titre": "Soudan-Ethiopie : Khartoum hausse le ton et déclare Addis-Abeba « Etat agresseur »",
+   "lien": "https://fr.apanews.net/news/soudan-ethiopie-khartoum-hausse-le-ton-et-declare-addis-abeba-etat-agresseur/",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-3247971469a0",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C06",
+   "source_nom": "APA News",
+   "titre": "Football féminin : les faits marquants de 2026 en Afrique",
+   "lien": "https://fr.apanews.net/not-to-be-missed/football-feminin-les-faits-marquants-de-2026-en-afrique/",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-655b171c6158",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C06",
+   "source_nom": "APA News",
+   "titre": "28 décembre 1962 : l’ONU lance l’offensive décisive contre la sécession du Katanga",
+   "lien": "https://fr.apanews.net/security/28-decembre-1962-lonu-lance-loffensive-decisive-contre-la-secession-du-katanga/",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-724811317aeb",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C12",
+   "source_nom": "KOACI",
+   "titre": "Economie Côte d'Ivoire : Crise des 100 000 tonnes de cacao, l'OIA et le Conseil se renvoient la responsabilit...",
+   "lien": "https://www.koaci.com/article/2026/12/28/cote-divoire/economie/cote-divoire-crise-des-100-000-tonnes-de-cacao-loia-et-le-conseil-se-renvoient-la-responsabilite-un-audit-des-291-milliards-devient-necessaire_204156.html",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-c0cb13b923f1",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C12",
+   "source_nom": "KOACI",
+   "titre": "Politique Cameroun : Bousculade au stade militaire, 21 morts selon le gouvernement, l'organisatrice brièvement...",
+   "lien": "https://www.koaci.com/article/2026/12/28/cameroun/politique/cameroun-bousculade-au-stade-militaire-21-morts-selon-le-gouvernement-lorganisatrice-brievement-interpellee-puis-liberee_204155.html",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-2e027207110f",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C12",
+   "source_nom": "KOACI",
+   "titre": "Société Côte d'Ivoire : Contingent ivoirien en Haïti, l'autre défi majeur pour l'armée",
+   "lien": "https://www.koaci.com/article/2026/12/28/cote-divoire/societe/cote-divoire-contingent-ivoirien-en-haiti-lautre-defi-majeur-pour-larmee_204157.html",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-3e46e7268b94",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C13",
+   "source_nom": "Le360 Afrique",
+   "titre": "Togo: les entrepreneurs à l’épreuve des fêtes de fin d’année",
+   "lien": "https://afrique.le360.ma/economie/togo-les-entrepreneurs-a-lepreuve-des-fetes-de-fin-dannee_EZWK6IMLWVAGLFG5NMJACOD4NE/",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-a66d9510f7e8",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C13",
+   "source_nom": "Le360 Afrique",
+   "titre": "Guinée: le sélectionneur Paulo Duarte quitte le Syli National dénonçant des salaires impayés",
+   "lien": "https://afrique.le360.ma/sports/guinee-le-selectionneur-paulo-duarte-quitte-le-syli-national-denoncant-des-salaires-impayes_MHCMU6AOXJF3XE7YDWQK3RSZYE/",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-168841bd3015",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C13",
+   "source_nom": "Le360 Afrique",
+   "titre": "Mozambique: 34 morts dans une attaque contre une église au Niassa",
+   "lien": "https://afrique.le360.ma/societe/mozambique-34-morts-dans-une-attaque-contre-une-eglise-au-niassa_UIUNVTGXKRHK7OLHIAAO3FSISQ/",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "KAMA",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-b6dceb29e2a7",
+   "pays": [
+    "KAMA"
+   ],
+   "themes": [
+    "B_securite"
+   ],
+   "mots_forts": [
+    "attaque"
+   ]
+  },
+  {
+   "source_id": "D06",
+   "source_nom": "Al Jazeera Afrique",
+   "titre": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+   "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "en",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-e93352291be7",
+   "pays": [],
+   "themes": [
+    "C_diplomatie"
+   ],
+   "mots_forts": []
+  },
+  {
+   "source_id": "E06",
+   "source_nom": "ABC Bourse (cours de l'or)",
+   "titre": "Immobilier 2026 : les prix baissent dans six des dix plus grandes villes de France",
+   "lien": "https://www.abcbourse.com/marches/immobilier-2026-les-prix-baissent-dans-six-des-dix-plus-grandes-villes-de-fran_708142",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-ce8bc3fee4ad",
+   "pays": [
+    "MONDE"
+   ],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C14",
+   "source_nom": "Agence ivoirienne de presse (AIP)",
+   "titre": "Côte d’Ivoire-AIP/ Serge Beynaud fait vibrer les populations à un concert gratuit offert par le maire",
+   "lien": "https://www.aip.ci/cote-divoire-aip-serge-beynaud-fait-vibrer-les-populations-a-un-concert-gratuit-offert-par-le-maire/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-serge-beynaud-fait-vibrer-les-populations-a-un-concert-gratuit-offert-par-le-maire",
+   "date_publication": "2026-12-28T09:04:29+00:00",
+   "extrait": "Tanda, 28 déc 2026 (AIP)- L’artiste coupé-décalé Serge Beynaud a fait vibrer les populations de Tanda, dans la nuit du samedi 26 au dimanche 27 décembre 2026, lors d’un concert gratuit offert par le maire, Dr Koné Amadou, à l’esplanade de la sous-préfecture, dans le cadre des festivités de la «…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-d6bd3bab3ccc",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A14",
+   "source_nom": "Le Sahel (ONEP)",
+   "titre": "Tillabéri : Ouverture de la 6è session du Comité de pilotage du Projet de Gestion Intégrée des Paysages (PGIP)",
+   "lien": "https://www.lesahel.org/tillaberi-ouverture-de-la-6e-session-du-comite-de-pilotage-du-projet-de-gestion-integree-des-paysages-pgip/",
+   "date_publication": "2026-12-28T09:04:10+00:00",
+   "extrait": "Présidée par le Secrétaire Général du ministère de l’Environnement, de l’Hydraulique et de l’Assainissement également President du COPIL du PGIP, Monsieur Awali Rabo, la cérémonie d’ouverture de la 6ème session du comité de pilotage du Projet de Gestion Intégrée des Paysages a enregistré la…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "NE",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-efc5079135fa",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "A08",
+   "source_nom": "Sidwaya",
+   "titre": "𝐃𝐣𝐢𝐛𝐨 : 𝐥𝐞 𝐏𝐫𝐞𝐦𝐢𝐞𝐫 𝐦𝐢𝐧𝐢𝐬𝐭𝐫𝐞 𝐞́𝐜𝐡𝐚𝐧𝐠𝐞 𝐚𝐯𝐞𝐜 𝐥𝐞𝐬 𝐜𝐨𝐫𝐩𝐬 𝐜𝐨𝐧𝐬𝐭𝐢𝐭𝐮𝐞́𝐬 𝐝𝐮 𝐒𝐨𝐮𝐦",
+   "lien": "https://www.sidwaya.info/2026/12/28/%f0%9d%90%83%f0%9d%90%a3%f0%9d%90%a2%f0%9d%90%9b%f0%9d%90%a8-%f0%9d%90%a5%f0%9d%90%9e-%f0%9d%90%8f%f0%9d%90%ab%f0%9d%90%9e%f0%9d%90%a6%f0%9d%90%a2%f0%9d%90%9e%f0%9d%90%ab-%f0%9d%90%a6%f0%9d%90%a2/",
+   "date_publication": "2026-12-28T09:01:45+00:00",
+   "extrait": "Le Camarade Premier ministre, Chef du Gouvernement, Rimtalba Jean Emmanuel Ouédraogo, a reçu en audience, ce dimanche 27 décembre 2026 à Djibo, les corps constitués de la région du Soum. À cette occasion, il a salué le sens du devoir et l’esprit de sacrifice des agents de l’État qui assurent la…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-303952128a2e",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C14",
+   "source_nom": "Agence ivoirienne de presse (AIP)",
+   "titre": "Côte d’Ivoire-AIP/ Tanda occupe la troisième place des régies de recettes propres des communes dans sa zone",
+   "lien": "https://www.aip.ci/cote-divoire-aip-tanda-occupe-la-troisieme-place-des-regies-de-recettes-propres-des-communes-dans-sa-zone/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-tanda-occupe-la-troisieme-place-des-regies-de-recettes-propres-des-communes-dans-sa-zone",
+   "date_publication": "2026-12-28T09:01:22+00:00",
+   "extrait": "Tanda, 28 déc 2026 (AIP) – La commune de Tanda s’est classée troisième au niveau des régies de recettes propres des communes, avec un taux de recouvrement de 89 %, lors de la Fête de l’excellence 2026 organisée par la Trésorerie générale de Tanda. La cérémonie s’est déroulée dans la nuit du jeudi…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-35da49fc42d5",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "B02",
+   "source_nom": "Burkina24",
+   "titre": "Communiqué | DGI : Paiement de la taxe additionnelle aux terrains non mis en valeur ou insuffisamment mis en valeur",
+   "lien": "https://burkina24.com/2026/12/28/communique-dgi-paiement-de-la-taxe-additionnelle-aux-terrains-non-mis-en-valeur-ou-insuffisamment-mis-en-valeur-4/",
+   "date_publication": "2026-12-28T09:00:04+00:00",
+   "extrait": "Le Directeur régional des impôts du Kadiogo informe les titulaires de droits sur des terrains à usage d’habitation ou à usage autre que d’habitation que la taxe additionnelle sur les terrains non mis en valeur ou insuffisamment mis en valeur entre dans sa deuxième phase. La première phase…",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "BF",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-adacfe36ce52",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C15",
+   "source_nom": "Agence de presse sénégalaise (APS)",
+   "titre": "Anniversaire de Baye Niass : affluence et ferveur religieuse à Taïba Niassène",
+   "lien": "https://aps.sn/anniversaire-de-baye-niass-affluence-et-ferveur-religieuse-a-taiba-niassene/",
+   "date_publication": "2026-12-28T08:55:22+00:00",
+   "extrait": "Anniversaire de Baye Niass : affluence et ferveur religieuse à Taïba Niassène The post Anniversaire de Baye Niass : affluence et ferveur religieuse à Taïba Niassène first appeared on APS .",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-8d1add87693c",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C14",
+   "source_nom": "Agence ivoirienne de presse (AIP)",
+   "titre": "Côte d’Ivoire-AIP/Bondoukou : le groupe Gontougo Culture comble de cadeaux plus de 1 800 enfants",
+   "lien": "https://www.aip.ci/cote-divoire-aip-bondoukou-le-groupe-gontougo-culture-comble-de-cadeaux-plus-de-1-800-enfants/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-bondoukou-le-groupe-gontougo-culture-comble-de-cadeaux-plus-de-1-800-enfants",
+   "date_publication": "2026-12-28T08:39:10+00:00",
+   "extrait": "Bondoukou, 28 déc 2026 (AIP)- Le groupe Gontougo Culture a comblé de cadeaux plus de 1 800 enfants, vendredi 25 décembre 2026, dans la cour de la mairie de Bondoukou, à l’occasion de la célébration de Noël dénommée « Noël de rêve », organisée dans une ambiance de joie et de réjouissance. Des…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-1f67710cd267",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D03",
+   "source_nom": "Anadolu",
+   "titre": "Trabzonspor'da ilk bölümün en golcüsü Muhammed Salah oldu",
+   "lien": "https://www.aa.com.tr/tr/spor/trabzonsporda-ilk-bolumun-en-golcusu-muhammed-salah-oldu/4173059",
+   "date_publication": "2026-12-28T08:20:06+00:00",
+   "extrait": "Trendyol Süper Lig'in ilk bölümünü 34 puanla 3. sırada tamamlayan Trabzonspor'da en golcü oyuncu Mısırlı yıldız Muhammed Salah oldu.",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-762ac2159fcc",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "D11",
+   "source_nom": "ReliefWeb (OCHA)",
+   "titre": "CAR: Note_methodologique_Alertes_RCA_2026",
+   "lien": "https://reliefweb.int/report/central-african-republic/notemethodologiquealertesrca2026",
+   "date_publication": "2026-12-28T07:51:57+00:00",
+   "extrait": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Analyse des besoins humanitaires liés aux chocs Quels besoins le choc a-t-il créés ou aggravés, où et pour qui ? L’analyse rapproche les alertes, les évaluations des…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "MONDE",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-a5071d323c2a",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C15",
+   "source_nom": "Agence de presse sénégalaise (APS)",
+   "titre": "APS HEBDO N° 115",
+   "lien": "https://aps.sn/aps-hebdo-n-115/",
+   "date_publication": "2026-12-28T07:40:12+00:00",
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-20a89cebeb7d",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C15",
+   "source_nom": "Agence de presse sénégalaise (APS)",
+   "titre": "Kaffrine : une cinquantaine de personnes formées en entrepreneuriat culturel et en création de contenus",
+   "lien": "https://aps.sn/kaffrine-une-cinquantaine-de-personnes-formees-en-entrepreneuriat-culturel-et-en-creation-de-contenus/",
+   "date_publication": "2026-12-27T20:38:08+00:00",
+   "extrait": "Kaffrine : une cinquantaine de personnes formées en entrepreneuriat culturel et en création de contenus Kaffrine, 27 déc (APS) – Une cinquantaine de personnes ont bénéficié dimanche à Kaffrine (centre) d’une session de formation en entrepreneuriat culturel et en création de contenus, à…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-c1cb9b136240",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "C15",
+   "source_nom": "Agence de presse sénégalaise (APS)",
+   "titre": "Saraya : 56 dragues détruites lors d’une opération de la gendarmerie et du GARSI à Moussala Kéniékho",
+   "lien": "https://aps.sn/saraya-56-dragues-detruites-lors-dune-operation-de-la-gendarmerie-et-du-garsi-a-moussala-keniekho/",
+   "date_publication": "2026-12-27T20:01:29+00:00",
+   "extrait": "Saraya : 56 dragues détruites lors d’une opération de la gendarmerie et du GARSI à Moussala Kéniékho Kédougou 27 déc (APS) – Une opération conduite par la Brigade territoriale de la gendarmerie de Saraya a permis de mettre hors d’usage 56 dragues utilisées dans l’exploitation aurifère clandestine,…",
+   "langue": "fr",
+   "fiabilite": 3,
+   "pays_source": "KAMA",
+   "methode": "rss",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-c086028eee7a",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "E06",
+   "source_nom": "ABC Bourse (cours de l'or)",
+   "titre": "L'Europe ouvre en hausse malgré un regain de tensions géopolitiques",
+   "lien": "https://www.abcbourse.com/marches/l-europe-ouvre-en-hausse-malgre-un-regain-de-tensions-geopolitiques_708146",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-6a5a4b04c010",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "E06",
+   "source_nom": "ABC Bourse (cours de l'or)",
+   "titre": "Le secteur du luxe s'apprête à boucler sa pire année en Bourse depuis 2022",
+   "lien": "https://www.abcbourse.com/marches/le-secteur-du-luxe-s-apprete-a-boucler-sa-pire-annee-en-bourse-depuis-2022_708147",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-004dbb87eebc",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  },
+  {
+   "source_id": "E06",
+   "source_nom": "ABC Bourse (cours de l'or)",
+   "titre": "Livret A, LDDS, LEP : vos intérêts arrivent cette semaine, voici le calendrier par banque",
+   "lien": "https://www.abcbourse.com/marches/livret-a-ldds-lep-vos-interets-arrivent-cette-semaine-voici-le-calendrier-p_708140",
+   "date_publication": null,
+   "extrait": "",
+   "langue": "fr",
+   "fiabilite": 2,
+   "pays_source": "MONDE",
+   "methode": "page",
+   "date_collecte": "2026-12-28T09:09:52.398292+00:00",
+   "id": "SIG-3707042b3567",
+   "pays": [],
+   "themes": [],
+   "mots_forts": []
+  }
+ ],
+ "sante_sources": [
+  {
+   "source_id": "A01",
+   "nom": "Présidence du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://www.presidencedufaso.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A02",
+   "nom": "Gouvernement du Burkina Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://gouvernement.gov.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A16",
+   "nom": "Journal officiel du Burkina Faso (JOBF)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "A17",
+   "nom": "LégiBurkina",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "A03",
+   "nom": "Présidence de la République du Mali",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://koulouba.ml/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A04",
+   "nom": "Primature du Mali",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "A05",
+   "nom": "Présidence de la République du Niger",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "A07",
+   "nom": "Agence d'information du Burkina (AIB)",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 63
+  },
+  {
+   "source_id": "A08",
+   "nom": "Sidwaya",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.sidwaya.info/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A09",
+   "nom": "RTB",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 16,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A10",
+   "nom": "AMAP",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectTimeout",
+   "echecs_consecutifs": 1
+  },
+  {
+   "source_id": "A11",
+   "nom": "L'Essor",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 27
+  },
+  {
+   "source_id": "A12",
+   "nom": "ORTM",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "A13",
+   "nom": "Agence nigérienne de presse (ANP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://anp.ne/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A14",
+   "nom": "Le Sahel (ONEP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.lesahel.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "A15",
+   "nom": "RTN",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "B01",
+   "nom": "LeFaso.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 32,
+   "message": "https://lefaso.net/spip.php?page=backend",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B02",
+   "nom": "Burkina24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 6,
+   "message": "https://burkina24.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B03",
+   "nom": "L'Observateur Paalga",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 4,
+   "message": "http://www.lobservateur.bf/index.php?format=feed&type=rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B04",
+   "nom": "L'Économiste du Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://leconomistedufaso.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B05",
+   "nom": "Aujourd'hui au Faso",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://aujourd8.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B06",
+   "nom": "Le Pays",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://lepays.bf/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B07",
+   "nom": "Wakat Séra",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.wakatsera.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B08",
+   "nom": "Maliweb",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B09",
+   "nom": "Journal du Mali",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.journaldumali.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B10",
+   "nom": "L'Express du Mali",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "B11",
+   "nom": "Studio Tamani",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.studiotamani.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B12",
+   "nom": "Bamada.net",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://bamada.net/feed",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B13",
+   "nom": "Mali Actu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://maliactu.net/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B14",
+   "nom": "ActuNiger",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ReadTimeout",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "B15",
+   "nom": "Niger Inter",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://nigerinter.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B17",
+   "nom": "Aïr Info (Agadez)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://airinfoagadez.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "B16",
+   "nom": "Niamey et les 2 jours",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : ConnectionError",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "C01",
+   "nom": "Union africaine",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 4,
+   "message": "https://au.int/fr/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C02",
+   "nom": "CEDEAO",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 7
+  },
+  {
+   "source_id": "C03",
+   "nom": "UEMOA",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "C04",
+   "nom": "BCEAO",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.bceao.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C05",
+   "nom": "Secrétariat de la ZLECAf",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 4,
+   "message": "https://au-afcfta.org/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C06",
+   "nom": "APA News",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C07",
+   "nom": "Africanews",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 50,
+   "message": "https://fr.africanews.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C08",
+   "nom": "Africa24",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://africa24tv.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C09",
+   "nom": "Agence Ecofin",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.agenceecofin.com/component/obrss/agence-ecofin-full",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C10",
+   "nom": "Jeune Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 30,
+   "message": "https://www.jeuneafrique.com/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C11",
+   "nom": "Benin Web TV",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 49,
+   "message": "https://beninwebtv.bj/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C12",
+   "nom": "KOACI",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C13",
+   "nom": "Le360 Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 5,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C14",
+   "nom": "Agence ivoirienne de presse (AIP)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://www.aip.ci/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C15",
+   "nom": "Agence de presse sénégalaise (APS)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 10,
+   "message": "https://aps.sn/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "C16",
+   "nom": "Algérie Presse Service (APS)",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "C17",
+   "nom": "AllAfrica",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "D01",
+   "nom": "Reuters Afrique",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "D02",
+   "nom": "Associated Press",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "D03",
+   "nom": "Anadolu",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 2,
+   "message": "https://www.aa.com.tr/fr/rss/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D04",
+   "nom": "Xinhua (français)",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "inaccessible : SSLError",
+   "echecs_consecutifs": 32
+  },
+  {
+   "source_id": "D05",
+   "nom": "TASS",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "D06",
+   "nom": "Al Jazeera Afrique",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 19,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D07",
+   "nom": "BBC Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 35,
+   "message": "https://www.bbc.com/afrique/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D08",
+   "nom": "RFI Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 24,
+   "message": "https://www.rfi.fr/fr/afrique/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D09",
+   "nom": "Sputnik Afrique",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 100,
+   "message": "https://fr.sputniknews.africa/export/rss2/archive/index.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D16",
+   "nom": "InfoBRICS",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 30,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D10",
+   "nom": "ONU Info",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 25,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D11",
+   "nom": "ReliefWeb (OCHA)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 15,
+   "message": "https://reliefweb.int/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "D12",
+   "nom": "HCR",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "D13",
+   "nom": "FMI",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "D14",
+   "nom": "Banque mondiale",
+   "statut": "erreur",
+   "methode": "page",
+   "nb_signaux": 0,
+   "message": "aucun article reconnu sur la page",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "D15",
+   "nom": "Banque africaine de développement",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "E01",
+   "nom": "International Crisis Group",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "E02",
+   "nom": "ACLED",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 20,
+   "message": "https://acleddata.com/rss.xml",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E03",
+   "nom": "ISS Africa",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 10,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E04",
+   "nom": "Africa Center for Strategic Studies",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "refusé par robots.txt",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "E05",
+   "nom": "Sahel.watch",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 12,
+   "message": "https://sahel.watch/feed/",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E06",
+   "nom": "ABC Bourse (cours de l'or)",
+   "statut": "ok",
+   "methode": "page",
+   "nb_signaux": 15,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E07",
+   "nom": "World Nuclear News (uranium)",
+   "statut": "ok",
+   "methode": "rss",
+   "nb_signaux": 41,
+   "message": "https://www.world-nuclear-news.org/rss",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "E08",
+   "nom": "OPEP",
+   "statut": "erreur",
+   "methode": null,
+   "nb_signaux": 0,
+   "message": "page d'actualités : code HTTP 403",
+   "echecs_consecutifs": 97
+  },
+  {
+   "source_id": "R01",
+   "nom": "Recherche « Confédération des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 98,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R02",
+   "nom": "Recherche « Alliance des États du Sahel »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 98,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R03",
+   "nom": "Recherche « Liptako-Gourma »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R04",
+   "nom": "Recherche « Burkina Faso »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R05",
+   "nom": "Recherche « Mali Bamako »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 94,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R06",
+   "nom": "Recherche « Niger Niamey »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 97,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R07",
+   "nom": "Recherche « Alliance of Sahel States »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R08",
+   "nom": "Recherche « تحالف دول الساحل »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R09",
+   "nom": "Recherche « \"conseil des ministres\" Mali »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R10",
+   "nom": "Recherche « \"conseil des ministres\" Niger »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 85,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R11",
+   "nom": "Recherche « \"conseil des ministres\" Burkina »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 99,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R12",
+   "nom": "Recherche « Union africaine »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 79,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R13",
+   "nom": "Recherche « CEDEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 94,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R14",
+   "nom": "Recherche « ZLECAf OR UEMOA OR BCEAO »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 95,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R15",
+   "nom": "Recherche « Russie Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 97,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R16",
+   "nom": "Recherche « Chine Afrique »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 100,
+   "message": "",
+   "echecs_consecutifs": 0
+  },
+  {
+   "source_id": "R17",
+   "nom": "Recherche « BRICS »",
+   "statut": "ok",
+   "methode": "recherche",
+   "nb_signaux": 88,
+   "message": "",
+   "echecs_consecutifs": 0
+  }
+ ],
+ "alertes": [
+  {
+   "type": "sources_en_panne",
+   "objet": "26 source(s) en échec depuis 3 collectes ou plus",
+   "sources": [
+    "A16",
+    "A17",
+    "A04",
+    "A05",
+    "A07",
+    "A11",
+    "A12",
+    "A15",
+    "B10",
+    "B14",
+    "B16",
+    "C02",
+    "C03",
+    "C16",
+    "C17",
+    "D01",
+    "D02",
+    "D04",
+    "D05",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "E01",
+    "E04",
+    "E08"
+   ]
+  }
+ ]
+}
